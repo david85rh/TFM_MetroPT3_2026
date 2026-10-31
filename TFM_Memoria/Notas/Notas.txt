@@ -1,0 +1,6 @@
+Generar PDF Navegable:
+Para generar un *.pdf Navegable en vez de imprimir en PDF "Guardar Como" y seleccionar *.pdf
+Notas al pie:
+Pestaña Referencias/Insertar nota al pie
+Indices de Ilustraciones y Tablas
+Para generar Indice de Tablas y Figuras poner titulo a cada uno de ellos haciendo click derecho sobre toda la tabla o imagen.
