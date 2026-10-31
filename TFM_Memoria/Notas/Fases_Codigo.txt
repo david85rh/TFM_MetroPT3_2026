@@ -1,7 +1,0 @@
-01 – Carga y verificación de los datos
-02 – Exploración de los fallos
-03 – Preparación de datos (ciclos del compresor, indicadores de fuga, zonas)
-04 – Capa 1: detección de anomalías
-05 – Índice de salud y ventana de intervención
-06 – Capa 2: diagnóstico y generación de la OT
-07 – Demostración final (todo junto)
