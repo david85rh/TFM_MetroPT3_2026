@@ -4,7 +4,8 @@ Trabajo de Fin de Máster — **Máster de Formación Permanente en Inteligencia
 
 ---
 
-![Esquema](Imagenes\esquema_tfm.jpg)
+![Esquema](Imagenes/Esquema_TFM.jpg)
+<sub>🤖 *Imagen generada por inteligencia artificial (Gemini).*</sub>
 
 ## 📋 Descripción del proyecto
 
