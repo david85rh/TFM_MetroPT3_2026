@@ -1,3 +1,105 @@
-# TFM-Metro-PT3-2026
-Proyecto Fin de Master(Inteligencia Artificial en Procesos Industriales y de Manufactura) Basado en el DataSet publico Metro-PT3 que contiene datos de las unidades de producción de Aire (APU) Comprimido del metro urbano de Oporto, Portugal. 
-El proyecto consiste en elaborar un elaborar un modelo de mantenimiento prescriptivo con generación automática de Ordenes de trabajo para el equipo de Mantenimineto. 
+# Sistema Predictivo y Prescriptivo para Mantenimiento de Compresores Ferroviarios (MetroPT-3)
+
+Trabajo de Fin de Máster — **Máster de Formación Permanente en Inteligencia Artificial en Procesos Industriales y de Manufactura** (UNIR).
+
+---
+
+## 📋 Descripción del proyecto
+
+Este repositorio contiene el desarrollo técnico y los cuadernos de experimentación de un **sistema de Inteligencia Artificial de dos capas** orientado al mantenimiento de unidades de producción de aire comprimido (*Air Production Units*, APU) de material rodante, evaluado *offline* sobre el caso de estudio **MetroPT-3** (compresor del metro de Oporto monitorizado entre febrero y agosto de 2020, con cuatro eventos de fallo por fuga de aire).
+
+### Arquitectura funcional
+
+```text
+┌─────────────────────────────────────────────────────────────┐
+│                        Datos MetroPT-3                      │
+└──────────────────────────────┬──────────────────────────────┘                               │
+                               ▼
+┌─────────────────────────────────────────────────────────────┐
+│ CAPA PREDICTIVA (Objetivos 1 y 2)                           │
+│ • Detección no supervisada de anomalías precursores         │
+│ • Indicador de salud continuo (salida por bandas)           │
+│ • Estimación exploratoria de RUL con intervalos de error    │
+└──────────────────────────────┬──────────────────────────────┘
+                               │
+                               ▼
+┌─────────────────────────────────────────────────────────────┐
+│ CAPA PRESCRIPTIVA (Objetivo 3)                              │
+│ • Catálogo de modos de fallo (AMFE) y reglas de diagnóstico │
+│ • Generación y priorización de Órdenes de Trabajo (OT)      │
+│ • Derivación a revisión humana ante incertidumbre alta      │
+│ • Redacción técnica de la OT asistida por PLN               │
+└──────────────────────────────┬──────────────────────────────┘
+                               │
+                               ▼
+┌─────────────────────────────────────────────────────────────┐
+│ VALORACIÓN DE IMPACTO (Objetivo 4)                          │
+│ • Análisis simplificado con/sin sistema (paradas y costes)  │
+└─────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🎯 Objetivos del proyecto
+
+1. **Detectar (Objetivo 1):** Identificar de forma no supervisada patrones anómalos precursores de fallo, evaluando evento a evento los 4 fallos (antelación frente al inicio de fuga y falsas alarmas por semana de operación normal), con umbrales causales fijados sin datos posteriores al evento y comparados contra una línea base simple.
+2. **Estimar (Objetivo 2):** Construir un indicador de salud continuo y estimar de forma exploratoria el tiempo restante hasta el fallo (*Remaining Useful Life*, RUL) con intervalos de incertidumbre, validando con *leave-one-failure-out* y explicitando las limitaciones de contar con 4 fallos.
+3. **Generar (Objetivo 3):** Generar automáticamente órdenes de trabajo (acción, prioridad, ventana de intervención y recursos) mediante reglas y optimización sobre costes supuestos, comparadas con un criterio simple de prioridad y derivando los casos dudosos a revisión humana.
+4. **Valorar (Objetivo 4):** Estimar de forma simplificada el impacto operativo y económico frente al escenario sin sistema (paradas evitadas, indisponibilidad y coste esperado bajo hipótesis explícitas).
+
+---
+
+## 🗂️ Estructura del repositorio
+
+El flujo técnico está dividido en cuadernos secuenciales ejecutables en **Google Colab** (vinculados a la carpeta compartida `TFM_MetroPT3`):
+
+```text
+TFM_MetroPT3/
+├── notebooks/
+│   ├── 01_carga_y_calidad_datos.ipynb          # Carga, revisión de registros, huecos y calidad del dataset
+│   ├── 02_exploracion_fallos.ipynb             # Análisis de los 4 fallos, datos congelados y marcha continua
+│   ├── 03_ciclos_y_regla_evaluacion.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
+│   ├── 04_deteccion_anomalias.ipynb            # Línea base, Isolation Forest y Autoencoder (Objetivo 1)
+│   ├── 05_indicador_salud_y_rul.ipynb          # Índice de salud, RUL con incertidumbre y leave-one-failure-out (Objetivo 2)
+│   └── 06_ordenes_trabajo_y_costes.ipynb       # Catálogo AMFE, motor de reglas, OT con PLN y análisis de costes (Objetivos 3 y 4)
+├── docs/
+│   └── decisiones_tecnicas.md                  # Registro de criterios metodológicos y regla común de evaluación
+├── .gitignore
+└── README.md
+```
+
+---
+
+## ⚙️ Metodología y reglas de evaluación
+
+* **Sin fuga de datos futuros (*Data Leakage*):** Los modelos no supervisados se entrenan exclusivamente sobre tramos de operación normal y los umbrales de alarma se establecen de manera causal antes de evaluar cada evento de fallo.
+* **Regla común de evaluación:** Todos los modelos comparten la misma definición de conjuntos de entrenamiento/prueba, zonas operativas, ventana $W$, cálculo de antelación y contabilización de falsas alarmas por semana de operación normal.
+* **Validación en escasez de fallos:** Dado que el histórico contiene únicamente 4 eventos de fuga de aire, la estimación exploratoria de RUL se valida mediante *leave-one-failure-out* acompañando cada predicción con bandas de incertidumbre.
+
+---
+
+## 🛠️ Stack tecnológico
+
+* **Lenguaje:** Python 3.x
+* **Entorno de desarrollo:** Google Colab & Google Drive (`TFM_MetroPT3`)
+* **Análisis y Machine Learning:** `pandas`, `numpy`, `scikit-learn`, `scipy`
+* **Deep Learning / PLN:** `PyTorch` / `TensorFlow` (Autoencoders), modelos de lenguaje para redacción estructurada de órdenes de trabajo
+* **Visualización:** `matplotlib`, `seaborn`
+
+---
+
+## 👥 Equipo y reparto de bloques
+
+| Integrante | Responsabilidad principal |
+| :--- | :--- |
+| David | Contexto, objetivos SMART, estado del arte y repositorio |
+| Nicolas | Datos (`01`–`03`), regla común de evaluación, formato final y declaración de IA |
+| Alejandro | Detección de anomalías (`04`) y evaluación por evento |
+| Iván | Indicador de salud y RUL (`05`), conclusiones y resumen ejecutivo |
+| Salvador | Órdenes de trabajo, PLN y análisis de costes (`06`) |
+
+---
+
+## 📄 Licencia y uso académico
+
+Proyecto desarrollado con fines estrictamente académicos en el marco del Trabajo de Fin de Máster (UNIR). El conjunto de datos **MetroPT-3** pertenece a sus respectivos autores y se utiliza bajo sus condiciones de acceso público para investigación.
