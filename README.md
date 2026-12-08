@@ -62,9 +62,11 @@ TFM_MetroPT3-2026/
 │   ├── 04_deteccion_anomalias.ipynb            # Línea base, Isolation Forest y Autoencoder (Objetivo 1)
 │   ├── 05_indicador_salud_y_rul.ipynb          # Índice de salud, RUL con incertidumbre y leave-one-failure-out (Objetivo 2)
 │   └── 06_ordenes_trabajo_y_costes.ipynb       # Catálogo AMFE, motor de reglas, OT con PLN y análisis de costes (Objetivos 3 y 4)
-├── docs/
-│   └── decisiones_tecnicas.md                  # Registro de criterios metodológicos y regla común de evaluación
-├── .gitignore
+├── metropt 3 dataset/
+│   ├── Data Description_Metro.pdf              # Descripción original del Dataset
+|   └── Links_Descarga.md                       # Enlace para poder descargar el dataset completo(UCI) y un dataset reducido(Kaggle)
+├── Resultados/
+│   ├──                                         # Evidencias de pruebas realizadas
 └── README.md
 ```
 
