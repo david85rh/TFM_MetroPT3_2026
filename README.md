@@ -54,7 +54,7 @@ Este repositorio contiene el desarrollo técnico y los cuadernos de experimentac
 El flujo técnico está dividido en cuadernos secuenciales ejecutables en **Google Colab** (vinculados a la carpeta compartida `TFM_MetroPT3`):
 
 ```text
-TFM_MetroPT3/
+TFM_MetroPT3-2026/
 ├── notebooks/
 │   ├── 01_carga_y_calidad_datos.ipynb          # Carga, revisión de registros, huecos y calidad del dataset
 │   ├── 02_exploracion_fallos.ipynb             # Análisis de los 4 fallos, datos congelados y marcha continua
