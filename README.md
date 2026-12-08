@@ -4,6 +4,8 @@ Trabajo de Fin de Máster — **Máster de Formación Permanente en Inteligencia
 
 ---
 
+![Esquema](Imagenes\esquema_tfm.jpg)
+
 ## 📋 Descripción del proyecto
 
 Este repositorio contiene el desarrollo técnico y los cuadernos de experimentación de un **sistema de Inteligencia Artificial de dos capas** orientado al mantenimiento de unidades de producción de aire comprimido (*Air Production Units*, APU) de material rodante, evaluado *offline* sobre el caso de estudio **MetroPT-3** (compresor del metro de Oporto monitorizado entre febrero y agosto de 2020, con cuatro eventos de fallo por fuga de aire).
