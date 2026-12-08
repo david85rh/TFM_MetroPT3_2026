@@ -59,18 +59,20 @@ El flujo técnico está dividido en cuadernos secuenciales ejecutables en **Goog
 ```text
 TFM_MetroPT3-2026/
 ├── notebooks/
-│   ├── 01_carga_y_calidad_datos.ipynb          # Carga, revisión de registros, huecos y calidad del dataset
-│   ├── 02_exploracion_fallos.ipynb             # Análisis de los 4 fallos, datos congelados y marcha continua
-│   ├── 03_ciclos_y_regla_evaluacion.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
-│   ├── 04_deteccion_anomalias.ipynb            # Línea base, Isolation Forest y Autoencoder (Objetivo 1)
-│   ├── 05_indicador_salud_y_rul.ipynb          # Índice de salud, RUL con incertidumbre y leave-one-failure-out (Objetivo 2)
-│   └── 06_ordenes_trabajo_y_costes.ipynb       # Catálogo AMFE, motor de reglas, OT con PLN y análisis de costes (Objetivos 3 y 4)
+│   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb     # Carga, revisión de registros, huecos y calidad del dataset
+│   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb       # Análisis de los 4 fallos, datos congelados y marcha continua
+│   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb     # Extracción de ciclos, indicadores de fuga y regla común de evaluación
+│   ├── Cuaderno_04_Modelos_no_supervisados.ipynb      # Línea base, Isolation Forest y Autoencoder (Objetivo 1)
+│   ├── Cuaderno_05.ipynb                              # Índice de salud, RUL con incertidumbre y leave-one-failure-out (Objetivo 2)
+│   ├── Cuaderno_06_Capa2_Diagnostico_y_OT_v05.ipynb   # Catálogo AMFE, motor de reglas, OT con PLN y análisis de costes (Objetivos 3 y 4)
+|   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb  #
+│   └──evaluacion_comun.py
 ├── metropt 3 dataset/
-│   ├── Data Description_Metro.pdf              # Descripción original del Dataset
-|   └── Links_Descarga.md                       # Enlace para poder descargar el dataset completo(UCI) y un dataset reducido(Kaggle)
+│   ├── Data Description_Metro.pdf                     # Descripción original del Dataset
+|   └── Links_Descarga.md                              # Enlace para poder descargar el dataset completo(UCI) y un dataset reducido(Kaggle)
 ├── Resultados/
-│   ├──                                         # Evidencias de pruebas realizadas
-└── README.md
+│   ├──                                                # Evidencias de pruebas realizadas
+└── README.md                                          # Descripción de contenido e intrucciones
 ```
 
 ---
