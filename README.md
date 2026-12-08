@@ -107,7 +107,7 @@ TFM_MetroPT3-2026/
 
 ---
 ## 🛠️ Instrucciones de Ejecución
-1. Descarga el dataset
+1. Descarga el dataset https://archive.ics.uci.edu/dataset/791/metropt+3+dataset
 2. Crear carpeta compartida en `TFM_MetroPT3` en `Google Drive`
 3. Copiar el dataset completo `MetroPT3(AirCompressor).csv` en la carpeta de `Google Drive`
 4. Importar todos los notebooks en `Google Colab`
