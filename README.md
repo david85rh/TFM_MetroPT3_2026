@@ -1,4 +1,4 @@
-# Sistema Predictivo y Prescriptivo para Mantenimiento de Compresores Ferroviarios (MetroPT-3)
+# Sistema de Mantenimiento Predictivo-Prescriptivo con Generación Automática de Órdenes de Trabajo (MetroPT-3)
 
 Trabajo de Fin de Máster — **Máster de Formación Permanente en Inteligencia Artificial en Procesos Industriales y de Manufactura** (UNIR).
 
@@ -15,8 +15,9 @@ Este repositorio contiene el desarrollo técnico y los cuadernos de experimentac
 
 ```text
 ┌─────────────────────────────────────────────────────────────┐
-│                        Datos MetroPT-3                      │
+│                  DataSet Público (MetroPT-3)                │
 └──────────────────────────────┬──────────────────────────────┘
+                               │
                                ▼
 ┌─────────────────────────────────────────────────────────────┐
 │ CAPA PREDICTIVA (Objetivos 1 y 2)                           │
@@ -72,7 +73,7 @@ TFM_MetroPT3-2026/
 │   ├── Data Description_Metro.pdf                     # Descripción original del Dataset
 |   └── Links_Descarga.md                              # Enlace para poder descargar el dataset completo(UCI) y un dataset reducido(Kaggle)
 ├── Resultados/
-│   ├──                                                # Evidencias de pruebas realizadas
+│   ├──...                                             # Evidencias de pruebas realizadas
 └── README.md                                          # Descripción de contenido e intrucciones
 ```
 
