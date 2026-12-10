@@ -97,22 +97,24 @@ TFM_MetroPT3-2026/
 
 ---
 
-## 👥 Equipo y reparto de bloques
-
-| Integrante | Responsabilidad principal |
-| :--- | :--- |
-| David | Contexto, objetivos SMART, estado del arte y repositorio |
-| Nicolas | Datos (`01`–`03`), regla común de evaluación, formato final y declaración de IA |
-| Alejandro | Detección de anomalías (`04`) y evaluación por evento |
-| Iván | Indicador de salud y RUL (`05`), conclusiones y resumen ejecutivo |
-| Salvador | Órdenes de trabajo, PLN y análisis de costes (`06`) |
-
----
 ## 🛠️ Instrucciones de Ejecución
 1. Descarga el dataset completo (https://archive.ics.uci.edu/dataset/791/metropt+3+dataset)
 2. Crear carpeta compartida `TFM_MetroPT3` en `Google Drive` y copiar el dataset completo descargado en formato *.zip `metropt+3+dataset.zip`
 3. Importar todos los notebooks en `Google Colab`
 4. Otorga permisos de acceso a `Google Drive`
+   
+---
+
+## 👥 Equipo y reparto de bloques
+
+| Integrante | Responsabilidad principal |
+| :--- | :--- |
+| Ramírez Hernández, David | Contexto, objetivos SMART, estado del arte y repositorio |
+| Aubry, Nicolas | Datos (`01`–`03`), regla común de evaluación, formato final y declaración de IA |
+| Rodríguez Alonso, Alejandro | Detección de anomalías (`04`) y evaluación por evento |
+| Martínez Ruiz, Iván | Indicador de salud y RUL (`05`), conclusiones y resumen ejecutivo |
+| Paredes Parra, Salvador | Órdenes de trabajo, PLN y análisis de costes (`06`-`07`) |
+
 ---
 
 ## 📄 Licencia y uso académico
