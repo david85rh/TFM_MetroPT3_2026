@@ -97,14 +97,32 @@ TFM_MetroPT3-2026/
 * **Análisis y Machine Learning:** `pandas`, `numpy`, `scikit-learn`, `scipy`
 * **Deep Learning / PLN:** `PyTorch` / `TensorFlow` (Autoencoders), modelos de lenguaje para redacción estructurada de órdenes de trabajo
 * **Visualización:** `matplotlib`, `seaborn`
+* **Reproducilidad:** `IPython`, `nbformat`
 
 ---
 
 ## 🛠️ Instrucciones de Ejecución
 1. Descarga el dataset completo (https://archive.ics.uci.edu/dataset/791/metropt+3+dataset)
-2. Crear carpeta compartida `TFM_MetroPT3` en `Google Drive` y copiar el dataset completo descargado en formato *.zip `metropt+3+dataset.zip`
-3. Importar todos los notebooks en `Google Colab`
-4. Otorga permisos de acceso a `Google Drive`
+2. Crear carpeta compartida `TFM_MetroPT3` en `Google Drive`
+3. Copiar el dataset completo descargado `metropt+3+dataset.zip` en la carpeta creada anteriormente.
+4. Copiar todos los ficheros del repositorio `notebooks` en la carpeta creada anteriormente.
+5. Verificar estructura de fichero en `TFM_MetroPT3`.
+```text
+├── notebooks/
+│   ├── Cuaderno_00_Orquestador_TFM_MetroPT_3.ipynb     # Ejecución secuencial de todos los cuadernos
+│   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb      # Carga, revisión de registros, huecos y calidad del dataset
+│   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb        # Análisis de los 4 fallos, datos congelados y marcha continua
+│   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
+│   ├── Cuaderno_04_Modelos_no_supervisados.ipynb       # Línea base, Isolation Forest y Autoencoder 
+│   ├── Cuaderno_05.ipynb                               # Índice de salud, RUL con incertidumbre y leave-one-failure-out 
+│   ├── Cuaderno_06_Capa2_Diagnostico_y_OT_v05.ipynb    # Catálogo AMFE, motor de reglas, OT con tabla de datos
+|   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb   # Redacción OT con PLN a partir de los apartados definidos.
+│   ├── evaluacion_comun.py                             # Funciones de evaluación utilizadas en todos los notebooks
+|   └── fallos.csv                                      # Listado de fallos y parametros comunes
+```
+7. Abrir el cuaderno orquestador `Google Colab`.
+8. 
+9. Otorga permisos de acceso a `Google Drive`
    
 ---
 
