@@ -11,6 +11,17 @@ Trabajo de Fin de Máster — **Máster de Formación Permanente en Inteligencia
 
 Este repositorio contiene el desarrollo técnico y los cuadernos de experimentación de un **sistema de Inteligencia Artificial de dos capas** orientado al mantenimiento de unidades de producción de aire comprimido (*Air Production Units*, APU) de material rodante, evaluado *offline* sobre el caso de estudio **MetroPT-3** (compresor del metro de Oporto monitorizado entre febrero y agosto de 2020, con cuatro eventos de fallo por fuga de aire).
 
+---
+
+## 🎯 Objetivos del proyecto
+
+1. **Detectar (Objetivo 1):** Identificar de forma no supervisada patrones anómalos precursores de fallo, evaluando evento a evento los 4 fallos (antelación frente al inicio de fuga y falsas alarmas por semana de operación normal), con umbrales causales fijados sin datos posteriores al evento y comparados contra una línea base simple.
+2. **Estimar (Objetivo 2):** Construir un indicador de salud continuo y estimar de forma exploratoria el tiempo restante hasta el fallo (*Remaining Useful Life*, RUL) con intervalos de incertidumbre, validando con *leave-one-failure-out* y explicitando las limitaciones de contar con 4 fallos.
+3. **Generar (Objetivo 3):** Generar automáticamente órdenes de trabajo (acción, prioridad, ventana de intervención y recursos) mediante reglas y optimización sobre costes supuestos, comparadas con un criterio simple de prioridad y derivando los casos dudosos a revisión humana.
+4. **Valorar (Objetivo 4):** Estimar de forma simplificada el impacto operativo y económico frente al escenario sin sistema (paradas evitadas, indisponibilidad y coste esperado bajo hipótesis explícitas).
+
+---
+
 ### Arquitectura funcional
 
 ```text
@@ -41,15 +52,6 @@ Este repositorio contiene el desarrollo técnico y los cuadernos de experimentac
 │ • Análisis simplificado con/sin sistema (paradas y costes)  │
 └─────────────────────────────────────────────────────────────┘
 ```
-
----
-
-## 🎯 Objetivos del proyecto
-
-1. **Detectar (Objetivo 1):** Identificar de forma no supervisada patrones anómalos precursores de fallo, evaluando evento a evento los 4 fallos (antelación frente al inicio de fuga y falsas alarmas por semana de operación normal), con umbrales causales fijados sin datos posteriores al evento y comparados contra una línea base simple.
-2. **Estimar (Objetivo 2):** Construir un indicador de salud continuo y estimar de forma exploratoria el tiempo restante hasta el fallo (*Remaining Useful Life*, RUL) con intervalos de incertidumbre, validando con *leave-one-failure-out* y explicitando las limitaciones de contar con 4 fallos.
-3. **Generar (Objetivo 3):** Generar automáticamente órdenes de trabajo (acción, prioridad, ventana de intervención y recursos) mediante reglas y optimización sobre costes supuestos, comparadas con un criterio simple de prioridad y derivando los casos dudosos a revisión humana.
-4. **Valorar (Objetivo 4):** Estimar de forma simplificada el impacto operativo y económico frente al escenario sin sistema (paradas evitadas, indisponibilidad y coste esperado bajo hipótesis explícitas).
 
 ---
 
