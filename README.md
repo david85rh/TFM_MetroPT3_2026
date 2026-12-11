@@ -62,15 +62,16 @@ El flujo técnico está dividido en cuadernos secuenciales ejecutables en **Goog
 ```text
 TFM_MetroPT3-2026/
 ├── notebooks/
-│   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb     # Carga, revisión de registros, huecos y calidad del dataset
-│   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb       # Análisis de los 4 fallos, datos congelados y marcha continua
-│   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb     # Extracción de ciclos, indicadores de fuga y regla común de evaluación
-│   ├── Cuaderno_04_Modelos_no_supervisados.ipynb      # Línea base, Isolation Forest y Autoencoder 
-│   ├── Cuaderno_05.ipynb                              # Índice de salud, RUL con incertidumbre y leave-one-failure-out 
-│   ├── Cuaderno_06_Capa2_Diagnostico_y_OT_v05.ipynb   # Catálogo AMFE, motor de reglas, OT con tabla de datos
-|   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb  # Redacción OT con PLN a partir de los apartados definidos.
-│   ├──evaluacion_comun.py                             # Funciones de evaluación utilizadas en todos los notebooks
-|   └──fallos.csv                                      # Listado de fallos y parametros comunes
+│   ├── Cuaderno_00_Orquestador_TFM_MetroPT_3.ipynb     # Ejecución secuencial de todos los cuadernos
+│   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb      # Carga, revisión de registros, huecos y calidad del dataset
+│   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb        # Análisis de los 4 fallos, datos congelados y marcha continua
+│   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
+│   ├── Cuaderno_04_Modelos_no_supervisados.ipynb       # Línea base, Isolation Forest y Autoencoder 
+│   ├── Cuaderno_05.ipynb                               # Índice de salud, RUL con incertidumbre y leave-one-failure-out 
+│   ├── Cuaderno_06_Capa2_Diagnostico_y_OT_v05.ipynb    # Catálogo AMFE, motor de reglas, OT con tabla de datos
+|   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb   # Redacción OT con PLN a partir de los apartados definidos.
+│   ├── evaluacion_comun.py                             # Funciones de evaluación utilizadas en todos los notebooks
+|   └── fallos.csv                                      # Listado de fallos y parametros comunes
 ├── metropt 3 dataset/
 │   ├── Data Description_Metro.pdf                     # Descripción original del Dataset
 |   └── Links_Descarga.md                              # Enlace para poder descargar el dataset completo(UCI) y un dataset reducido(Kaggle)
