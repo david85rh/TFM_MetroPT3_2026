@@ -106,11 +106,11 @@ TFM_MetroPT3_2026/
 ---
 
 ## 🛠️ Instrucciones de Ejecución
-1. Descarga el dataset completo (https://archive.ics.uci.edu/dataset/791/metropt+3+dataset)
-2. Crear carpeta compartida `TFM_MetroPT3` en `Google Drive`
-3. Copiar el dataset completo descargado `metropt+3+dataset.zip` en la carpeta creada anteriormente.
-4. Copiar todos los ficheros del repositorio `notebooks` en la carpeta creada anteriormente.
-5. Verificar estructura de fichero en `TFM_MetroPT3`.
+01. Descarga el dataset completo (https://archive.ics.uci.edu/dataset/791/metropt+3+dataset)
+02. Crear carpeta compartida `TFM_MetroPT3` en `Google Drive`
+03. Copiar el dataset completo descargado `metropt+3+dataset.zip` en la carpeta creada anteriormente.
+04. Copiar todos los ficheros del repositorio `notebooks` en la carpeta creada anteriormente.
+05. Verificar estructura de fichero en `TFM_MetroPT3`.
 ```text
     TFM_MetroPT3/
     ├── 04_Resultados/
@@ -129,19 +129,20 @@ TFM_MetroPT3_2026/
     |   └── fallos.csv                                          # Listado de fallos y parámetros comunes
     |   └── metropt+3+dataset.zip                               # DataSet (Telemetría Febrero-->Agosto 2020)
 ```
-7. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb` en `Google Colab`.  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/Notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb)
-8. Seleccionar tipo de entorno de ejecución `GPU` necesario para el Cuaderno_07. ![Entorno](Imagenes/Entorno_GPU.PNG)  
-   8.1. Seleccion de entorno:
-   * Pulsar sobre la opción desplegable ▼
-   * Seleccionar `Cambiar tipo de entorno de ejecución`
-   * Seleccionar un tipo de entorno GPU.(En nuestro caso T4 por usar cuantas gratuitas de google)
-   * ![Select](Imagenes/Seleccion_GPU.PNG)
-   * Guardar la selección.
-10. Ejecutar todas las celdas del Notebook. ![Ejecutar](Imagenes/Ejecutar_Todas.PNG)
-11. Otorga permisos de acceso a `Google Drive`. ![Permiso](Imagenes/Permiso_Conexion.PNG)
-12. Durante la ejecución se mostraran los resultados de ejecución de cada celda de código de los cuadernos.
-13. Esperar varios minutos
-14. Al final la ejecución la `TFM_MetroPT3\04_Resultados` contendrá todos archivos y OTs creadas
+06. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb` en `Google Colab`.  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/Notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb)
+07. Seleccionar tipo de entorno de ejecución `GPU` necesario para el Cuaderno_07. ![Entorno](Imagenes/Entorno_GPU.PNG)  
+    7.1. Seleccion de entorno:  
+    * Pulsar sobre la opción desplegable ▼
+    * Seleccionar `Cambiar tipo de entorno de ejecución`
+    * Seleccionar un tipo de entorno GPU.(En nuestro caso T4 por usar cuantas gratuitas de google)
+    ![Select](Imagenes/Seleccion_GPU.PNG)
+    * Guardar la selección.
+08. Ejecutar todas las celdas del Notebook. ![Ejecutar](Imagenes/Ejecutar_Todas.PNG)  
+    8.1. Aceptar advertencia de ejecución de Código no creado por google
+09. Otorga permisos de acceso a `Google Drive`. ![Permiso](Imagenes/Permiso_Conexion.PNG)
+10. Durante la ejecución se mostraran los resultados de ejecución de cada celda de código de los cuadernos.
+11. Esperar varios minutos
+12. Al final la ejecución la `TFM_MetroPT3\04_Resultados` contendrá todos archivos y OTs creadas
    
 ---
 
