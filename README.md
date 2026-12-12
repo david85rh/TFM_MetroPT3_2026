@@ -131,16 +131,13 @@ TFM_MetroPT3_2026/
 ```
 06. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb` en `Google Colab`.  
    [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/Notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb)
-07. Seleccionar tipo de entorno de ejecución `GPU` necesario para el Cuaderno_07.  
-![Entorno](Imagenes/Entorno_GPU.PNG)    
-* Seleccion de entorno:  
+07. Seleccionar tipo de entorno de ejecución `GPU` necesario para el Cuaderno_07.![Entorno](Imagenes/Entorno_GPU.PNG)    
+* Selección de entorno de ejecución:  
     * Pulsar sobre la opción desplegable ▼
     * Seleccionar `Cambiar tipo de entorno de ejecución`
-    * Seleccionar un tipo de entorno GPU.(En nuestro caso T4 por usar cuantas gratuitas de google)
-    ![Select](Imagenes/Seleccion_GPU.PNG)
+    * Seleccionar un tipo de entorno GPU.(En nuestro caso `GPU T4` por utilizar cuentas gratuitas de google)![Select](Imagenes/Seleccion_GPU.PNG)  
     * Guardar la selección.
-08. Ejecutar todas las celdas del Notebook.  
-![Ejecutar](Imagenes/Ejecutar_Todas.PNG)  
+08. Ejecutar todas las celdas del Notebook.![Ejecutar](Imagenes/Ejecutar_Todas.PNG)  
     * Aceptar advertencia de ejecución de Código no creado por google
 09. Otorga permisos de acceso a `Google Drive`. ![Permiso](Imagenes/Permiso_Conexion.PNG)
 10. Durante la ejecución se mostraran los resultados de ejecución de cada celda de código de los cuadernos.
