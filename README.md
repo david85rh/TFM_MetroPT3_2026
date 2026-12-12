@@ -129,7 +129,7 @@ TFM_Metro-PT3-2026/
     |   └── fallos.csv                                          # Listado de fallos y parámetros comunes
     |   └── metropt+3+dataset.zip                               # DataSet (Telemetría Febrero-->Agosto 2020)
 ```
-7. Abrir el cuaderno orquestador `Google Colab`. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/)
+7. Abrir el cuaderno orquestador `Google Colab`. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM-Metro-PT3-2026/blob/main/src/notebooks/)
 8. Seleccionar tipo de entorno de pruebas(GPU). ![Entorno](Imagenes/Entorno_GPU.PNG)  
    8.1. Seleccion de entorno:
    * Pulsar sobre la opción desplegable ▼
