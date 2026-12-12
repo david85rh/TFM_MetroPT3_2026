@@ -97,7 +97,7 @@ TFM_Metro-PT3-2026/
 * **Lenguaje:** Python 3.x
 * **Entorno de desarrollo:** Google Colab & Google Drive (`TFM_MetroPT3`)
 * **Análisis y Machine Learning:** `pandas`, `numpy`, `scikit-learn`, `scipy`
-* **Deep Learning / PLN:** `PyTorch` / `TensorFlow` (Autoencoders), modelos de lenguaje para redacción estructurada de órdenes de trabajo
+* **Deep Learning / PLN:** `PyTorch` / `TensorFlow`, `Qwen3` (Autoencoders), modelos de lenguaje para redacción estructurada de órdenes de trabajo
 * **Visualización:** `matplotlib`, `seaborn`
 * **Reproducilidad:** `IPython`, `nbformat`
 
