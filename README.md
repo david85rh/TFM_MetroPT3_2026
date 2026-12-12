@@ -60,7 +60,7 @@ Este repositorio contiene el desarrollo técnico y los cuadernos de experimentac
 El flujo técnico está dividido en cuadernos secuenciales ejecutables en **Google Colab** acompañados de un cuaderno "orquestador" encargado de ejecutar el resto de cuadernos de forma secuencial en el orden correcto.(vinculados a la carpeta compartida `TFM_MetroPT3`):
 
 ```text
-TFM_Metro-PT3-2026/
+TFM_MetroPT3_2026/
 ├── Imagenes/
 │   ├──...                                                  # Imágenes de Apoyo para redacción del fichero (readme.md)
 ├── metropt+3+dataset/
