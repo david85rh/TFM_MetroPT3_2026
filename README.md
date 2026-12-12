@@ -110,7 +110,7 @@ TFM_MetroPT3_2026/
 02. Crear carpeta compartida `TFM_MetroPT3` en `Google Drive`
 03. Copiar el dataset completo descargado `metropt+3+dataset.zip` en la carpeta creada anteriormente.
 04. Copiar todos los ficheros del repositorio `src` en la carpeta creada anteriormente.
-05. Verificar estructura de fichero en `TFM_MetroPT3`.
+05. Verificar la estructura de fichero en `TFM_MetroPT3`.
 ```text
     TFM_MetroPT3/
     ├── 04_Resultados/
