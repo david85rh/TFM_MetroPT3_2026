@@ -122,9 +122,15 @@ TFM_Metro-PT3-2026/
     |   └── metropt+3+dataset.zip                                      # Listado de fallos y parametros comunes
 ```
 7. Abrir el cuaderno orquestador `Google Colab`.
-8. Seleccionar tipo de entorno de pruebas(GPU).![Entorno](Imagenes/Entorno_GPU.png)
-9. Ejecutar todas las celdas del Notebook.
-10. Otorga permisos de acceso a `Google Drive`
+8. Seleccionar tipo de entorno de pruebas(GPU). ![Entorno](Imagenes/Entorno_GPU.PNG)  
+   8.1. Seleccion de entorno:
+   * Pulsar sobre la opción desplegable ▼
+   * Seleccionar `Cambiar tipo de entorno de ejecución`
+   * Seleccionar un tipo de entorno GPU.(En nuestro caso T4 por usar cuantas gratuitas de google)
+   * ![Select](Imagenes/Seleccion_GPU.PNG)
+   * Guardar la selección.
+10. Ejecutar todas las celdas del Notebook. ![Ejecutar](Imagenes/Ejecutar_Todas.PNG)
+11. Otorga permisos de acceso a `Google Drive`
    
 ---
 
