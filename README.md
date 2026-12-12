@@ -71,7 +71,7 @@ TFM_MetroPT3_2026/
 |   |   ├── 06_OT_alarmas_reales_Autoencoder/
 |   |   |   └── ...                                         # Ordenes de Trabajo (OT) de los fallos reales usados por el Cuaderno_07
 |   ├── notebooks/
-│   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT_3.ipynb     # Orquestador, ejecución secuencial de todos los cuadernos
+│   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb     # Orquestador, ejecución secuencial de todos los cuadernos
 │   |   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb      # Carga, revisión de registros, huecos y calidad del dataset
 │   |   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb        # Análisis de los 4 fallos, datos congelados y marcha continua
 │   |   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
@@ -115,9 +115,9 @@ TFM_MetroPT3_2026/
     TFM_MetroPT3/
     ├── 04_Resultados/
     |   |   ├── 06_OT_alarmas_reales_Autoencoder/
-    |   |   |   └── ...                                         # Ordenes de Trabajo (OT) de los fallos reales usados por el Cuaderno_07
+    |   |   |   └── ...                                         # 4 Ordenes de Trabajo (OT) de los 4 fallos reales usados por el Cuaderno_07
     |   ├── notebooks/
-    │   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT_3.ipynb     # Orquestador, ejecución secuencial de todos los cuadernos
+    │   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb     # Orquestador, ejecución secuencial de todos los cuadernos
     │   |   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb      # Carga, revisión de registros, huecos y calidad del dataset
     │   |   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb        # Análisis de los 4 fallos, datos congelados y marcha continua
     │   |   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
@@ -129,7 +129,7 @@ TFM_MetroPT3_2026/
     |   └── fallos.csv                                          # Listado de fallos y parámetros comunes
     |   └── metropt+3+dataset.zip                               # DataSet (Telemetría Febrero-->Agosto 2020)
 ```
-7. Abrir el cuaderno orquestador `Google Colab`. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM-Metro-PT3-2026/blob/main/src/notebooks/)
+7. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb` en `Google Colab`.  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v01.ipynb)
 8. Seleccionar tipo de entorno de pruebas(GPU). ![Entorno](Imagenes/Entorno_GPU.PNG)  
    8.1. Seleccion de entorno:
    * Pulsar sobre la opción desplegable ▼
