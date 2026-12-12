@@ -133,6 +133,9 @@ TFM_Metro-PT3-2026/
    * Guardar la selección.
 10. Ejecutar todas las celdas del Notebook. ![Ejecutar](Imagenes/Ejecutar_Todas.PNG)
 11. Otorga permisos de acceso a `Google Drive`
+12. Durante la ejecución se mostraran los resultados de ejecución de cada celda de código de los cuadernos.
+13. Esperar varios minutos
+14. Al final la ejecución la `04_Resultados` contendrá todos archivos y OTs creadas
    
 ---
 
