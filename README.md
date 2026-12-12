@@ -61,6 +61,11 @@ El flujo técnico está dividido en cuadernos secuenciales ejecutables en **Goog
 
 ```text
 TFM_Metro-PT3-2026/
+├── Imagenes/
+│   ├──...                                             # Imágenes de Apoyo para redacción del fichero (readme.md)
+├── metropt+3+dataset/
+│   ├── Data Description_Metro.pdf                     # Descripción original del Dataset
+|   └── Links_Descarga.md                              # Enlace para poder descargar el dataset completo(UCI) y un dataset reducido(Kaggle)
 ├── notebooks/
 │   ├── Cuaderno_00_Orquestador_TFM_MetroPT_3.ipynb     # Ejecución secuencial de todos los cuadernos
 │   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb      # Carga, revisión de registros, huecos y calidad del dataset
@@ -72,9 +77,6 @@ TFM_Metro-PT3-2026/
 |   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb   # Redacción OT con PLN a partir de los apartados definidos.
 │   ├── evaluacion_comun.py                             # Funciones de evaluación utilizadas en todos los notebooks
 |   └── fallos.csv                                      # Listado de fallos y parametros comunes
-├── metropt 3 dataset/
-│   ├── Data Description_Metro.pdf                     # Descripción original del Dataset
-|   └── Links_Descarga.md                              # Enlace para poder descargar el dataset completo(UCI) y un dataset reducido(Kaggle)
 ├── Resultados/
 │   ├──...                                             # Evidencias de pruebas realizadas
 └── README.md                                          # Descripción de contenido e intrucciones
