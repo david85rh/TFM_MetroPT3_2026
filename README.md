@@ -122,7 +122,7 @@ TFM_Metro-PT3-2026/
     |   └── metropt+3+dataset.zip                                      # Listado de fallos y parametros comunes
 ```
 7. Abrir el cuaderno orquestador `Google Colab`.
-8. seleccionar tipo de entorno de pruebas.
+8. Seleccionar tipo de entorno de pruebas(GPU).![Entorno](Imagenes/Entorno_GPU.png)
 9. Ejecutar todas las celdas del Notebook.
 10. Otorga permisos de acceso a `Google Drive`
    
