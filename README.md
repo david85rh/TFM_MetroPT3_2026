@@ -154,7 +154,7 @@ La carpeta `Resultados` del repositorio contiene los resultados y conclusiones d
 * 03_...: Ficheros resultado de la ejecución del `Cuaderno 03`
 * Resultados cuaderno 04: Ficheros resultado de la ejecución del `Cuaderno 04`
 *   └──`04_conclusiones_finales.md`: Conclusiones de la ejecución del `cuaderno 04`
-* > **05_...:Ficheros resultado de la ejecución del `Cuaderno 05`(Pendiente)**
+* > **05_...: Ficheros resultado de la ejecución del `Cuaderno 05`(Pendiente)**
 * 06_...: Ficheros resultado de la ejecución del `Cuaderno 06`
 * 06_OT_alarmas_reales_Autoencoder: Resultados Ejecución preliminar del `Cuaderno 06`
 * 06_OT_alarmas_reales_Autoencoder_q99: Resultados ejecución final `Cuaderno 06`.Las 3 OT con alarmas reales que salen del `Cuaderno 06 v07` (son la entrada de la ronda 2).
@@ -166,7 +166,7 @@ La carpeta `Resultados` del repositorio contiene los resultados y conclusiones d
 
 ## 💡Conclusiones: 
 
->** Pendiente Rellenar con Resumen de las conclusiones de la memória**
+> **Pendiente Rellenar con Resumen de las conclusiones de la memória**
 
 ---
 
