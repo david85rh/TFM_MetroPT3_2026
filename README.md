@@ -148,16 +148,25 @@ TFM_MetroPT3_2026/
    
 ---
  ## 📊Resultados: 
- La carpeta `Resultados` del repositorio contiene los resultados y conclusiones de la ejecución de cada uno de los cuadernos. Estos archivos son generados automáticamente tras la ejecución de todo el código fuente. Los ficheros y carpetas creadas por los cuadernos comienzan con una cabecera numérica que indican a que cuaderno/fase corresponden.
- 
-* 07_OT_redactadas_q99: ronda 2 (final) del 07. Los textos de Qwen3-4B y 1.7B, también los rechazados, los controles, la fluidez y las OT finales.
-* 07_OT_redactadas: ronda 1 (preliminar) del 07, con lo mismo.
-* 06_OT_alarmas_reales_Autoencoder_q99: las 3 OT con alarmas reales que salen del 06 v07 (son la entrada de la ronda 2).
-* 06_OT_ejemplos: las 4 OT de ejemplo del 06.
+La carpeta `Resultados` del repositorio contiene los resultados y conclusiones de la ejecución de cada uno de los cuadernos. Estos archivos son generados automáticamente tras la ejecución de todo el código fuente. Los ficheros y carpetas creadas por los cuadernos comienzan con una cabecera numérica que indican a que cuaderno/fase corresponden.
+* 01_...: Ficheros resultado de la ejecución del `Cuaderno 01`
+* 02_...: Ficheros resultado de la ejecución del `Cuaderno 02`
+* 03_...: Ficheros resultado de la ejecución del `Cuaderno 03`
+* Resultados cuaderno 04: Ficheros resultado de la ejecución del `Cuaderno 04`
+*   └──`04_conclusiones_finales.md`: Conclusiones de la ejecución del `cuaderno 04`
+* > **05_...:Ficheros resultado de la ejecución del `Cuaderno 05`(Pendiente)**
+* 06_...: Ficheros resultado de la ejecución del `Cuaderno 06`
+* 06_OT_alarmas_reales_Autoencoder: Resultados Ejecución preliminar del `Cuaderno 06`
+* 06_OT_alarmas_reales_Autoencoder_q99: Resultados ejecución final `Cuaderno 06`.Las 3 OT con alarmas reales que salen del `Cuaderno 06 v07` (son la entrada de la ronda 2).
+* 06_OT_ejemplos: Las 4 OT de ejemplo del `Cuaderno 06`.
+* 07_OT_redactadas: Resultados ejecución preliminar `cuaderno 07`.
+* 07_OT_redactadas_q99: Resultados ejecución final `cuaderno 07`. Los textos de Qwen3-4B y 1.7B, también los rechazados, los controles, la fluidez y las OT finales.
 
 ---
 
 ## 💡Conclusiones: 
+
+>** Pendiente Rellenar con Resumen de las conclusiones de la memória**
 
 ---
 
