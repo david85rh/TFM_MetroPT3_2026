@@ -1,0 +1,17 @@
+﻿fallo;conjunto;ciclos;ausentes_antes_imputar;ausentes_despues_imputar
+1;entrenamiento;2531;201;0
+1;calibracion;524;16;0
+1;validacion;6105;874;0
+1;evaluacion;142;1;0
+2;entrenamiento;3800;218;0
+2;calibracion;655;171;0
+2;validacion;4701;701;0
+2;evaluacion;192;10;0
+3;entrenamiento;3895;218;0
+3;calibracion;672;182;0
+3;validacion;4588;690;0
+3;evaluacion;229;5;0
+4;entrenamiento;5583;610;0
+4;calibracion;834;95;0
+4;validacion;2736;384;0
+4;evaluacion;207;100;0

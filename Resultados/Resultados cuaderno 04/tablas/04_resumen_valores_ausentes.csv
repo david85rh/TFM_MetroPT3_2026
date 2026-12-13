@@ -1,0 +1,10 @@
+﻿variable;tipo;ausentes;ausentes_pct;mediana;p95;maximo
+descenso_presion_parada_bar;Variable de ciclo;1210;12,171813700834926;1,17;1,468;1,814
+duracion_ciclo_min;Variable de ciclo;0;0,0;21,1333;35,2;722,6667
+duracion_marcha_min;Variable de ciclo;0;0,0;9,1;10,0833;712,5833
+corriente_media_marcha_A;Variable de ciclo;0;0,0;4,2992;4,4469;5,9254
+duracion_parada_min;Variable de ciclo;0;0,0;11,8833;25,95;38,65
+presion_inicio_parada_bar;Variable de ciclo;0;0,0;9,262;9,556;10,046
+presion_arranque_bar;Variable de ciclo;0;0,0;8,094;8,142;10,018
+temp_aceite_media_C;Variable de ciclo;0;0,0;64,4324;69,2923;76,7632
+descenso_presion_ausente;Indicador de ausencia;0;0,0;0,0;1,0;1,0
