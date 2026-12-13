@@ -81,6 +81,8 @@ TFM_MetroPT3_2026/
 |   |   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb   # Redacción OT con PLN a partir de los apartados definidos.
 │   ├── evaluacion_comun.py                                 # Funciones de evaluación utilizadas en todos los notebooks
 |   └── fallos.csv                                          # Listado de fallos y parámetros comunes
+├── Resultados/
+│   ├──...                                                  # Resultados y conclusiones de ejecución de cada cuaderno
 └── README.md                                               # Descripción de contenido e instrucciones
 ```
 
@@ -144,6 +146,19 @@ TFM_MetroPT3_2026/
 11. Esperar varios minutos
 12. Al final la ejecución la `TFM_MetroPT3\04_Resultados` contendrá todos archivos y OTs creadas
    
+---
+ ## 📊Resultados: 
+ La carpeta `Resultados` del repositorio contiene los resultados y conclusiones de la ejecución de cada uno de los cuadernos. Estos archivos son generados automáticamente tras la ejecución de todo el código fuente. Los ficheros y carpetas creadas por los cuadernos comienzan con una cabecera numérica que indican a que cuaderno/fase corresponden.
+ 
+* 07_OT_redactadas_q99: ronda 2 (final) del 07. Los textos de Qwen3-4B y 1.7B, también los rechazados, los controles, la fluidez y las OT finales.
+* 07_OT_redactadas: ronda 1 (preliminar) del 07, con lo mismo.
+* 06_OT_alarmas_reales_Autoencoder_q99: las 3 OT con alarmas reales que salen del 06 v07 (son la entrada de la ronda 2).
+* 06_OT_ejemplos: las 4 OT de ejemplo del 06.
+
+---
+
+## 💡Conclusiones: 
+
 ---
 
 ## 👥 Equipo y reparto de bloques
