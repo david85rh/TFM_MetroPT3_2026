@@ -1,0 +1,8 @@
+﻿caso;alarmas;episodios esperados;episodios obtenidos;correcto
+Sin alarmas;0;0;0;True
+Una sola alarma;1;1;1;True
+Alarmas duplicadas (misma hora);3;1;1;True
+Separadas justo 12 h;2;1;1;True
+Separadas 12 h y 1 min;2;2;2;True
+Cadena: 10 h + 10 h (20 h en total);3;1;1;True
+Dos grupos separados por 30 h;4;2;2;True

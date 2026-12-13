@@ -1,0 +1,16 @@
+﻿indicador;descripcion;unidad
+duracion_parada_min;Duración de la parada (compresor parado, sin cargar);min
+tiempo_carga_min;Tiempo en carga en cada ciclo;min
+presion_max_bar;Presión máxima de los depósitos al terminar la carga;bar
+caida_purga_bar;Caída de presión de los depósitos en cada purga de las torres;bar
+min_carga_sin_cambio_torre;Minutos en carga seguidos sin que cambie la torre del secador;min
+min_oil_level_0;Minutos seguidos con Oil_level = 0 y el compresor en servicio;min
+temp_aceite_carga_C;Temperatura del aceite durante la carga;°C
+corriente_carga_A;Corriente media del motor durante la carga;A
+min_orden_carga_sin_corriente;Minutos con orden de carga (COMP = 0) y corriente ≈ 0;min
+min_carga_sin_compresion;Minutos con COMP = 0, corriente de vacío (≈ 4 A) y TP2 ≈ 0;min
+min_carga_sobre_10_2;Minutos en carga con la presión por encima de 10,2 bar;min
+min_bajo_8_2_sin_carga;Minutos con depósitos < 8,2 bar, COMP = 1 y corriente ≈ 0;min
+horas_congelado;Horas con datos congelados (valores idénticos);h
+min_divergencia_presiones;Minutos sin carga con TP3, Reservoirs y H1 separados más de 0,1 bar;min
+min_H1_en_carga;Minutos en carga con H1 por encima de 0,5 bar;min

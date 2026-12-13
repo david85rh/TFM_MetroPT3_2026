@@ -1,0 +1,8 @@
+caso,diagnóstico,G,origen_G,banda,prioridad,plazo,correcto
+"Fuga en circuito (G4), < 24 h",CIR-01,4,Gravedad del modo de fallo,< 24 h,P1,≤ 24 h,True
+"Empate circuito/purga (G4), 7–30 días","CIR-01, SEC-01",4,Gravedad más alta de los candidatos,7–30 días,P2,≤ 72 h,True
+"Anomalía sin diagnóstico (G3), 1–7 días",—,3,Anomalía sin diagnóstico (se trata como G3),1–7 días,P2,≤ 72 h,True
+"Desgaste compresor (G2), sin banda",CMP-02,2,Gravedad del modo de fallo,"1–7 días (por defecto, sin estimación de la Capa 1)",P3,≤ 2 semanas,True
+"Solo datos congelados (G1), < 24 h",INS-01,1,Gravedad del modo de fallo,< 24 h,P3,≤ 2 semanas,True
+"Congelados + indicios de fuga (hereda G4), < 24 h",INS-01,4,Datos congelados: hereda la gravedad más alta de los modos descartados (CIR-01),< 24 h,P1,≤ 24 h,True
+"Fallo eléctrico motor (G3), > 30 días",MOT-01,3,Gravedad del modo de fallo,> 30 días,P4,Próximo mantenimiento programado,True
