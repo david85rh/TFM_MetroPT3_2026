@@ -22,7 +22,7 @@ Este repositorio contiene el desarrollo técnico y los cuadernos de experimentac
 
 ---
 
-### Arquitectura funcional
+## 🏗️ Arquitectura funcional
 
 ```text
 ┌─────────────────────────────────────────────────────────────┐
@@ -96,7 +96,7 @@ TFM_MetroPT3_2026/
 
 ---
 
-## 🛠️ Stack tecnológico
+## 🔗 Stack tecnológico
 
 * **Lenguaje:** Python 3.x
 * **Entorno de desarrollo:** Google Colab & Google Drive (`TFM_MetroPT3`)
@@ -147,7 +147,7 @@ TFM_MetroPT3_2026/
 12. Al final la ejecución la `TFM_MetroPT3\04_Resultados` contendrá todos archivos y OTs creadas
    
 ---
- ## 📊Resultados: 
+ ## 📊 Resultados: 
 La carpeta `Resultados` del repositorio contiene los resultados y conclusiones de la ejecución de cada uno de los cuadernos. Estos archivos son generados automáticamente tras la ejecución de todo el código fuente. Los ficheros y carpetas creadas por los cuadernos comienzan con una cabecera numérica que indican a que cuaderno/fase corresponden.
 * 01_...: Ficheros resultado de la ejecución del `Cuaderno 01`
 * 02_...: Ficheros resultado de la ejecución del `Cuaderno 02`
@@ -164,7 +164,7 @@ La carpeta `Resultados` del repositorio contiene los resultados y conclusiones d
 
 ---
 
-## 💡Conclusiones: 
+## 💡 Conclusiones: 
 
 > **Pendiente Rellenar con Resumen de las conclusiones de la memória**
 
