@@ -1,4 +1,4 @@
-# Conclusiones del cuaderno 06
+# 💡 Conclusiones del cuaderno 06
 
 La Capa 2 convierte el AMFE de la APU en un sistema de diagnóstico por reglas que, a partir de una alerta, propone el modo de fallo, su prioridad y una orden de trabajo determinista. **Verificado:** el sistema aplica correctamente las reglas (17 casos de prueba, 16 casos límite del motor y 7 de la fusión de alarmas, todos superados) y la matriz de prioridad es coherente (7 casos).
 
