@@ -1,0 +1,12 @@
+﻿elemento;resultado;justificacion
+Particiones temporales;Correcto en código fuente;Separación entrenamiento, calibración y previa
+Imputación;Correcto en código fuente;Medianas del conjunto de entrenamiento
+Escalado;Correcto en código fuente;StandardScaler ajustado con entrenamiento
+Autoencoder;Correcto en código fuente;Ajuste exclusivo con X_train
+Umbral q99;Correcto en código fuente;Percentil calculado sobre calibración
+Regla de alarma;Correcto en código fuente;Puntuación mayor o igual que umbral
+Validación interna;Limitación;Sin separación cronológica explícita
+Etiquetas de zona;Retrospectivo;Utilizan fechas históricas de fallo
+Puntuaciones históricas;Limitación;19593 registros anteriores a la disponibilidad teórica del modelo y umbral
+Validación prospectiva integral;No demostrada;Requiere evaluación causal de toda la arquitectura
+Utilización operativa RUL;Deshabilitada;Evidencia predictiva insuficiente

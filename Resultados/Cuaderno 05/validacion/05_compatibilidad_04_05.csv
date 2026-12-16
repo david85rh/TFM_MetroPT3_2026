@@ -1,0 +1,5 @@
+﻿fallo;detectado_04;detectado_05;coincidencia_deteccion;coincidencia_fecha;antelacion_04_h;antelacion_05_h;diferencia_antelacion_h;coincidencia_umbral;HI_coherente_q99
+1;True;True;True;True;62.11;62,11;0,0;True;True
+2;False;False;True;;;;;True;
+3;True;True;True;True;46.4925;46,4925;0,0;True;True
+4;True;True;True;True;54.1775;54,1775;0,0;True;True

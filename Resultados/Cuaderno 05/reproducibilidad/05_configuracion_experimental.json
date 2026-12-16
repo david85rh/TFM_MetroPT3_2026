@@ -1,0 +1,102 @@
+{
+    "proyecto": "TFM MetroPT3 2026",
+    "cuaderno": "05",
+    "version_cuaderno": "v02",
+    "version_interfaz": "1.0_experimental",
+    "version_adaptador": "1.0_experimental",
+    "modo_ejecucion": "independiente",
+    "fecha_registro_utc": "2026-12-16T09:08:50.439438+00:00",
+    "version_git_origen": "d8887322df10cb01eb24f3be0c080d5e0956ade8",
+    "repositorio": {
+        "coincidencia_version_git": true,
+        "archivos_versionados_modificados": false,
+        "detalle_modificaciones": []
+    },
+    "entorno": {
+        "python": "3.13.18",
+        "sistema": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "arquitectura": "x86_64",
+        "librerias": {
+            "numpy": "2.4.6",
+            "pandas": "2.2.3",
+            "scipy": "1.16.3",
+            "scikit-learn": "1.6.1",
+            "matplotlib": "3.10.0",
+            "pyarrow": "23.0.1",
+            "Pillow": "13.0.0",
+            "ipython": "7.34.0",
+            "ipykernel": "6.17.1",
+            "nbformat": "5.11.1"
+        }
+    },
+    "configuracion_experimental": {
+        "modelo": "Autoencoder",
+        "politica": "q99",
+        "ventana_previa_dias": 3,
+        "cola_calibracion_dias": 14,
+        "k_vecinos_RUL": 15,
+        "valores_k_sensibilidad": [
+            5,
+            10,
+            15,
+            20,
+            30,
+            50
+        ],
+        "variables_RUL": [
+            "health_index",
+            "health_index_smoothed"
+        ],
+        "horizonte_experimental_h": 72
+    },
+    "resultados": {
+        "eventos_historicos": 4,
+        "registros_indicadores_salud": 39764,
+        "registros_interfaz_C06": 20171,
+        "predicciones_RUL_experimentales": 853,
+        "tablas_cientificas": 24,
+        "indicadores_principales": 29,
+        "figuras_cientificas": 10
+    },
+    "trazabilidad": {
+        "archivos_entrada": 6,
+        "rutas_reutilizadas_B1_1": true,
+        "busquedas_adicionales": false,
+        "huellas_sha256_actuales_generadas": true,
+        "integridad_inicial_final_verificada": true,
+        "estado_integridad": "Coincidencia inicial-final verificada"
+    },
+    "estado_validacion": {
+        "cortes_temporales_contrastados": true,
+        "compatibilidad_C04_C05": true,
+        "adaptador_funcional": true,
+        "adaptador_probado_sobre_alarmas": true,
+        "exportacion_validada": true,
+        "resultados_cientificos_exportados": true,
+        "indicadores_cientificos_completos": true,
+        "figuras_cientificas_validadas": true,
+        "vinculacion_directa_codigo_resultados": false,
+        "validacion_prospectiva_integral": false,
+        "integracion_OT_real": false,
+        "reproducibilidad_entorno_limpio": true
+    },
+    "politica_operativa": {
+        "RUL_validado_operativamente": false,
+        "priorizacion_automatica_RUL": false,
+        "reduccion_prioridad_AMFE": false,
+        "banda_operativa": "No estimable"
+    },
+    "alcance": "Investigación retrospectiva experimental",
+    "estado_revision_metodologica": "Conclusiones históricas aplicables al código fuente verificado",
+    "validacion_integral_entorno_limpio": "Ejecución satisfactoria desde entorno limpio, confirmada por el autor",
+    "confirmacion_reproducibilidad": {
+        "confirmada_por_autor": true,
+        "fecha_confirmacion_utc": "2026-12-16T09:10:42.766260+00:00",
+        "version_cuaderno": "v02",
+        "modo_ejecucion": "independiente",
+        "version_git": "d8887322df10cb01eb24f3be0c080d5e0956ade8",
+        "comprobaciones_internas": 106,
+        "comprobaciones_internas_correctas": 106,
+        "comprobaciones_fallidas": 0
+    }
+}

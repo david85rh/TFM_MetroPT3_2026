@@ -1,0 +1,21 @@
+﻿escenario;politica;ciclos_normales_evaluados;estimaciones_generadas;estimaciones_pct;bandas_urgentes;bandas_urgentes_pct;abstenciones;abstencion_pct
+F2;Sin filtro;1374;1374;100,0;0;0,0;0;0,0
+F2;Filtro q99;1374;8;0,5822416302765648;0;0,0;1366;99,41775836972343
+F2;Filtro calidad;1374;0;0,0;0;0,0;1374;100,0
+F2;Filtro combinado;1374;0;0,0;0;0,0;1374;100,0
+F2;Política operativa;1374;0;0,0;0;0,0;1374;100,0
+F3;Sin filtro;113;113;100,0;15;13,274336283185843;0;0,0
+F3;Filtro q99;113;2;1,7699115044247788;0;0,0;111;98,23008849557522
+F3;Filtro calidad;113;0;0,0;0;0,0;113;100,0
+F3;Filtro combinado;113;0;0,0;0;0,0;113;100,0
+F3;Política operativa;113;0;0,0;0;0,0;113;100,0
+F4;Sin filtro;1836;1836;100,0;226;12,309368191721132;0;0,0
+F4;Filtro q99;1836;14;0,7625272331154684;0;0,0;1822;99,23747276688452
+F4;Filtro calidad;1836;108;5,88235294117647;0;0,0;1728;94,11764705882352
+F4;Filtro combinado;1836;0;0,0;0;0,0;1836;100,0
+F4;Política operativa;1836;0;0,0;0;0,0;1836;100,0
+Global;Sin filtro;3323;3323;100,0;241;7,252482696358712;0;0,0
+Global;Filtro q99;3323;24;0,7222389407162202;0;0,0;3299;99,27776105928378
+Global;Filtro calidad;3323;108;3,250075233222991;0;0,0;3215;96,74992476677701
+Global;Filtro combinado;3323;0;0,0;0;0,0;3323;100,0
+Global;Política operativa;3323;0;0,0;0;0,0;3323;100,0

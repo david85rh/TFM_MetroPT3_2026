@@ -1,0 +1,134 @@
+[
+    {
+        "version_adaptador": "1.0_experimental",
+        "fuente": "Cuaderno 05",
+        "alcance": "Evaluacion retrospectiva",
+        "fallo_referencia": 1,
+        "fecha_solicitada": "2020-04-15T09:53:24",
+        "informacion_disponible": true,
+        "RUL_operativo_h": null,
+        "banda_temporal_operativa": "No estimable",
+        "banda_cuaderno06": null,
+        "RUL_validado_operativamente": false,
+        "permitir_priorizacion_automatica_RUL": false,
+        "permitir_reducir_prioridad_AMFE": false,
+        "estado": "Informacion recuperada",
+        "indice_ciclo": 3080,
+        "fecha_observacion": "2020-04-15T09:53:24",
+        "configuracion": {
+            "modelo": "Autoencoder",
+            "politica": "q99",
+            "w_dias": 3,
+            "cola_dias": 14
+        },
+        "indicadores_salud": {
+            "HI_instantaneo": 37.851569675869456,
+            "HI_suavizado": 88.9662323238943,
+            "tasa_degradacion_HI_h": null,
+            "perdida_salud_24h": null
+        },
+        "informacion_anomalia": {
+            "alarma_q99": true,
+            "puntuacion": 0.8339615385251782,
+            "umbral_q99": 0.5079251900304964,
+            "ratio_anomalia": 1.641898363960067
+        },
+        "disponibilidad": {
+            "HI_instantaneo": true,
+            "HI_suavizado": true,
+            "tasa_degradacion": false,
+            "perdida_salud_24h": false
+        },
+        "estado_RUL": "Experimental - No validado operativamente",
+        "motivo_limitacion_RUL": "Evidencia predictiva insuficiente",
+        "advertencia_metodologica": "Indicadores retrospectivos. No constituyen una validación prospectiva del estado futuro del equipo."
+    },
+    {
+        "version_adaptador": "1.0_experimental",
+        "fuente": "Cuaderno 05",
+        "alcance": "Evaluacion retrospectiva",
+        "fallo_referencia": 3,
+        "fecha_solicitada": "2020-06-03T11:30:27",
+        "informacion_disponible": true,
+        "RUL_operativo_h": null,
+        "banda_temporal_operativa": "No estimable",
+        "banda_cuaderno06": null,
+        "RUL_validado_operativamente": false,
+        "permitir_priorizacion_automatica_RUL": false,
+        "permitir_reducir_prioridad_AMFE": false,
+        "estado": "Informacion recuperada",
+        "indice_ciclo": 4950,
+        "fecha_observacion": "2020-06-03T11:30:27",
+        "configuracion": {
+            "modelo": "Autoencoder",
+            "politica": "q99",
+            "w_dias": 3,
+            "cola_dias": 14
+        },
+        "indicadores_salud": {
+            "HI_instantaneo": 1.0505146400742966,
+            "HI_suavizado": 92.88646650118031,
+            "tasa_degradacion_HI_h": 0.17628913545164884,
+            "perdida_salud_24h": null
+        },
+        "informacion_anomalia": {
+            "alarma_q99": true,
+            "puntuacion": 133.27580668718838,
+            "umbral_q99": 1.4149460766099768,
+            "ratio_anomalia": 94.19143873418804
+        },
+        "disponibilidad": {
+            "HI_instantaneo": true,
+            "HI_suavizado": true,
+            "tasa_degradacion": true,
+            "perdida_salud_24h": false
+        },
+        "estado_RUL": "Experimental - No validado operativamente",
+        "motivo_limitacion_RUL": "Evidencia predictiva insuficiente",
+        "advertencia_metodologica": "Indicadores retrospectivos. No constituyen una validación prospectiva del estado futuro del equipo."
+    },
+    {
+        "version_adaptador": "1.0_experimental",
+        "fuente": "Cuaderno 05",
+        "alcance": "Evaluacion retrospectiva",
+        "fallo_referencia": 4,
+        "fecha_solicitada": "2020-07-13T08:19:21",
+        "informacion_disponible": true,
+        "RUL_operativo_h": null,
+        "banda_temporal_operativa": "No estimable",
+        "banda_cuaderno06": null,
+        "RUL_validado_operativamente": false,
+        "permitir_priorizacion_automatica_RUL": false,
+        "permitir_reducir_prioridad_AMFE": false,
+        "estado": "Informacion recuperada",
+        "indice_ciclo": 7051,
+        "fecha_observacion": "2020-07-13T08:19:21",
+        "configuracion": {
+            "modelo": "Autoencoder",
+            "politica": "q99",
+            "w_dias": 3,
+            "cola_dias": 14
+        },
+        "indicadores_salud": {
+            "HI_instantaneo": 49.07348917623486,
+            "HI_suavizado": 84.81903391088677,
+            "tasa_degradacion_HI_h": null,
+            "perdida_salud_24h": null
+        },
+        "informacion_anomalia": {
+            "alarma_q99": true,
+            "puntuacion": 0.9144864852894066,
+            "umbral_q99": 0.8812118072051509,
+            "ratio_anomalia": 1.0377601364532207
+        },
+        "disponibilidad": {
+            "HI_instantaneo": true,
+            "HI_suavizado": true,
+            "tasa_degradacion": false,
+            "perdida_salud_24h": false
+        },
+        "estado_RUL": "Experimental - No validado operativamente",
+        "motivo_limitacion_RUL": "Evidencia predictiva insuficiente",
+        "advertencia_metodologica": "Indicadores retrospectivos. No constituyen una validación prospectiva del estado futuro del equipo."
+    }
+]

@@ -1,0 +1,4 @@
+﻿archivo;registros_originales;registros_recuperados;columnas;tamano_MB;validacion
+05_indicadores_salud.parquet;39764;39764;24;2,047858238220215;Correcta
+05_interfaz_cuaderno06.parquet;20171;20171;31;1,0844917297363281;Correcta
+05_rul_experimental.parquet;853;853;58;0,1129465103149414;Correcta

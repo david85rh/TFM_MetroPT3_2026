@@ -1,0 +1,111 @@
+﻿bloque;comprobacion;resultado
+B0;Modo de ejecución reconocido;Correcto
+B0;Directorio del proyecto disponible;Correcto
+B0;Directorio de salida C05 disponible;Correcto
+B0.2;Seis archivos de entrada identificados;Correcto
+B0.2;Archivos de entrada disponibles;Correcto
+B1.1;Integridad inicial de archivos verificada;Correcto
+B10.3;Integridad SHA256 inicial-final;Correcto
+B10.3;Coincidencia de versiones Git;Correcto
+B1;Correspondencia de registros HI con datos temporales;Correcto
+B1;Ausencia de claves duplicadas en indicadores HI;Correcto
+B1;Correspondencia con eventos históricos disponibles;Correcto
+B2;HI dentro del intervalo 0-100;Correcto
+B2;Correspondencia matemática HI y q99;Correcto
+B2;Ausencia de valores nulos en HI instantáneo;Correcto
+B3;HI suavizado dentro del intervalo 0-100;Correcto
+B3;Coherencia de disponibilidad: health_index;Correcto
+B3;Coherencia de disponibilidad: health_index_smoothed;Correcto
+B3;Coherencia de disponibilidad: degradation_rate;Correcto
+B3;Coherencia de disponibilidad: health_loss_24h;Correcto
+B5;Observaciones disponibles para RUL;Correcto
+B5;RUL real dentro del horizonte experimental;Correcto
+B5;Variables predictoras principales disponibles;Correcto
+B6.1;Correspondencia de predicciones LOFO;Correcto
+B6.1;Ausencia de claves duplicadas LOFO;Correcto
+B6.2;Correspondencia de predicciones cronológicas;Correcto
+B6.2;Exclusión del primer evento en validación cronológica;Correcto
+B6.2;Ausencia de claves duplicadas cronológicas;Correcto
+B6;Predicciones experimentales consolidadas;Correcto
+B6;Unicidad de predicciones consolidadas;Correcto
+B6;Estimaciones RUL válidas: LOFO;Correcto
+B6;Intervalos empíricos coherentes: LOFO;Correcto
+B6;Estimaciones RUL válidas: Cronológica;Correcto
+B6;Intervalos empíricos coherentes: Cronológica;Correcto
+B7.2.2;Configuraciones de sensibilidad evaluadas;Correcto
+B7.2.2;Unicidad de configuraciones de sensibilidad;Correcto
+B7.2.2;Configuración principal incluida en sensibilidad;Correcto
+B7.2.3;Correspondencia de ciclos normales auditados;Correcto
+B7.2.4;Evidencias de auditoría disponibles;Correcto
+B7.2.4;Trazabilidad de archivos auditados;Correcto
+B7.2.4.1;Auditoría de disponibilidad temporal;Correcto
+B7.2.4.1;Coherencia de cantidades auditadas;Correcto
+B7.2.4.1;Cortes temporales contrastados;Correcto
+B7.2.4.1;Disponibilidad temporal teórica de observaciones RUL;Correcto
+B8.1;Registros de interfaz Cuaderno 06;Correcto
+B8.1;Ausencia de claves duplicadas;Correcto
+B8.1;Disponibilidad temporal teórica de la interfaz;Correcto
+B8.1;Ausencia de variables objetivo en interfaz;Correcto
+B8.1;Correspondencia temporal de registros;Correcto
+B8.1;Banda compatible con C06 no asignada;Correcto
+B8.2;Compatibilidad C04-C05 validada;Correcto
+B8.2;Coincidencia de detecciones originales;Correcto
+B8.2;Coincidencia de umbrales originales;Correcto
+B8.2;Coincidencia de fechas de primera alarma;Correcto
+B8.2;Coincidencia de antelaciones;Correcto
+B8.2;Coherencia matemática HI en alarmas originales;Correcto
+B8.3;Adaptador funcional validado;Correcto
+B8.3;Correspondencia de contextos históricos recuperados;Correcto
+B8.3;Adaptador probado sobre alarmas históricas;Correcto
+B8.4;Exportación C05 validada;Correcto
+B8.4;Archivos Parquet verificados;Correcto
+B8.4;Correspondencia de registros Parquet;Correcto
+B8.4;Diccionario de datos completo;Correcto
+B8.4;Módulo Python exportado disponible;Correcto
+B8.4;Documentación técnica de integración disponible;Correcto
+B9.1;Resultados científicos exportados;Correcto
+B9.1;Tablas científicas exportadas;Correcto
+B9.1;Indicadores principales consolidados;Correcto
+B9.1;Indicadores científicos completos;Correcto
+B9.1;Ausencia de tablas pendientes;Correcto
+B9.1;Archivos CSV científicos disponibles;Correcto
+B9.2;Figuras científicas generadas;Correcto
+B9.2;Validación técnica de figuras;Correcto
+B9.2;Resolución PNG de 300 DPI;Correcto
+B9.2;Catálogo de figuras validado;Correcto
+B9.2;Archivos gráficos y catálogo disponibles;Correcto
+B9.2;Ausencia de archivos gráficos residuales;Correcto
+B10.3;Documentación de reproducibilidad generada;Correcto
+B10.3;Trazabilidad de entradas registrada;Correcto
+B10.3;Configuración experimental exportada;Correcto
+B10.3;Archivos de reproducibilidad disponibles;Correcto
+B10.3;Versión del cuaderno registrada;Correcto
+B10.3;Modo de ejecución documentado;Correcto
+Política RUL;RUL operativo deshabilitado;Correcto
+Política RUL;Ausencia de estimaciones operativas;Correcto
+Política RUL;Priorización automática deshabilitada;Correcto
+Política RUL;Reducción de prioridad AMFE deshabilitada;Correcto
+Política RUL;Banda operativa no estimable;Correcto
+Política RUL;Restricciones operativas documentadas;Correcto
+Histórico v01;Eventos históricos;Correcto
+Histórico v01;Registros indicadores HI;Correcto
+Histórico v01;Observaciones disponibles para RUL;Correcto
+Histórico v01;Predicciones LOFO;Correcto
+Histórico v01;Predicciones cronológicas;Correcto
+Histórico v01;Predicciones RUL consolidadas;Correcto
+Histórico v01;Configuraciones de sensibilidad;Correcto
+Histórico v01;Ciclos normales evaluados;Correcto
+Histórico v01;Registros interfaz C06;Correcto
+Histórico v01;Contextos históricos recuperados;Correcto
+Histórico v01;Disponibilidad parcial de variables temporales;Correcto
+Histórico v01;MAE baseline LOFO;Correcto
+Histórico v01;MAE k-NN LOFO;Correcto
+Histórico v01;MAE baseline cronológico;Correcto
+Histórico v01;MAE k-NN cronológico;Correcto
+Histórico v01;Recall urgente LOFO (%);Correcto
+Histórico v01;Recall urgente cronológico (%);Correcto
+Histórico v01;Bandas urgentes sobre ciclos normales (%);Correcto
+Validación externa;Vinculación directa código-resultados históricos;Pendiente
+Validación externa;Validación prospectiva integral;Pendiente
+Validación externa;Integración con OT real del Cuaderno 06;Pendiente
+Validación externa;Reproducibilidad v02 desde entorno limpio;Correcto

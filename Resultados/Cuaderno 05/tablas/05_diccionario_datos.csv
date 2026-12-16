@@ -1,0 +1,114 @@
+﻿archivo;columna;tipo_dato;unidad;descripcion;valores_nulos;uso
+05_indicadores_salud.parquet;fallo_referencia;int64;;Identificador retrospectivo del modelo de referencia.;0;Investigación
+05_indicadores_salud.parquet;indice_ciclo;int64;;Identificador del ciclo físico del compresor.;0;Investigación
+05_indicadores_salud.parquet;inicio_ciclo;datetime64[ns];;Fecha y hora de inicio del ciclo.;0;Investigación
+05_indicadores_salud.parquet;siguiente_arranque;datetime64[ns];;Fecha y hora del siguiente arranque.;0;Investigación
+05_indicadores_salud.parquet;fecha;datetime64[ns];;Marca temporal de disponibilidad de la observación.;0;Investigación
+05_indicadores_salud.parquet;zona;object;;Etiqueta retrospectiva de condición operativa.;0;Investigación
+05_indicadores_salud.parquet;segmento_temporal;int64;;Identificador del segmento utilizado en cálculos temporales.;0;Investigación
+05_indicadores_salud.parquet;puntuacion;float64;;Puntuación de anomalía del Autoencoder.;0;Investigación
+05_indicadores_salud.parquet;umbral;Float64;;Umbral de anomalía correspondiente a q99.;0;Investigación
+05_indicadores_salud.parquet;health_index;Float64;Puntos HI;Indicador de salud instantáneo, escala 0–100.;0;Investigación
+05_indicadores_salud.parquet;health_index_smoothed;float64;Puntos HI;Indicador de salud suavizado, escala 0–100.;624;Investigación
+05_indicadores_salud.parquet;degradation_rate;float64;Puntos HI/h;Tasa temporal de degradación del indicador de salud.;9160;Investigación
+05_indicadores_salud.parquet;health_loss_24h;float64;Puntos HI;Variación de salud calculada para un horizonte de 24 horas.;15760;Investigación
+05_indicadores_salud.parquet;alarma_q99;boolean;;Estado de alarma según el umbral original.;0;Investigación
+05_indicadores_salud.parquet;modelo_q99_disponible_teoricamente;bool;;Indica si el ciclo es posterior o igual al corte teórico de calibración.;0;Investigación
+05_indicadores_salud.parquet;modelo;object;;Modelo de detección de anomalías.;0;Investigación
+05_indicadores_salud.parquet;politica;object;;Política de selección del umbral.;0;Investigación
+05_indicadores_salud.parquet;w_dias;int64;Días;Duración de la ventana previa al fallo, en días.;0;Investigación
+05_indicadores_salud.parquet;cola_dias;int64;Días;Duración de la cola de calibración, en días.;0;Investigación
+05_indicadores_salud.parquet;version_interfaz;object;;Versión del esquema de integración.;0;Investigación
+05_indicadores_salud.parquet;HI_disponible;bool;;Disponibilidad del HI instantáneo.;0;Investigación
+05_indicadores_salud.parquet;HI_suavizado_disponible;bool;;Disponibilidad del HI suavizado.;0;Investigación
+05_indicadores_salud.parquet;tasa_disponible;bool;;Disponibilidad de la tasa de degradación.;0;Investigación
+05_indicadores_salud.parquet;perdida_24h_disponible;bool;;Disponibilidad de la pérdida de salud en 24 horas.;0;Investigación
+05_interfaz_cuaderno06.parquet;fallo_referencia;int64;;Identificador retrospectivo del modelo de referencia.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;indice_ciclo;int64;;Identificador del ciclo físico del compresor.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;inicio_ciclo;datetime64[ns];;Fecha y hora de inicio del ciclo.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;siguiente_arranque;datetime64[ns];;Fecha y hora del siguiente arranque.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;fecha;datetime64[ns];;Marca temporal de disponibilidad de la observación.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;segmento_temporal;int64;;Identificador del segmento utilizado en cálculos temporales.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;puntuacion;float64;;Puntuación de anomalía del Autoencoder.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;umbral;Float64;;Umbral de anomalía correspondiente a q99.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;health_index;Float64;Puntos HI;Indicador de salud instantáneo, escala 0–100.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;health_index_smoothed;float64;Puntos HI;Indicador de salud suavizado, escala 0–100.;274;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;degradation_rate;float64;Puntos HI/h;Tasa temporal de degradación del indicador de salud.;4869;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;health_loss_24h;float64;Puntos HI;Variación de salud calculada para un horizonte de 24 horas.;8130;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;alarma_q99;boolean;;Estado de alarma según el umbral original.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;modelo_q99_disponible_teoricamente;bool;;Indica si el ciclo es posterior o igual al corte teórico de calibración.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;modelo;object;;Modelo de detección de anomalías.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;politica;object;;Política de selección del umbral.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;w_dias;int64;Días;Duración de la ventana previa al fallo, en días.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;cola_dias;int64;Días;Duración de la cola de calibración, en días.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;version_interfaz;object;;Versión del esquema de integración.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;HI_disponible;bool;;Disponibilidad del HI instantáneo.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;HI_suavizado_disponible;bool;;Disponibilidad del HI suavizado.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;tasa_disponible;bool;;Disponibilidad de la tasa de degradación.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;perdida_24h_disponible;bool;;Disponibilidad de la pérdida de salud en 24 horas.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;RUL_operativo_h;float64;Horas;RUL autorizado para uso operativo. Actualmente nulo.;20171;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;banda_temporal_operativa;object;;Banda autorizada para uso operativo. No estimable.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;banda_cuaderno06;string;;Campo compatible con la interfaz del Cuaderno 06.;20171;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;estado_RUL;object;;Estado de validación del estimador experimental.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;permitir_priorizacion_automatica_RUL;bool;;Autorización de priorización mediante RUL. False.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;permitir_reducir_prioridad_AMFE;bool;;Autorización de reducción de prioridad AMFE. False.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;motivo_limitacion_RUL;object;;Justificación de las restricciones de utilización.;0;Integración retrospectiva
+05_interfaz_cuaderno06.parquet;alcance_validacion;object;;Alcance metodológico de la información.;0;Integración retrospectiva
+05_rul_experimental.parquet;fallo_evaluado;int64;;Evento reservado para evaluación experimental.;0;Investigación
+05_rul_experimental.parquet;indice_ciclo;int64;;Identificador del ciclo físico del compresor.;0;Investigación
+05_rul_experimental.parquet;fecha;datetime64[ns];;Marca temporal de disponibilidad de la observación.;0;Investigación
+05_rul_experimental.parquet;health_index;Float64;Puntos HI;Indicador de salud instantáneo, escala 0–100.;0;Investigación
+05_rul_experimental.parquet;health_index_smoothed;float64;Puntos HI;Indicador de salud suavizado, escala 0–100.;0;Investigación
+05_rul_experimental.parquet;degradation_rate;float64;Puntos HI/h;Tasa temporal de degradación del indicador de salud.;294;Investigación
+05_rul_experimental.parquet;health_loss_24h;float64;Puntos HI;Variación de salud calculada para un horizonte de 24 horas.;490;Investigación
+05_rul_experimental.parquet;RUL_real_h;float64;Horas;Tiempo real restante hasta el fallo. Variable objetivo.;0;Investigación
+05_rul_experimental.parquet;banda_real;object;;Banda temporal real utilizada para evaluación.;0;Investigación
+05_rul_experimental.parquet;RUL_baseline_h;float64;Horas;Estimación de referencia basada en la mediana histórica.;0;Investigación
+05_rul_experimental.parquet;baseline_lower_h;float64;Horas;Percentil P10 del conjunto de entrenamiento.;0;Investigación
+05_rul_experimental.parquet;baseline_upper_h;float64;Horas;Percentil P90 del conjunto de entrenamiento.;0;Investigación
+05_rul_experimental.parquet;RUL_h;float64;Horas;Mediana del RUL de los vecinos históricos.;0;Investigación
+05_rul_experimental.parquet;RUL_lower_h;float64;Horas;Percentil inferior P10 de los vecinos.;0;Investigación
+05_rul_experimental.parquet;RUL_upper_h;float64;Horas;Percentil superior P90 de los vecinos.;0;Investigación
+05_rul_experimental.parquet;amplitud_intervalo_h;float64;Horas;Diferencia entre los percentiles P90 y P10.;0;Investigación
+05_rul_experimental.parquet;distancia_minima;float64;;Distancia mínima a los vecinos históricos.;0;Investigación
+05_rul_experimental.parquet;distancia_media;float64;;Distancia media a los vecinos históricos.;0;Investigación
+05_rul_experimental.parquet;distancia_maxima;float64;;Distancia máxima a los vecinos históricos.;0;Investigación
+05_rul_experimental.parquet;eventos_vecinos;int64;;Número de eventos históricos representados.;0;Investigación
+05_rul_experimental.parquet;proporcion_evento_dominante;float64;Proporción;Proporción de vecinos del evento más representado.;0;Investigación
+05_rul_experimental.parquet;k_vecinos;int64;;Número de vecinos utilizado por el estimador.;0;Investigación
+05_rul_experimental.parquet;banda_baseline;object;;Banda temporal estimada mediante el baseline.;0;Investigación
+05_rul_experimental.parquet;banda_estimada;object;;Banda temporal estimada mediante k-NN.;0;Investigación
+05_rul_experimental.parquet;error_knn_h;float64;Horas;RUL estimado menos RUL real, en horas.;0;Investigación
+05_rul_experimental.parquet;error_baseline_h;float64;Horas;RUL baseline menos RUL real, en horas.;0;Investigación
+05_rul_experimental.parquet;fold;float64;;Identificador de la iteración LOFO.;381;Investigación
+05_rul_experimental.parquet;estrategia_A;object;;Banda experimental basada en la mediana.;0;Investigación
+05_rul_experimental.parquet;estrategia_B;object;;Banda experimental conservadora basada en P10.;0;Investigación
+05_rul_experimental.parquet;intervalo_ambiguo;bool;;Indica si el intervalo cruza el límite de 24 horas.;0;Investigación
+05_rul_experimental.parquet;estrategia_C;object;;Banda experimental basada en el intervalo P10–P90.;0;Investigación
+05_rul_experimental.parquet;diversidad_suficiente;bool;;Cumplimiento del requisito de diversidad histórica.;0;Investigación
+05_rul_experimental.parquet;concentracion_admisible;bool;;Cumplimiento del límite de concentración de vecinos.;0;Investigación
+05_rul_experimental.parquet;amplitud_admisible;bool;;Cumplimiento del límite de amplitud del intervalo.;0;Investigación
+05_rul_experimental.parquet;criterios_admisibles;bool;;Cumplimiento conjunto de criterios experimentales.;0;Investigación
+05_rul_experimental.parquet;estrategia_D;object;;Banda experimental con criterios de abstención.;0;Investigación
+05_rul_experimental.parquet;tipo_validacion;object;;Procedimiento de evaluación: LOFO o cronológico.;0;Investigación
+05_rul_experimental.parquet;version_politica_rul;object;;Versión de la política de utilización del RUL.;0;Investigación
+05_rul_experimental.parquet;RUL_experimental_h;float64;Horas;Estimación experimental del RUL, en horas.;0;Investigación
+05_rul_experimental.parquet;RUL_experimental_P10_h;float64;Horas;Límite inferior empírico del RUL experimental.;0;Investigación
+05_rul_experimental.parquet;RUL_experimental_P90_h;float64;Horas;Límite superior empírico del RUL experimental.;0;Investigación
+05_rul_experimental.parquet;banda_experimental_puntual;object;;Banda experimental correspondiente a la mediana.;0;Investigación
+05_rul_experimental.parquet;banda_experimental_conservadora;object;;Banda experimental correspondiente a P10.;0;Investigación
+05_rul_experimental.parquet;banda_experimental_intervalo;object;;Banda experimental determinada por el intervalo.;0;Investigación
+05_rul_experimental.parquet;banda_experimental_abstencion;object;;Banda experimental con control de abstención.;0;Investigación
+05_rul_experimental.parquet;HI_disponible;boolean;;Disponibilidad del HI instantáneo.;0;Investigación
+05_rul_experimental.parquet;HI_suavizado_disponible;bool;;Disponibilidad del HI suavizado.;0;Investigación
+05_rul_experimental.parquet;tasa_disponible;bool;;Disponibilidad de la tasa de degradación.;0;Investigación
+05_rul_experimental.parquet;perdida_24h_disponible;bool;;Disponibilidad de la pérdida de salud en 24 horas.;0;Investigación
+05_rul_experimental.parquet;calidad_experimental_admisible;bool;;Resultado de los criterios experimentales de calidad.;0;Investigación
+05_rul_experimental.parquet;RUL_validado_operativamente;bool;;Indica si existe validación operativa suficiente.;0;Investigación
+05_rul_experimental.parquet;motivo_limitacion_RUL;object;;Justificación de las restricciones de utilización.;0;Investigación
+05_rul_experimental.parquet;RUL_operativo_h;float64;Horas;RUL autorizado para uso operativo. Actualmente nulo.;853;Investigación
+05_rul_experimental.parquet;banda_temporal_operativa;object;;Banda autorizada para uso operativo. No estimable.;0;Investigación
+05_rul_experimental.parquet;estado_RUL;object;;Estado de validación del estimador experimental.;0;Investigación
+05_rul_experimental.parquet;permitir_priorizacion_automatica_RUL;bool;;Autorización de priorización mediante RUL. False.;0;Investigación
+05_rul_experimental.parquet;permitir_reducir_prioridad_AMFE;bool;;Autorización de reducción de prioridad AMFE. False.;0;Investigación
+05_rul_experimental.parquet;eventos_train_disponibles;float64;;Número de eventos anteriores disponibles.;472;Investigación

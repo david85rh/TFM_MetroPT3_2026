@@ -1,0 +1,30 @@
+﻿area;indicador;valor;unidad;bloque;interpretacion
+Health Index;ROC-AUC media HI instantáneo;0,6417928798557728;AUC;B7.2.1;Capacidad discriminativa retrospectiva
+Health Index;ROC-AUC media HI suavizado;0,6564910931431318;AUC;B7.2.1;Capacidad discriminativa retrospectiva
+Health Index;Mejora absoluta del suavizado;0,014698213287358985;AUC;B7.2.1;Mejora exploratoria
+Health Index;Cobertura media previa al fallo;97,85923298159116;%;B7.2.1;Disponibilidad del indicador
+RUL;MAE baseline - LOFO;18,153107344632765;h;B6;Estimador de referencia
+RUL;MAE k-NN - LOFO;17,013728225047082;h;B6;Estimación experimental
+RUL;Mejora MAE - LOFO;6,276496348282532;%;B6;Valor negativo indica empeoramiento
+RUL;Recall urgente - LOFO;4,411764705882353;%;B6;Capacidad de identificación de urgencias
+RUL;Cobertura P10-P90 - LOFO;62,07627118644068;%;B6;Intervalos empíricos no calibrados
+RUL;MAE baseline - Cronológica;18,75960046660834;h;B6;Estimador de referencia
+RUL;MAE k-NN - Cronológica;20,925150918635172;h;B6;Estimación experimental
+RUL;Mejora MAE - Cronológica;-11,543691753358297;%;B6;Valor negativo indica empeoramiento
+RUL;Recall urgente - Cronológica;9,375;%;B6;Capacidad de identificación de urgencias
+RUL;Cobertura P10-P90 - Cronológica;49,343832020997375;%;B6;Intervalos empíricos no calibrados
+Incertidumbre;Recall urgente P10;35,15625;%;B6.3;Estrategia conservadora experimental
+Incertidumbre;Sobrepriorización P10;54,54545454545455;%;B6.3;Sobrepriorización dentro de la ventana previa
+Incertidumbre;Cobertura con abstención;0,5249343832020997;%;B6.3;Proporción de estimaciones aceptadas
+Ciclos normales;Ciclos normales evaluados;3323,0;ciclos;B7.2.3;Evaluación retrospectiva
+Ciclos normales;Bandas urgentes asignadas;241,0;ciclos;B7.2.3;Urgencias potencialmente injustificadas
+Ciclos normales;Porcentaje de bandas urgentes;7,252482696358712;%;B7.2.3;No equivale a una tasa industrial de falsas alarmas
+Auditoría;Disponibilidad - HI completo;50,726788049492;%;B7.2.4.1;Disponibilidad temporal teórica
+Auditoría;Disponibilidad - Evaluación B2.2;2,526924087207775;%;B7.2.4.1;Disponibilidad temporal teórica
+Auditoría;Disponibilidad - Dataset RUL;100,0;%;B7.2.4.1;Disponibilidad temporal teórica
+Auditoría;Disponibilidad - Ciclos normales B7.2.3;0,0;%;B7.2.4.1;Disponibilidad temporal teórica
+Integración;Registros de indicadores de salud;39764,0;registros;B8.1;Tabla completa de investigación
+Integración;Registros de interfaz C06;20171,0;registros;B8.1;Interfaz retrospectiva
+Integración;Predicciones experimentales RUL;853,0;registros;B8.1;Incluye LOFO y cronológica
+Integración;Coincidencia de detecciones;100,0;%;B8.2;Correspondencia con Cuaderno 04
+Integración;RUL operativo autorizado;0,0;registros;B8.4;Utilización automática deshabilitada

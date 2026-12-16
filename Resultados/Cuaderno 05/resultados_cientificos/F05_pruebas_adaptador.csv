@@ -1,0 +1,4 @@
+﻿fallo;indice_ciclo;fecha;HI_instantaneo;HI_suavizado;ratio_anomalia;informacion_disponible;banda_operativa;priorizacion_RUL
+1;3080;2020-04-15T09:53:24;37,851569675869456;88,9662323238943;1,641898363960067;True;No estimable;False
+3;4950;2020-06-03T11:30:27;1,0505146400742966;92,88646650118031;94,19143873418804;True;No estimable;False
+4;7051;2020-07-13T08:19:21;49,07348917623486;84,81903391088677;1,0377601364532207;True;No estimable;False

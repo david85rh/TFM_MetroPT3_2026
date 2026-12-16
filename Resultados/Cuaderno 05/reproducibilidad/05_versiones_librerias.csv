@@ -1,0 +1,11 @@
+﻿libreria;version
+numpy;2.4.6
+pandas;2.2.3
+scipy;1.16.3
+scikit-learn;1.6.1
+matplotlib;3.10.0
+pyarrow;23.0.1
+Pillow;13.0.0
+ipython;7.34.0
+ipykernel;6.17.1
+nbformat;5.11.1

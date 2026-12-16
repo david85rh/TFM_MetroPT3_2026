@@ -1,0 +1,433 @@
+{
+    "proyecto": "TFM MetroPT3 2026",
+    "cuaderno": "05",
+    "version_cuaderno": "v02",
+    "version_paquete": "v02",
+    "version_interfaz": "1.0_experimental",
+    "version_adaptador": "1.0_experimental",
+    "modo_ejecucion": "independiente",
+    "version_git_origen": "d8887322df10cb01eb24f3be0c080d5e0956ade8",
+    "fecha_generacion_utc": "2026-12-16T09:12:33.969784+00:00",
+    "configuracion": {
+        "modelo": "Autoencoder",
+        "politica": "q99",
+        "ventana_previa_dias": 3,
+        "cola_calibracion_dias": 14,
+        "k_vecinos_RUL": 15,
+        "valores_k_sensibilidad": [
+            5,
+            10,
+            15,
+            20,
+            30,
+            50
+        ],
+        "variables_RUL": [
+            "health_index",
+            "health_index_smoothed"
+        ],
+        "horizonte_experimental_h": 72
+    },
+    "registros": {
+        "indicadores_salud": 39764,
+        "interfaz_cuaderno06": 20171,
+        "RUL_experimental": 853,
+        "RUL_LOFO": 472,
+        "RUL_cronologico": 381,
+        "ciclos_normales_evaluados": 3323
+    },
+    "resultados_cientificos": {
+        "tablas": 24,
+        "indicadores": 29,
+        "figuras": 10
+    },
+    "validacion": {
+        "comprobaciones": 110,
+        "correctas": 107,
+        "fallidas": 0,
+        "pendientes": 3,
+        "comprobaciones_internas": 106,
+        "comprobaciones_internas_correctas": 106,
+        "porcentaje_validacion_interna": 100.0,
+        "validacion_interna_completada": true,
+        "integridad_entradas_inicial_final": true,
+        "integridad_entradas_cierre": true,
+        "resultados_historicos_verificados": true,
+        "compatibilidad_C04_C05": true,
+        "adaptador_C05_validado": true,
+        "exportacion_C05_validada": true,
+        "estructura_paquete_validada": true,
+        "ejecucion_entorno_limpio": "Confirmada",
+        "integracion_OT_real_C06": "Pendiente de comprobación",
+        "vinculacion_directa_codigo_resultados": false,
+        "validacion_prospectiva_integral": false,
+        "validaciones_pendientes": [
+            {
+                "bloque": "Validación externa",
+                "comprobacion": "Vinculación directa código-resultados históricos"
+            },
+            {
+                "bloque": "Validación externa",
+                "comprobacion": "Validación prospectiva integral"
+            },
+            {
+                "bloque": "Validación externa",
+                "comprobacion": "Integración con OT real del Cuaderno 06"
+            }
+        ]
+    },
+    "politica_operativa": {
+        "RUL_validado_operativamente": false,
+        "priorizacion_automatica_RUL": false,
+        "reduccion_prioridad_AMFE": false,
+        "banda_operativa": "No estimable"
+    },
+    "alcance": "Investigación retrospectiva experimental",
+    "integridad": {
+        "algoritmo": "SHA256",
+        "archivos_incluidos": 68,
+        "exclusion": "El manifiesto no incluye su propia huella."
+    },
+    "archivos": [
+        {
+            "archivo": "README.md",
+            "bytes": 3269,
+            "sha256": "923539393598d5c8aba0821b26c65cc5aff7e492f3b19c7f29e9797fb5756ebe"
+        },
+        {
+            "archivo": "figuras/00_catalogo_figuras.csv",
+            "bytes": 3038,
+            "sha256": "f9504df1fb1248e1345f6158afeace79310cef76795a1916c0e7da6ada1ca91c"
+        },
+        {
+            "archivo": "figuras/05_Fig01_Transformacion_HI.png",
+            "bytes": 164263,
+            "sha256": "52db53739222a4e5abd3012e6a4b67d695a6444469bc0ed0c17e258c378a6b9a"
+        },
+        {
+            "archivo": "figuras/05_Fig01_Transformacion_HI.svg",
+            "bytes": 15010,
+            "sha256": "96ec07cbec3d238a6799298ed1dc60fa461dd5e23e66e00140f0d97c76b13f8b"
+        },
+        {
+            "archivo": "figuras/05_Fig02_Comparacion_HI.png",
+            "bytes": 157339,
+            "sha256": "eb5386d2dbd6e6c570c53d463a5da3dc3ef491af1dcd0d21146af494624e89a2"
+        },
+        {
+            "archivo": "figuras/05_Fig02_Comparacion_HI.svg",
+            "bytes": 20732,
+            "sha256": "83494c68cf90b5f63359cb90eb888ee2d2a92a2f68320a5d559da29f0a77c468"
+        },
+        {
+            "archivo": "figuras/05_Fig03_Evolucion_previa_fallos.png",
+            "bytes": 510458,
+            "sha256": "a7e2887d0f5ee45a9aba19cc81a55a86a69417e1c5baf8c3c2e4668bc828cd0d"
+        },
+        {
+            "archivo": "figuras/05_Fig03_Evolucion_previa_fallos.svg",
+            "bytes": 69864,
+            "sha256": "45e36986c908b2b14c136303426717cf5ec51e5966255e3b913909b5eee5740b"
+        },
+        {
+            "archivo": "figuras/05_Fig04_RUL_real_estimado.png",
+            "bytes": 462293,
+            "sha256": "c8c20bc1363594196c2c4c1b0461d58cb3b04f7ed69004546e40824afeeed9c2"
+        },
+        {
+            "archivo": "figuras/05_Fig04_RUL_real_estimado.svg",
+            "bytes": 159031,
+            "sha256": "1a95b81eb16c31871e680e929c13bc2dca535a60b1b4186fce845608f5f1d717"
+        },
+        {
+            "archivo": "figuras/05_Fig05_Comparacion_MAE.png",
+            "bytes": 110327,
+            "sha256": "6e21628167927503ad9fca378c1b0586c2c6dc6d8b3eb5b54e1518c0ba3a6f1f"
+        },
+        {
+            "archivo": "figuras/05_Fig05_Comparacion_MAE.svg",
+            "bytes": 10135,
+            "sha256": "d982b7bac1ae339206cc86a585bd10fe9bd985a924408ae29e22088037251e5c"
+        },
+        {
+            "archivo": "figuras/05_Fig06_Matrices_confusion.png",
+            "bytes": 120234,
+            "sha256": "82447411e2d837bc307052b314eb3610e33737972dd4bb363b761d2d09281661"
+        },
+        {
+            "archivo": "figuras/05_Fig06_Matrices_confusion.svg",
+            "bytes": 28615,
+            "sha256": "52def277b6791fd70b12e49e4e625b0719aee5d40bff32f91f751b2502cc826c"
+        },
+        {
+            "archivo": "figuras/05_Fig07_Incertidumbre_abstencion.png",
+            "bytes": 159627,
+            "sha256": "b5b3fb23939bf249fbefecb2dca98847ad2b69ac95a80c14c2a524d3a929cf6c"
+        },
+        {
+            "archivo": "figuras/05_Fig07_Incertidumbre_abstencion.svg",
+            "bytes": 21385,
+            "sha256": "5acfa11979bb31673f680155289309e5cf8817af1b1c6ea7967caf6edf5c253a"
+        },
+        {
+            "archivo": "figuras/05_Fig08_Sensibilidad_k.png",
+            "bytes": 277589,
+            "sha256": "90a2ccd54de8bd42bb605e47047e3d13d6eab215e60855f6bbefdc2292e0615f"
+        },
+        {
+            "archivo": "figuras/05_Fig08_Sensibilidad_k.svg",
+            "bytes": 29691,
+            "sha256": "cc49895396701dfb05171086af233fdbe05815911988633b7f0d7f93fee28537"
+        },
+        {
+            "archivo": "figuras/05_Fig09_RUL_ciclos_normales.png",
+            "bytes": 218572,
+            "sha256": "76270be5264c3be048288c15304ccede4864eb487fb7cce470d7d683e32df052"
+        },
+        {
+            "archivo": "figuras/05_Fig09_RUL_ciclos_normales.svg",
+            "bytes": 13638,
+            "sha256": "f04faac642ed1567c42da990260f118aa3768486973d3d83651a9136114dd38f"
+        },
+        {
+            "archivo": "figuras/05_Fig10_Salud_primera_alarma.png",
+            "bytes": 128121,
+            "sha256": "cc151ef40e57e6aeedab65ca14eaa90e2d3ae08ad47bc0ed10c3ea3f021fbca2"
+        },
+        {
+            "archivo": "figuras/05_Fig10_Salud_primera_alarma.svg",
+            "bytes": 12011,
+            "sha256": "03a3f4adcfe7f3ad41e3f325854106d3a595f05e871667b167fb2e813aaed7c0"
+        },
+        {
+            "archivo": "integracion/05_contextos_salud_alarmas.json",
+            "bytes": 5172,
+            "sha256": "d64a67132d29ebfde9eadef918b455203c620b8b727805ab036f77426d9f10ef"
+        },
+        {
+            "archivo": "integracion/05_ejemplo_ot_enriquecida.json",
+            "bytes": 1931,
+            "sha256": "90a15d44343b979cdfb40bd5345acfa6974ca8ee9728d5d73528a05da87f426a"
+        },
+        {
+            "archivo": "integracion/README_integracion.md",
+            "bytes": 3047,
+            "sha256": "8aa4bba9b7181c0ac586a1e72d46486df3ebb094b69f42d815bfeac1fee108f4"
+        },
+        {
+            "archivo": "integracion/adaptador_cuaderno05.py",
+            "bytes": 11276,
+            "sha256": "813710149cad332338b8e1d0e403c742b7d53f8697fc2f27843083a40560a734"
+        },
+        {
+            "archivo": "reproducibilidad/05_configuracion_experimental.json",
+            "bytes": 3626,
+            "sha256": "76694cdad0111c4b03fb61d477b0e5194cd0d8451ccee03e830cdc400ab27c4d"
+        },
+        {
+            "archivo": "reproducibilidad/05_trazabilidad_entradas.csv",
+            "bytes": 1779,
+            "sha256": "03437e6c9e222b4ac913b84dbff85aaf7c9a108af2704ba7cdf83ed7478718ad"
+        },
+        {
+            "archivo": "reproducibilidad/05_versiones_librerias.csv",
+            "bytes": 172,
+            "sha256": "4d075e588e3f1e53520c4ccc0ca6b2839ed478915cd5077dc57117a93f429904"
+        },
+        {
+            "archivo": "reproducibilidad/requirements_cuaderno05.txt",
+            "bytes": 162,
+            "sha256": "e089a1e46a4b78cbc969821e2dbdd426d897711cfae28ba08450eef44f76c5a0"
+        },
+        {
+            "archivo": "resultados_cientificos/00_indicadores_principales.csv",
+            "bytes": 2777,
+            "sha256": "7563eaa237ee84e6b57a91022bb5b0bd93028989126eb0d0cc2050d74215fd92"
+        },
+        {
+            "archivo": "resultados_cientificos/00_indice_resultados_cientificos.csv",
+            "bytes": 2593,
+            "sha256": "5638c896cb9215e599d612ba148d1fed865e91176f710060df608a74ef1c2ab4"
+        },
+        {
+            "archivo": "resultados_cientificos/A01_HI_comparacion_ampliada.csv",
+            "bytes": 1473,
+            "sha256": "7c65def49c97283ca7b5c5eaa88a8647eb449b117021f19ffa55c84bc025c7d7"
+        },
+        {
+            "archivo": "resultados_cientificos/A02_HI_resumen_global.csv",
+            "bytes": 372,
+            "sha256": "30aa46f036cabbf9a850f23269cccd9bde17ebbf9060a2b4b3d396083a59ae49"
+        },
+        {
+            "archivo": "resultados_cientificos/A03_HI_comparacion_muestras.csv",
+            "bytes": 1207,
+            "sha256": "81993af3d8c85bf5d149c27fe0619b890b397b93821cac1b48a324f578e3f9ba"
+        },
+        {
+            "archivo": "resultados_cientificos/B01_variables_temporales.csv",
+            "bytes": 3449,
+            "sha256": "cc9e4d34ed94908cd7b49467a7c8149a794b5588e4e70a5c3079ae6ea797f809"
+        },
+        {
+            "archivo": "resultados_cientificos/C01_RUL_LOFO_eventos.csv",
+            "bytes": 1799,
+            "sha256": "b2b9e3549b6f5c6ba8474d01c62bf484afd46919b5a3a1b1b1503e773eb7271e"
+        },
+        {
+            "archivo": "resultados_cientificos/C02_RUL_LOFO_global.csv",
+            "bytes": 679,
+            "sha256": "0ef56cbd1f7f66f9b205d4dfc574b58f04b809064cc5ac22a690fa919f90005c"
+        },
+        {
+            "archivo": "resultados_cientificos/C03_RUL_cronologico_eventos.csv",
+            "bytes": 1433,
+            "sha256": "2c8f55f409da331e45e5e7e58676e38cdbbb166de5990b1eec5094c3bc1bed9e"
+        },
+        {
+            "archivo": "resultados_cientificos/C04_RUL_cronologico_global.csv",
+            "bytes": 645,
+            "sha256": "3e9fef920cf2e6b92f48621aaadb7e1f5fbb549e1fd10e1050207f234b442999"
+        },
+        {
+            "archivo": "resultados_cientificos/C05_RUL_comparacion_validaciones.csv",
+            "bytes": 1066,
+            "sha256": "511ffbb124f5e9c3a1dbc1bc4c80d3e4b5bf4881ae454c10ec7e75ed3fee494b"
+        },
+        {
+            "archivo": "resultados_cientificos/D01_estrategias_RUL.csv",
+            "bytes": 1689,
+            "sha256": "39d840372882a077bc3abc7905d10d54446e609a0ec21861f5703fee52f6eb83"
+        },
+        {
+            "archivo": "resultados_cientificos/D02_estrategias_comparables.csv",
+            "bytes": 1603,
+            "sha256": "8a41d988515b6c576e69e20feeb6697d78500e4bf505c81794069961d2477757"
+        },
+        {
+            "archivo": "resultados_cientificos/D03_motivos_abstencion.csv",
+            "bytes": 348,
+            "sha256": "ad5615ede0d93e38a8b0e4bd2884437e0c867d7df732235c3716deb81c800c24"
+        },
+        {
+            "archivo": "resultados_cientificos/D04_sensibilidad_k.csv",
+            "bytes": 4627,
+            "sha256": "939765d104b2479b38c85c04c99f1ce4c04aa21b29dc71b453d389190bdd4fbe"
+        },
+        {
+            "archivo": "resultados_cientificos/D05_sensibilidad_k_eventos.csv",
+            "bytes": 10029,
+            "sha256": "81bbc4eadbeaf3d7779087d7d748fce6d12079a16ecae2fe3b975243d5cc5073"
+        },
+        {
+            "archivo": "resultados_cientificos/D06_ciclos_normales.csv",
+            "bytes": 496,
+            "sha256": "d423e3a89f9a46c8078906bf1803f7df1a17ae67e7bb61c7b6413e466c66c277"
+        },
+        {
+            "archivo": "resultados_cientificos/D07_politicas_ciclos_normales.csv",
+            "bytes": 1292,
+            "sha256": "62410d60d761d05ba36f7607a3758a1549d490c352cea5b51c60120565b40fe2"
+        },
+        {
+            "archivo": "resultados_cientificos/E01_disponibilidad_temporal.csv",
+            "bytes": 258,
+            "sha256": "9ae3343525d87d8aee6c3b0853a40c43914b576b53ffc8934063550c21110f01"
+        },
+        {
+            "archivo": "resultados_cientificos/E02_conclusiones_auditoria.csv",
+            "bytes": 944,
+            "sha256": "2921538da802459d52bcd9fc1267c392527b7953887b00d3306193cd609d737e"
+        },
+        {
+            "archivo": "resultados_cientificos/F01_politica_RUL.csv",
+            "bytes": 150,
+            "sha256": "f308606ba0f3e2842a041cf909f988d32bfe31c6b846774c850150f96276339f"
+        },
+        {
+            "archivo": "resultados_cientificos/F02_interfaz_C06.csv",
+            "bytes": 192,
+            "sha256": "8b72ec66b0ee71220cfd7a837033eb78d122ee4c02d15ae626a489ef84cfe5f8"
+        },
+        {
+            "archivo": "resultados_cientificos/F03_compatibilidad_C04_C05.csv",
+            "bytes": 351,
+            "sha256": "ac55beaf16c16318b032a3fbff287565c9f52d969e2f0925377a263c5ad33f79"
+        },
+        {
+            "archivo": "resultados_cientificos/F04_salud_en_alarma.csv",
+            "bytes": 1724,
+            "sha256": "b372aaae10ef533c8fd741d90443aae690b114f2a2288fadbf1870098daac363"
+        },
+        {
+            "archivo": "resultados_cientificos/F05_pruebas_adaptador.csv",
+            "bytes": 444,
+            "sha256": "2dcc2de51481ca7d985ba7b470a6684960082c7832dd876dc85ea78b98c52f07"
+        },
+        {
+            "archivo": "resultados_cientificos/F06_validacion_exportacion.csv",
+            "bytes": 296,
+            "sha256": "7bd926003f4589f3b44f11c24f65063b9fd68d0793941039a9358937a833e71b"
+        },
+        {
+            "archivo": "tablas/05_diccionario_datos.csv",
+            "bytes": 14146,
+            "sha256": "ed53d715676bfdb0bcfa866baf1f57928b7e2209bed95cc64aca838c088a256b"
+        },
+        {
+            "archivo": "tablas/05_indicadores_salud.parquet",
+            "bytes": 2147335,
+            "sha256": "ffc8a1f5952dd04ee48904a0a84b57f253dd4adbf52ae8519eff52c86b4311db"
+        },
+        {
+            "archivo": "tablas/05_interfaz_cuaderno06.parquet",
+            "bytes": 1137172,
+            "sha256": "396b6e493104780fcc8538fa3117ee2927fe6539121948078861cc1fb9268d92"
+        },
+        {
+            "archivo": "tablas/05_rul_experimental.parquet",
+            "bytes": 118433,
+            "sha256": "8b8098460dfe3cc748d2aa4d26c43864752621a2ecb0a48266d179efc736951b"
+        },
+        {
+            "archivo": "tablas/05_salud_en_alarma.csv",
+            "bytes": 1724,
+            "sha256": "b372aaae10ef533c8fd741d90443aae690b114f2a2288fadbf1870098daac363"
+        },
+        {
+            "archivo": "validacion/05_compatibilidad_04_05.csv",
+            "bytes": 351,
+            "sha256": "ac55beaf16c16318b032a3fbff287565c9f52d969e2f0925377a263c5ad33f79"
+        },
+        {
+            "archivo": "validacion/05_conclusiones_auditoria.csv",
+            "bytes": 944,
+            "sha256": "2921538da802459d52bcd9fc1267c392527b7953887b00d3306193cd609d737e"
+        },
+        {
+            "archivo": "validacion/05_pruebas_adaptador.csv",
+            "bytes": 444,
+            "sha256": "2dcc2de51481ca7d985ba7b470a6684960082c7832dd876dc85ea78b98c52f07"
+        },
+        {
+            "archivo": "validacion/05_resumen_auditoria_temporal.csv",
+            "bytes": 258,
+            "sha256": "9ae3343525d87d8aee6c3b0853a40c43914b576b53ffc8934063550c21110f01"
+        },
+        {
+            "archivo": "validacion/05_validacion_exportacion.csv",
+            "bytes": 296,
+            "sha256": "7bd926003f4589f3b44f11c24f65063b9fd68d0793941039a9358937a833e71b"
+        },
+        {
+            "archivo": "validacion/05_validacion_figuras.csv",
+            "bytes": 846,
+            "sha256": "29e3e0132eec2969b0fcdce1229911441be166a78aca54abf432002ec98c4db4"
+        },
+        {
+            "archivo": "validacion/05_validacion_final.csv",
+            "bytes": 5921,
+            "sha256": "cf98c4b3611475273ea9d991e035fbca8e0c4c764b80bdbc1e19d62409e97c1f"
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+﻿tabla;variable_origen;bloque;descripcion;registros;columnas;estado
+A01_HI_comparacion_ampliada;df_hi_ampliado;B7.2.1;Capacidad discriminativa del Health Index;8;12;Disponible
+A02_HI_resumen_global;df_resumen_hi_ampliado;B7.2.1;Comparación global de indicadores de salud;2;8;Disponible
+A03_HI_comparacion_muestras;df_comparacion_muestras_hi;B7.2.1;Sensibilidad a la selección de la muestra;16;6;Disponible
+B01_variables_temporales;df_evaluacion_temporal;B3.2;Evaluación de variables temporales;16;14;Disponible
+C01_RUL_LOFO_eventos;df_metricas_lofo;B6.1;Resultados LOFO por evento;8;17;Disponible
+C02_RUL_LOFO_global;df_metricas_globales_lofo;B6.1;Resultados globales LOFO;2;16;Disponible
+C03_RUL_cronologico_eventos;df_metricas_cronologicas;B6.2;Resultados cronológicos por evento;6;17;Disponible
+C04_RUL_cronologico_global;df_metricas_globales_crono;B6.2;Resultados globales cronológicos;2;16;Disponible
+C05_RUL_comparacion_validaciones;df_comparacion_validaciones;B6.2;Comparación sobre los mismos ciclos;4;17;Disponible
+D01_estrategias_RUL;df_metricas_estrategias;B6.3;Estimación puntual, P10 y abstención;8;20;Disponible
+D02_estrategias_comparables;df_estrategias_comparables;B6.3;Comparación sobre muestra común;8;20;Disponible
+D03_motivos_abstencion;df_motivos_abstencion;B6.3;Criterios experimentales de abstención;7;8;Disponible
+D04_sensibilidad_k;df_sensibilidad_k;B7.2.2;Sensibilidad al número de vecinos;12;25;Disponible
+D05_sensibilidad_k_eventos;df_sensibilidad_k_evento;B7.2.2;Sensibilidad por evento histórico;42;20;Disponible
+D06_ciclos_normales;df_resumen_normales;B7.2.3;Comportamiento sobre ciclos normales;3;10;Disponible
+D07_politicas_ciclos_normales;df_politicas_normales;B7.2.3;Evaluación de políticas de utilización;20;9;Disponible
+E01_disponibilidad_temporal;df_resumen_auditoria_temporal;B7.2.4.1;Disponibilidad teórica de los modelos;4;5;Disponible
+E02_conclusiones_auditoria;df_conclusiones_auditoria;B7.2.4.1;Conclusiones metodológicas;11;3;Disponible
+F01_politica_RUL;df_resumen_politica;B7.1;Restricciones de utilización operativa;2;5;Disponible
+F02_interfaz_C06;df_resumen_interfaz;B8.1;Estructura de la interfaz;3;4;Disponible
+F03_compatibilidad_C04_C05;df_compatibilidad_04_05;B8.2;Compatibilidad entre cuadernos;4;10;Disponible
+F04_salud_en_alarma;df_salud_en_alarma;B8.2;Estado de salud en la primera alarma;3;33;Disponible
+F05_pruebas_adaptador;df_pruebas_adaptador;B8.3;Pruebas funcionales del adaptador;3;9;Disponible
+F06_validacion_exportacion;df_validacion_exportacion05;B8.4;Validación de los archivos exportados;3;6;Disponible
