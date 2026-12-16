@@ -2,10 +2,7 @@
 
 ## Resultados principales
 
-Configuración: **W3, cola de 14 días de calendario y fusión de 12 h**.
-
-![W3_Fallo_01](figuras/04_evolucion_temporal_F1.png)
-<sub>🤖 *Imagen generada automáticamente con ejecución del `Cuaderno 04`(Evolución Temporal Fallo 1.*</sub>  
+Configuración: **W3, cola de 14 días de calendario y fusión de 12 h**. 
 
 | Modelo | Política | Fallos detectados | Antelación mediana (h) | Falsas alarmas/semana: mediana [mín.–máx.] | Máximo tiempo Normal en alarma (%) |
 |---|---|---:|---:|---|---:|
@@ -15,6 +12,9 @@ Configuración: **W3, cola de 14 días de calendario y fusión de 12 h**.
 | Isolation Forest | q99 | 3/4 | 55,47 | 1,668 [0,819–5,022] | 2,781 |
 | Autoencoder | Operativa | 1/4 | 46,49 | 0,155 [0,000–0,227] | 0,090 |
 | Autoencoder | q99 | 3/4 | 54,18 | 2,530 [1,405–4,446] | 2,018 |
+
+![Puntuación](figuras/04_B8_puntuaciones_umbrales_alrededor_fallos_W3.pngg)
+<sub>🤖 *Imagen generada automáticamente con ejecución del `Cuaderno 04`(Evolución Temporal Fallo 1.*</sub> 
 
 La antelación se calcula únicamente sobre los fallos detectados. Las medianas y rangos describen ajustes con periodos solapados, no una tasa global ni intervalos de confianza.
 
