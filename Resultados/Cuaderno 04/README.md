@@ -13,7 +13,7 @@ Configuración: **W3, cola de 14 días de calendario y fusión de 12 h**.
 | Autoencoder | Operativa | 1/4 | 46,49 | 0,155 [0,000–0,227] | 0,090 |
 | Autoencoder | q99 | 3/4 | 54,18 | 2,530 [1,405–4,446] | 2,018 |
 
-![Puntuación](figuras/04_B8_puntuaciones_umbrales_alrededor_fallos_W3.pngg)
+![Puntuación](figuras/04_B8_puntuaciones_umbrales_alrededor_fallos_W3.png)
 <sub>🤖 *Imagen generada automáticamente con ejecución del `Cuaderno 04`(Evolución Temporal Fallo 1.*</sub> 
 
 La antelación se calcula únicamente sobre los fallos detectados. Las medianas y rangos describen ajustes con periodos solapados, no una tasa global ni intervalos de confianza.
