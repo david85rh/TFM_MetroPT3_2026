@@ -49,7 +49,7 @@ Resultados/
 |   |   ├── ...                                          # Resultados ejecución preliminar `cuaderno 07`.
 |   ├── 07_OT_redactadas_q99/
 |   |   ├── ...                                          # Resultados ejecución final `cuaderno 07`. Los textos de Qwen3-4B y 1.7B, también los rechazados, los controles, la fluidez y las OT finales.
-|   ├── ...                                              # Archivos y figuras creada por Redacción OT con PLN a partir de los apartados definidos.
+|   ├── OT-20200604-001.docx                             # Orden de Trabajo en formato *.docx creada por Redacción OT con PLN a partir de los apartados definidos.
 |   └── README.md                                        # Conclusiones Cuaderno 07
 └── README.md                                            # Descripción de contenido directorio Resultados
 ```
