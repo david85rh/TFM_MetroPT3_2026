@@ -15,7 +15,7 @@ En los 4 fallos el compresor deja de parar y la presión no llega a la de parada
 5. **Ventana W:** los episodios de la Previa aparecen entre ≈ 2 y ≈ 7 días antes del fallo y, en el F4, desde 14,6 h antes. La regla común (aprobada el 1/11) fija **W = 3 días como principal y 7 días como sensibilidad**. Con W = 3 días solo F3 y F4 tendrían un episodio previo; F1 y F2 exigen W ≥ 4,2 y 6,6 días. Para el F3 el máximo posible es ≈ 4,9 días.
 6. **Sensores redundantes:** COMP, MPG y DV_eletric son una sola señal (MPG igual a COMP en el 99,99 % de las lecturas; DV_eletric, su inversa), y TP3 y Reservoirs miden casi lo mismo (el 03 usa solo Reservoirs). Se pueden quitar MPG, DV_eletric y uno de TP3/Reservoirs sin perder información. TP2 y H1 siguen esa señal sin ser copias. Pressure_switch, Oil_level y Caudal_impulses apenas se relacionan con el resto.
 
-![Mapa Calor](002_mapa_calor_sensores.png)
+![Mapa Calor](02_mapa_calor_sensores.png)
 <sub>🤖 *Imagen generada automaticamente con ejecución del `Cuaderno 02`.*</sub>
 
 **Límites.** La fecha de reparación del fallo 1 no está confirmada y la del 2 es provisional (por verificar); las del 3 y el 4 son las de la UCI. No se sabe si los episodios Normales con firma de fallo (12/03, 28/03, 13/05, 19/05) son eventos que la tabla UCI no recoge: hay que consultarlo con Ricardo. Los datos congelados se detectan solo con TP3 y la temperatura del aceite. La correlación mide la redundancia entre sensores, no su utilidad para detectar fugas.
