@@ -1,5 +1,5 @@
  # 📊 Resultados: 
-Este directorio contiene los resultados y conclusiones de la ejecución de todos los cuadernos. Estos archivos son generados automáticamente tras la ejecución de todo el código fuente. Posteriormente estos ficheros se han agrupado en carpetas por `Cuaderno` y añadido un fichero con las conclusines de cada una de las fases/cuaderno.
+Este directorio contiene los resultados y conclusiones de la ejecución de todos los cuadernos. Estos archivos son generados automáticamente tras la ejecución de todo el código fuente. Posteriormente estos ficheros se han agrupado en carpetas por `Cuaderno` y añadido un fichero `README` con las conclusines de cada una de las fases/cuaderno.
 ---
 ## 🗂️ Estructura del directorio
 
