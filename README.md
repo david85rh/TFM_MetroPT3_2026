@@ -146,7 +146,7 @@ TFM_MetroPT3_2026/
 10. Durante la ejecución se mostraran los resultados de ejecución de cada celda de código de los cuadernos.
 11. Esperar varios minutos
 12. Al final la ejecución la `TFM_MetroPT3\04_Resultados` contendrá todos archivos y OTs creadas
-13. `Google Colab` solicitará la descarga de los resultados del cuaderno 05 
+13. `Google Colab` solicitará la descarga de los resultados del `Cuaderno 05`. 
    
 ---
  ## 📊 Resultados: 
