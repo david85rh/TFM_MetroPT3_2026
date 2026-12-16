@@ -1,5 +1,0 @@
-﻿fallo;hidden_layer_sizes;activation;solver;alpha;early_stopping;validation_fraction;max_iter;random_state
-1;(6, 3, 6);relu;adam;0,0001;True;0,15;2000;42
-2;(6, 3, 6);relu;adam;0,0001;True;0,15;2000;42
-3;(6, 3, 6);relu;adam;0,0001;True;0,15;2000;42
-4;(6, 3, 6);relu;adam;0,0001;True;0,15;2000;42
