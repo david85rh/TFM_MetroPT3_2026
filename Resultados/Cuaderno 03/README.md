@@ -1,0 +1,7 @@
+# 💡 Conclusiones del cuaderno 03
+
+El cuaderno convierte el registro de MetroPT-3 en una tabla única de **9.941 ciclos del compresor**, cada uno con 8 variables, la marca `marcha_continua` y una zona de la regla común para W = 3 d y W = 7 d. Con W = 3 d hay 9.171 ciclos Normales, 482 de Previa (entre 93 y 148 por fallo) y 288 de Recuperación; con W = 7 d, 8.529, 1.124 y 288. Los fallos y las zonas salen de `fallos.csv` y `evaluacion_comun.py`, los huecos y congelados se leen de 01 y 02, y los 444 ciclos poco fiables se descartan con motivo registrado. No hay imputación ni corte fijo entre referencia y evaluación. Los 22 ciclos que contienen una marcha continua se conservan señalados, y cada modelo decide si los usa.
+
+**Límites.** Hay solo cuatro fallos y la reparación de F2 es provisional. La zona Fallo no tiene ciclos válidos (solo 2 candidatos, ambos con corte), porque el compresor apenas para durante un fallo: se evalúa solo en Previa, y los episodios de marcha continua de la zona Fallo (6 de 7 sin ciclo válido) habrá que tratarlos aparte. El descenso de presión falta en el 12,2 % de los ciclos (en F4, el 49,6 % de los ciclos de Previa), por paradas de menos de 5 min, y no se imputa.
+
+**Siguiente paso.** Los cuadernos de modelado (O1 y O2) leen `03_ciclos.parquet` y entrenan solo con ciclos Normales anteriores a cada fallo.
