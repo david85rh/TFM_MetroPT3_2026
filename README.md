@@ -71,12 +71,12 @@ TFM_MetroPT3_2026/
 |   |   ├── 06_OT_alarmas_reales_Autoencoder/
 |   |   |   └── ...                                         # Ordenes de Trabajo (OT) de los fallos reales usados por el Cuaderno_07
 |   ├── Notebooks/
-│   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT3_v02.ipynb  # Orquestador, ejecución secuencial de todos los cuadernos
+│   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT3_v03.ipynb  # Orquestador, ejecución secuencial de todos los cuadernos
 │   |   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb      # Carga, revisión de registros, huecos y calidad del dataset
 │   |   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb        # Análisis de los 4 fallos, datos congelados y marcha continua
 │   |   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
 │   |   ├── Cuaderno_04_Modelos_no_supervisados_v01.ipynb   # Línea base, Isolation Forest y Autoencoder 
-|   |   ├── Cuaderno_05_Indicador_Salud_y_RUL_v01.ipynb     # Indicador de Salud, Tiempo restante de vida útil(RUL)
+|   |   ├── Cuaderno_05_Indicador_Salud_y_RUL_v02.ipynb     # Indicador de Salud, Tiempo restante de vida útil(RUL)
 │   |   ├── Cuaderno_06_Capa2_Diagnostico_y_OT_v07.ipynb    # Catálogo AMFE, motor de reglas, OT con tabla de datos
 |   |   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb   # Redacción OT con PLN a partir de los apartados definidos.
 │   ├── evaluacion_comun.py                                 # Funciones de evaluación utilizadas en todos los notebooks
@@ -120,12 +120,12 @@ TFM_MetroPT3_2026/
     |   |   ├── 06_OT_alarmas_reales_Autoencoder/
     |   |   |   └── ...                                         # 4 Ordenes de Trabajo (OT) de los 4 fallos reales usados por el Cuaderno_07
     |   ├── Notebooks/
-    │   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT3_v02.ipynb  # Orquestador, ejecución secuencial de todos los cuadernos
+    │   |   ├── Cuaderno_00_Orquestador_TFM_MetroPT3_v03.ipynb  # Orquestador, ejecución secuencial de todos los cuadernos
     │   |   ├── Cuaderno_01_Carga_y_verificacion_v02.ipynb      # Carga, revisión de registros, huecos y calidad del dataset
     │   |   ├── Cuaderno_02_Exploracion_fallos_v02.ipynb        # Análisis de los 4 fallos, datos congelados y marcha continua
     │   |   ├── Cuaderno_03_Preparacion_de_datos_v02.ipynb      # Extracción de ciclos, indicadores de fuga y regla común de evaluación
     │   |   ├── Cuaderno_04_Modelos_no_supervisados_v01.ipynb   # Línea base, Isolation Forest y Autoencoder 
-    |   |   ├── Cuaderno_05_Indicador_Salud_y_RUL_v01.ipynb     # Indicador de Salud, Tiempo restante de vida útil(RUL)
+    |   |   ├── Cuaderno_05_Indicador_Salud_y_RUL_v02.ipynb     # Indicador de Salud, Tiempo restante de vida útil(RUL)
     │   |   ├── Cuaderno_06_Capa2_Diagnostico_y_OT_v07.ipynb    # Catálogo AMFE, motor de reglas, OT con tabla de datos
     |   |   ├──Cuaderno_07_Capa2_PLN_y_Redaccion_OT_v03.ipynb   # Redacción OT con PLN a partir de los apartados definidos.
     │   ├── evaluacion_comun.py                                 # Funciones de evaluación utilizadas en todos los notebooks
@@ -133,7 +133,7 @@ TFM_MetroPT3_2026/
     |   └── metropt+3+dataset.zip                               # DataSet (Telemetría Febrero-->Agosto 2020)
 ```
 06. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v02.ipynb` en `Google Colab`.  
-   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/Notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v02.ipynb)
+   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/Notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v03.ipynb)
 07. Seleccionar tipo de entorno de ejecución `GPU` necesario para el Cuaderno_07.![Entorno](Imagenes/Entorno_GPU.PNG)    
 * Selección de entorno de ejecución:  
     * Pulsar sobre la opción desplegable ▼
