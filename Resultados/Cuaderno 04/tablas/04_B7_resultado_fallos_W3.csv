@@ -1,0 +1,13 @@
+﻿fallo,modelo,ciclos_previa_W3,ciclos_con_senal_q95,episodios_con_senal_q95,primera_senal_q95,antelacion_q95_h,fallo_con_senal_q95,ciclos_alarma_previa,episodios_alarma_previa,primera_alarma_operativa,antelacion_alarma_h,fallo_con_alarma_operativa
+1,Autoencoder,93,8,3,2020-04-15 02:27:11,69.54694444444445,True,3,2,2020-04-15 09:53:24,62.11,True
+1,Isolation_Forest,93,4,2,2020-04-15 02:27:11,69.54694444444445,True,1,1,2020-04-16 11:01:09,36.98083333333334,True
+1,Linea_base,93,10,1,2020-04-15 02:27:11,69.54694444444445,True,1,1,2020-04-16 11:01:09,36.98083333333334,True
+2,Autoencoder,124,12,1,2020-05-28 07:34:46,39.92055555555555,True,0,0,,,False
+2,Isolation_Forest,124,11,1,2020-05-28 07:34:46,39.92055555555555,True,0,0,,,False
+2,Linea_base,124,14,1,2020-05-28 07:34:46,39.92055555555555,True,0,0,,,False
+3,Autoencoder,148,2,2,2020-06-03 11:30:27,46.4925,True,1,1,2020-06-03 11:30:27,46.4925,True
+3,Isolation_Forest,148,4,2,2020-06-03 06:09:45,51.8375,True,1,1,2020-06-03 11:30:27,46.4925,True
+3,Linea_base,148,5,2,2020-06-03 06:09:45,51.8375,True,1,1,2020-06-03 11:30:27,46.4925,True
+4,Autoencoder,117,6,2,2020-07-12 19:22:57,67.1175,True,0,0,,,False
+4,Isolation_Forest,117,30,1,2020-07-12 16:53:27,69.60916666666667,True,0,0,,,False
+4,Linea_base,117,9,2,2020-07-12 19:22:57,67.1175,True,0,0,,,False
