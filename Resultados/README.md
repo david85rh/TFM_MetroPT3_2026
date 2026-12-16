@@ -15,10 +15,25 @@ Resultados/
 |   ├── ...                                              # Archivos y figuras creada por Extracción de ciclos, indicadores de fuga y regla común de evaluación
 |   └── README.md                                        # Conclusiones Cuaderno 03
 ├── Cuaderno 04/
-|   ├── ...                                              # Archivos y figuras creada por Línea base, Isolation Forest y Autoencoder 
+|   ├── figuras/
+|   |   └── ...                                          # Figuras creada por Línea base, Isolation Forest y Autoencoder 
+|   ├── tablas/
+|   |   └── ...                                          # Tablas creada por Línea base, Isolation Forest y Autoencoder
+|   ├── 04_registro_ejecucion.json                       # Registro de Ejecución creada por Línea base, Isolation Forest y Autoencoder 
 |   └── README.md                                        # Conclusiones Cuaderno 04
 ├── Cuaderno 05/
-|   ├── ...                                              # Archivos y figuras creada por Indicador de Salud, Tiempo restante de vida útil(RUL)
+|   ├── figuras/
+|   |   └── ...                                          # Figuras creada por Indicador de Salud, Tiempo restante de vida útil(RUL)
+|   ├── integracion/
+|   |   └── ...                                          # Resultados de integración con el siguiente Cuaderno
+|   ├── reproducibilidad/
+|   |   └── ...                                          # Ficheros de trazabilidad de ejecución
+|   ├── resultados_cientificos/
+|   |   └── ...                                          # Resultados cientificos creados por Indicador de Salud, Tiempo restante de vida útil(RUL)
+|   ├── tablas/
+|   |   └── ...                                          # Tablas creada por Indicador de Salud, Tiempo restante de vida útil(RUL)
+|   ├── validacion/
+|   |   └── ...                                          # Resultados de Validación Indicador de Salud, Tiempo restante de vida útil(RUL)
 |   └── README.md                                        # Conclusiones Cuaderno 05
 ├── Cuaderno 06/
 |   ├── 06_OT_alarmas_reales_Autoencoder/
