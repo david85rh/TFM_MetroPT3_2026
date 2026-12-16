@@ -1,0 +1,20 @@
+﻿;F1 Previa;F1 Control;F2 Previa;F2 Control;F3 Previa;F3 Control;F4 Previa;F4 Control
+CIR-01 · duracion_parada_min < P5;0.0;0.4;5.6;18.7;0.7;11.4;29.3;3.3
+CIR-01 · tiempo_carga_min > P95;4.3;2.9;5.6;2.6;3.4;2.9;2.6;1.6
+CIR-01 · presion_max_bar < 10.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.2
+SEC-01 · duracion_parada_min < P5;0.0;0.4;5.6;18.7;0.7;11.4;29.3;3.3
+SEC-01 · caida_purga_bar > P95;3.2;1.9;0.0;0.8;1.4;0.8;0.0;0.1
+SEC-02 · min_carga_sin_cambio_torre > P99;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0
+CMP-01 · min_oil_level_0 >= 60;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0
+CMP-02 · tiempo_carga_min > P95;4.3;2.9;5.6;2.6;3.4;2.9;2.6;1.6
+CMP-02 · duracion_parada_min >= P5;100.0;99.6;94.4;81.3;99.3;88.6;70.7;96.7
+CMP-02 · presion_max_bar <= 10.2;100.0;100.0;100.0;88.9;99.3;88.6;63.8;64.9
+CMP-03 · subida_temp_aceite_C > P95;5.4;2.7;0.0;6.8;0.7;2.7;0.0;1.7
+MOT-01 · corriente_carga_A > P99;1.1;0.6;0.0;1.5;0.7;1.5;0.0;0.4
+MOT-01 · min_orden_carga_sin_corriente > 1;0.0;0.0;0.0;0.0;0.0;0.0;0.9;0.0
+CTL-01 · min_carga_sin_compresion > 5;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0
+CTL-02 · min_carga_sobre_10_2 > 1;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0
+CTL-03 · min_bajo_8_2_sin_carga > 5;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0
+INS-01 · horas_congelado >= 1;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0
+INS-02 · min_divergencia_presiones > 10;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0
+INS-02 · min_H1_en_carga > 10;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0

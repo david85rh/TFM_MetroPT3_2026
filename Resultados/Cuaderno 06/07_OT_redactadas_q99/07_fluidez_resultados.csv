@@ -1,0 +1,7 @@
+﻿texto;OT;origen;nota;comentario
+Texto 01;OT-20200603-003;Qwen3-4B;3;Comprensible, pero demasiado esquemático. Conserva nombres de variables de programación y expresiones poco naturales.
+Texto 02;OT-20200415-001;determinista;4;Redacción clara, compacta y profesional, aunque presenta algunas redundancias.
+Texto 03;OT-20200713-004;Qwen3-4B;3;Fácil de comprender, pero con un lenguaje mecánico, repetitivo y excesivamente fragmentado.
+Texto 04;OT-20200713-004;determinista;4;Buena fluidez y presentación de la información. Lenguaje apropiado para un técnico de mantenimiento.
+Texto 05;OT-20200603-003;determinista;4;Redacción profesional, con una buena conexión entre diagnóstico, causas probables y actuaciones.
+Texto 06;OT-20200415-001;Qwen3-4B;3;Comprensible y funcional, pero poco natural. Parece una transcripción directa de datos estructurados.

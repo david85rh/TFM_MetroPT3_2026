@@ -1,0 +1,14 @@
+﻿id;tecnicos;duracion_h;tren_parado;especialidad;horas_hombre;herramientas
+CIR-01;2;3.0;True;Mecánica;6.0;Juego de llaves, llave dinamométrica, manómetro de comprobación, detector de ultrasonidos, espuma detectora
+SEC-01;1;2.0;True;Mecánica;2.0;Juego de llaves, llave dinamométrica, manómetro de comprobación
+SEC-02;1;2.0;True;Mecánica;2.0;Juego de llaves, llave dinamométrica, manómetro de comprobación
+SEC-03;2;4.0;True;Mecánica;8.0;Juego de llaves, llave dinamométrica, manómetro de comprobación
+CMP-01;1;1.5;True;Mecánica;1.5;Juego de llaves, llave dinamométrica, manómetro de comprobación
+CMP-02;2;8.0;True;Mecánica;16.0;Juego de llaves, llave dinamométrica, manómetro de comprobación, útiles de desmontaje del compresor
+CMP-03;1;3.0;True;Mecánica;3.0;Juego de llaves, llave dinamométrica, manómetro de comprobación, termómetro de contacto
+MOT-01;2;4.0;True;Eléctrica;8.0;Multímetro, pinza amperimétrica, megóhmetro, equipo de consignación
+CTL-01;1;2.0;True;Eléctrica;2.0;Multímetro, pinza amperimétrica, megóhmetro, equipo de consignación
+CTL-02;1;1.5;True;Eléctrica;1.5;Multímetro, pinza amperimétrica, megóhmetro, equipo de consignación, manómetro patrón
+CTL-03;1;2.0;True;Eléctrica;2.0;Multímetro, pinza amperimétrica, megóhmetro, equipo de consignación
+INS-01;1;1.0;False;Instrumentación;1.0;Calibrador de presión, multímetro, portátil de configuración, portátil de diagnóstico del registrador
+INS-02;1;1.5;False;Instrumentación;1.5;Calibrador de presión, multímetro, portátil de configuración, manómetro patrón

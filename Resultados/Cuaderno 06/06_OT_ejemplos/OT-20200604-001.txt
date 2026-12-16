@@ -1,0 +1,41 @@
+==========================================================================================
+ORDEN DE TRABAJO OT-20200604-001                       Propuesta – pendiente de aprobación
+Equipo: APU · Compresor de aire (MetroPT-3) · Tipo: Predictiva · Alerta: 04/06/2020 08:00
+==========================================================================================
+1. PRIORIDAD: P1 · Inmediata · plazo ≤ 24 h · fecha límite: 05/06/2020 08:00
+   Banda: < 24 h · Gravedad G4 (Gravedad del modo de fallo)
+   Acción tipo: Intervención inmediata o retirada controlada del tren del servicio
+2. DIAGNÓSTICO: Diagnóstico claro – CIR-01 · Fuga de aire en el circuito (tubería, racor,
+   junta)
+   CIR-01 · Circuito y depósitos · FF-1 No mantiene la presión de servicio · Efecto: La
+      presión no se mantiene · Evidencia: A
+3. SÍNTOMAS OBSERVADOS (valor medido frente al umbral):
+   - CIR-01 · duracion_parada_min = 5 < P5 (8.05)
+   - CIR-01 · tiempo_carga_min = 14 > P95 (9.59)
+   - CIR-01 · presion_max_bar = 8.9 < 10.0 (10.00)
+4. TRABAJO A REALIZAR
+   [CIR-01] Fuga de aire en el circuito (tubería, racor, junta) · Especialidad: Mecánica
+   Causas probables: Racor o junta deteriorados; tubería fisurada o rozada; vibración que
+      afloja uniones
+   Tareas: Localizar con espuma o detector de ultrasonidos con el circuito presurizado;
+      sustituir y apretar al par; prueba de estanqueidad en reposo
+   Recursos: 2 técnico(s) · 3 h · 6 HH · tren parado: Sí
+   TOTAL: 2 técnico(s) · 3 h · 6 HH · tren parado: Sí
+5. REPUESTOS Y HERRAMIENTAS
+   [CIR-01] Repuestos: Juntas, racores, tramo de tubería · Herramientas: Juego de llaves,
+      llave dinamométrica, manómetro de comprobación, detector de ultrasonidos, espuma
+      detectora
+6. SEGURIDAD
+   - Tren fuera de servicio y en vía de mantenimiento.
+   - Consignación eléctrica del motor del compresor (bloqueo y etiquetado).
+   - Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.
+   - Esperar a que se enfríen el aceite y el bloque compresor.
+   - EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.
+7. CIERRE (a rellenar por el técnico)
+   Causa encontrada: ______________________________
+   ¿Se confirma el diagnóstico (CIR-01)? Sí / No / Otro: ______
+   Trabajo realizado: ______________________________
+   Repuestos usados: _______________  Horas reales: ______  Firma y fecha: ______________
+------------------------------------------------------------------------------------------
+Generada automáticamente por el cuaderno 06 (Capa 2) · AMFE de la APU v1.0 (31/10/2026)
+==========================================================================================

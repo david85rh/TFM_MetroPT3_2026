@@ -1,0 +1,45 @@
+==========================================================================================
+ORDEN DE TRABAJO OT-20200528-002                       Propuesta – pendiente de aprobación
+Equipo: APU · Compresor de aire (MetroPT-3) · Tipo: Predictiva · Alerta: 28/05/2020 20:05
+Alerta de la Capa 1: Autoencoder · Alarma por anomalía (q99) · ciclo 4665 · puntuación
+   1.991 frente al umbral 1.029
+==========================================================================================
+1. PRIORIDAD: P3 · Programada · plazo ≤ 2 semanas · fecha límite: 11/06/2020 20:05
+   Banda: 1–7 días (por defecto, sin estimación de la Capa 1) · Gravedad G2 (Gravedad del
+      modo de fallo)
+   Acción tipo: Inspección de confirmación, preparación de repuestos y planificación
+2. DIAGNÓSTICO: Diagnóstico claro – CMP-02 · Desgaste del compresor
+   CMP-02 · Compresor · FF-2 Capacidad de producción reducida · Efecto: Comprime menos
+      aire por minuto · Evidencia: C
+3. SÍNTOMAS OBSERVADOS (valor medido frente al umbral):
+   - CMP-02 · tiempo_carga_min = 5.16667 > P95 (3.67)
+   - CMP-02 · duracion_parada_min = 7.4333 >= P5 (4.63)
+   - CMP-02 · presion_max_bar = 10.14 <= 10.2 (10.20)
+4. TRABAJO A REALIZAR
+   [CMP-02] Desgaste del compresor · Especialidad: Mecánica
+   Causas probables: Desgaste de aros, cilindros o válvulas de láminas; filtro de
+      aspiración colmatado
+   Tareas: Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de
+      llenado) y revisión de válvulas
+   Recursos: 2 técnico(s) · 8 h · 16 HH · tren parado: Sí
+   TOTAL: 2 técnico(s) · 8 h · 16 HH · tren parado: Sí
+5. REPUESTOS Y HERRAMIENTAS
+   [CMP-02] Repuestos: Filtro de aspiración, kit de válvulas, aros · Herramientas: Juego
+      de llaves, llave dinamométrica, manómetro de comprobación, útiles de desmontaje del
+      compresor
+6. SEGURIDAD
+   - Tren fuera de servicio y en vía de mantenimiento.
+   - Consignación eléctrica del motor del compresor (bloqueo y etiquetado).
+   - Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.
+   - Esperar a que se enfríen el aceite y el bloque compresor.
+   - EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.
+7. CIERRE (a rellenar por el técnico)
+   Causa encontrada: ______________________________
+   ¿Se confirma el diagnóstico (CMP-02)? Sí / No / Otro: ______
+   Trabajo realizado: ______________________________
+   Repuestos usados: _______________  Horas reales: ______  Firma y fecha: ______________
+------------------------------------------------------------------------------------------
+Generada automáticamente por el cuaderno 06 (Capa 2) · AMFE de la APU v1.0 (31/10/2026) ·
+   Reglas v1.1 (propuesta: CMP-03 con subida de temperatura)
+Umbrales: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)
+==========================================================================================

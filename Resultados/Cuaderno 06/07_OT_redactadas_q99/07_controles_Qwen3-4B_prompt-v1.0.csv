@@ -1,0 +1,76 @@
+﻿OT;apartado;control;ok;detalle
+OT-20200415-001;global;12 encabezados en orden;True;
+OT-20200415-001;global;sin texto fuera de los apartados;True;
+OT-20200415-001;global;longitud razonable (0,5 a 2 veces la determinista);True;0.92 veces
+OT-20200415-001;global;sin líneas repetidas;True;
+OT-20200415-001;1;datos exactos;True;
+OT-20200415-001;1;estado literal;True;
+OT-20200415-001;2;datos exactos;True;
+OT-20200415-001;2;prioridad y plazo literales;True;
+OT-20200415-001;3;datos exactos;True;
+OT-20200415-001;4;datos exactos;True;
+OT-20200415-001;5;datos exactos;True;
+OT-20200415-001;5;vacío declarado;True;
+OT-20200415-001;6;datos exactos;True;
+OT-20200415-001;6;vacío declarado;True;
+OT-20200415-001;7;datos exactos;True;
+OT-20200415-001;7;palabras clave ≥ 80 %;True;
+OT-20200415-001;8;datos exactos;True;
+OT-20200415-001;9;datos exactos;True;
+OT-20200415-001;9;seguridad estricta (100 %);True;
+OT-20200415-001;10;datos exactos;True;
+OT-20200415-001;10;campos del cierre;True;
+OT-20200415-001;11;datos exactos;True;
+OT-20200415-001;11;palabras clave ≥ 80 %;True;
+OT-20200415-001;12;datos exactos;True;
+OT-20200415-001;12;palabras clave ≥ 80 %;True;
+OT-20200603-003;global;12 encabezados en orden;True;
+OT-20200603-003;global;sin texto fuera de los apartados;True;
+OT-20200603-003;global;longitud razonable (0,5 a 2 veces la determinista);True;0.64 veces
+OT-20200603-003;global;sin líneas repetidas;True;
+OT-20200603-003;1;datos exactos;True;
+OT-20200603-003;1;estado literal;True;
+OT-20200603-003;2;datos exactos;True;
+OT-20200603-003;2;prioridad y plazo literales;True;
+OT-20200603-003;3;datos exactos;False;faltan ['FF-2']
+OT-20200603-003;4;datos exactos;True;
+OT-20200603-003;5;datos exactos;True;
+OT-20200603-003;5;vacío declarado;True;
+OT-20200603-003;6;datos exactos;True;
+OT-20200603-003;6;vacío declarado;True;
+OT-20200603-003;7;datos exactos;False;faltan ['1.0', '16.0', '2.0', '3.0', '8.0']
+OT-20200603-003;7;palabras clave ≥ 80 %;False;"«Juego de llaves» 0%; «llave dinamométrica» 0%; «manómetro de comprobación» 50%; «termómetro de contacto» 0%; «aros» 0%; «útiles de desmontaje del compresor» 33%"
+OT-20200603-003;8;datos exactos;True;
+OT-20200603-003;9;datos exactos;True;
+OT-20200603-003;9;seguridad estricta (100 %);True;
+OT-20200603-003;10;datos exactos;True;
+OT-20200603-003;10;campos del cierre;True;
+OT-20200603-003;11;datos exactos;True;
+OT-20200603-003;11;palabras clave ≥ 80 %;True;
+OT-20200603-003;12;datos exactos;True;
+OT-20200603-003;12;palabras clave ≥ 80 %;True;
+OT-20200713-004;global;12 encabezados en orden;True;
+OT-20200713-004;global;sin texto fuera de los apartados;True;
+OT-20200713-004;global;longitud razonable (0,5 a 2 veces la determinista);True;0.89 veces
+OT-20200713-004;global;sin líneas repetidas;True;
+OT-20200713-004;1;datos exactos;True;
+OT-20200713-004;1;estado literal;True;
+OT-20200713-004;2;datos exactos;True;
+OT-20200713-004;2;prioridad y plazo literales;True;
+OT-20200713-004;3;datos exactos;True;
+OT-20200713-004;4;datos exactos;True;
+OT-20200713-004;5;datos exactos;True;
+OT-20200713-004;5;palabras clave ≥ 80 %;True;
+OT-20200713-004;6;datos exactos;True;
+OT-20200713-004;6;vacío declarado;True;
+OT-20200713-004;7;datos exactos;True;
+OT-20200713-004;7;palabras clave ≥ 80 %;True;
+OT-20200713-004;8;datos exactos;True;
+OT-20200713-004;9;datos exactos;True;
+OT-20200713-004;9;seguridad estricta (100 %);True;
+OT-20200713-004;10;datos exactos;True;
+OT-20200713-004;10;campos del cierre;True;
+OT-20200713-004;11;datos exactos;True;
+OT-20200713-004;11;palabras clave ≥ 80 %;True;
+OT-20200713-004;12;datos exactos;True;
+OT-20200713-004;12;palabras clave ≥ 80 %;True;

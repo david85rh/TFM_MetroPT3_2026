@@ -1,0 +1,255 @@
+﻿fallo;situacion;id_ciclo;fecha_alarma;episodio;puntuacion;tipo;candidatos;resultado
+F1;Previa (3 días antes);3080;2020-04-15 09:53:24;5;0.8339615385251782;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Previa (3 días antes);3124;2020-04-16 11:01:09;6;1.1004408464428472;Varios candidatos;CMP-03, CMP-02;con diagnóstico
+F1;Previa (3 días antes);3145;2020-04-16 21:43:58;6;1.2670203652425955;Varios candidatos;CMP-03, CMP-02;con diagnóstico
+F1;Recuperación;3182;2020-04-19 13:23:16;7;0.634433539234819;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Recuperación;3183;2020-04-19 13:48:53;7;0.5525805602518581;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3415;2020-04-27 19:28:25;8;2.384579768414738;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);3453;2020-04-29 04:32:23;9;26.984943401824466;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);3483;2020-04-29 18:57:28;10;0.5341915603717676;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3492;2020-04-29 22:36:42;10;3.2564239605486414;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);3513;2020-05-01 22:24:14;11;0.5143166328416746;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3538;2020-05-02 08:19:42;11;0.6156742313606367;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3557;2020-05-02 15:23:39;11;0.5804584842602142;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);3561;2020-05-02 16:37:29;11;0.5788664320777428;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3612;2020-05-03 12:55:56;12;0.5708314245880199;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3620;2020-05-03 16:07:16;12;0.5673415058826792;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3769;2020-05-07 10:32:04;13;0.9370433200417173;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);3818;2020-05-08 15:14:19;14;1.1659720045205983;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4058;2020-05-16 03:56:20;15;0.7641774984743861;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);4059;2020-05-16 04:17:49;15;0.5187292120092141;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);4081;2020-05-16 14:17:03;15;0.8249915866551683;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4109;2020-05-17 06:04:05;16;2.7084576692837805;Varios candidatos;CMP-03, CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4120;2020-05-17 08:42:23;16;1.8755359368693523;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4147;2020-05-18 05:35:27;17;10.6229658840498;Varios candidatos;CMP-03, CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4160;2020-05-18 08:45:36;17;1.2265679361814272;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4216;2020-05-18 22:06:35;18;0.69751246091011;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4243;2020-05-19 11:03:29;19;14.412855550064613;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4338;2020-05-21 18:15:23;20;1.5885413714552927;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);4438;2020-05-22 19:01:58;21;0.8094265887149837;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);4477;2020-05-23 10:25:29;22;10.037926110552553;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4523;2020-05-23 21:54:33;22;0.8586788664640383;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4524;2020-05-23 22:13:23;22;0.5416085192013869;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4533;2020-05-25 02:19:09;23;1.188100354858412;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4550;2020-05-25 07:04:49;23;2.0368462336674287;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);4855;2020-06-01 08:50:43;26;0.722085476560391;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);4863;2020-06-01 11:43:21;26;1.337547974521035;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4866;2020-06-01 12:36:14;26;1.2967014173656184;Varios candidatos;CMP-03, CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4872;2020-06-01 14:25:56;26;0.6465787156336119;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4875;2020-06-01 16:01:07;26;54.85459200112104;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);4877;2020-06-01 16:55:40;26;2.1203875878484655;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);4879;2020-06-01 17:47:02;26;2.5118561816461007;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);4886;2020-06-01 20:13:53;26;0.8141514572806368;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);5183;2020-06-10 09:15:57;28;1.4427443351276736;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);5604;2020-06-16 21:33:48;29;0.5096055227713722;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);5772;2020-06-19 05:26:28;30;0.805729915558231;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);5773;2020-06-19 05:37:03;30;0.5130743248445576;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);5904;2020-06-20 20:06:23;31;1.0200410008405862;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);5941;2020-06-21 11:14:09;32;1.3915137832848683;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);5985;2020-06-22 05:17:11;33;0.744380516555109;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6083;2020-06-26 05:39:55;34;0.7698547539537417;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6350;2020-07-01 17:53:24;35;30.248817549705265;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6351;2020-07-01 18:09:46;35;2.4736352379302358;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6387;2020-07-02 06:44:27;36;0.5648862746265468;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6468;2020-07-03 09:09:29;37;0.6682923927564265;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6531;2020-07-04 07:13:02;38;0.6327082940817499;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6562;2020-07-04 17:59:25;38;0.7776410669399083;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6569;2020-07-04 20:15:13;38;23.949978799796654;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6570;2020-07-04 20:32:14;38;2.828083568784693;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6682;2020-07-06 17:42:22;39;0.5591381886119566;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6685;2020-07-06 18:25:09;39;0.6466412298646205;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);6752;2020-07-08 19:28:21;40;234.46683747918152;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);6759;2020-07-08 21:34:43;40;2.805898380390654;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6760;2020-07-08 21:56:32;40;0.5598707880076939;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6762;2020-07-08 22:43:08;40;3.2920977448794853;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);6904;2020-07-10 17:38:56;41;0.8440399976133511;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7205;2020-07-17 00:20:31;44;2.6566094690262054;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);7212;2020-07-17 07:25:35;44;1.9301462092569446;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7213;2020-07-17 07:53:30;44;0.8426234927931793;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);7229;2020-07-17 12:53:58;44;0.8550016110177583;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7230;2020-07-17 13:08:00;44;14.636321037943361;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7231;2020-07-17 13:17:26;44;2.8241712647263957;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7232;2020-07-17 13:47:20;44;1.4455832796092425;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7234;2020-07-17 14:11:57;44;37.979157754590595;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7235;2020-07-17 14:28:58;44;3.2640505558074744;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7241;2020-07-17 16:31:49;44;17.949567864843043;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7242;2020-07-17 16:34:37;44;36.793173663998424;Diagnóstico claro;CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);7243;2020-07-17 16:41:04;44;2.972776277884085;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7246;2020-07-17 17:30:27;44;0.5493121731208513;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7255;2020-07-17 19:29:23;44;29.95651977206941;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7256;2020-07-17 19:37:19;44;1.617979974236695;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7258;2020-07-17 19:51:31;44;17.852349932998678;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7259;2020-07-17 20:07:13;44;1.0221629692347771;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7271;2020-07-17 23:09:17;44;0.597744243768046;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7279;2020-07-18 01:37:37;44;4.003656864881716;Diagnóstico claro;MOT-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);7368;2020-07-19 08:12:42;45;1.5108980029160675;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7369;2020-07-19 08:25:35;45;0.6961578184327935;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7383;2020-07-19 13:03:34;45;0.5892531183850614;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7433;2020-07-20 06:10:30;46;1.2367795597882556;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7513;2020-07-21 10:14:34;47;0.5426818370250497;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);7563;2020-07-22 18:02:01;48;0.6073594179352373;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7757;2020-07-26 08:36:13;49;0.5278278716475331;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7839;2020-07-27 17:18:31;50;0.5507538369993469;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7915;2020-07-29 00:01:09;51;1.4827920989214924;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);7951;2020-07-29 14:42:32;52;0.5751716264251117;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);8038;2020-07-30 18:11:24;53;0.6819135019759776;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);8102;2020-08-01 01:45:52;54;1.269393947803846;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);8197;2020-08-02 10:16:24;55;0.5252129413835115;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);8249;2020-08-03 23:01:27;56;1.0650782434384851;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);8288;2020-08-05 13:49:38;57;7.291836785322134;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);8528;2020-08-09 07:30:13;58;1.7237620033372114;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);8598;2020-08-10 06:52:17;59;4.4914146205738765;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);8687;2020-08-11 13:19:21;60;7.79067110678296;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);8928;2020-08-15 04:05:10;61;1.1596640353948002;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);8933;2020-08-15 06:02:09;61;0.9966415108325807;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);8940;2020-08-15 08:05:25;61;0.7468474590710352;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);9175;2020-08-19 06:09:58;62;0.8938090209888048;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9177;2020-08-19 06:51:55;62;0.8226625034498543;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9183;2020-08-19 08:36:11;62;0.5290356197126932;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9199;2020-08-19 13:39:39;62;1.6854890518230305;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);9201;2020-08-19 14:23:35;62;1.037984620566202;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9206;2020-08-19 16:08:10;62;0.7324929435157285;Varios candidatos;CMP-01, CMP-03;con diagnóstico
+F1;Normal sin ver (falsa alarma);9326;2020-08-21 23:29:46;63;0.8883703378039409;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);9359;2020-08-22 11:28:31;63;2.1412387635447536;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9363;2020-08-22 12:49:38;63;0.564102593104945;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9367;2020-08-22 14:33:43;63;2.222764565266623;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9369;2020-08-22 15:24:06;63;2.183470634969622;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9373;2020-08-22 16:49:10;63;1.2174587659250529;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9378;2020-08-22 18:34:14;63;1.1292662149759225;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);9386;2020-08-23 21:18:54;64;1.018209722613433;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9392;2020-08-23 22:59:30;64;0.9487235921647965;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9393;2020-08-23 23:29:34;64;1.2118111586854798;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9397;2020-08-24 00:44:54;64;1.5992948249006405;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9687;2020-08-28 08:33:15;65;1.2462385498723245;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);9709;2020-08-28 14:48:57;65;0.855827515012802;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);9738;2020-08-28 22:19:31;65;0.614692356520742;Diagnóstico claro;CMP-01;con diagnóstico
+F1;Normal sin ver (falsa alarma);9745;2020-08-29 05:44:25;65;0.6760856479162899;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);9804;2020-08-29 22:06:33;66;0.5627317428176712;Anomalía sin diagnóstico;—;sin diagnóstico
+F1;Normal sin ver (falsa alarma);9893;2020-08-31 05:50:06;67;1.4591088981888671;Diagnóstico claro;CMP-02;con diagnóstico
+F1;Normal sin ver (falsa alarma);9895;2020-08-31 06:35:51;67;2.0866308597446412;Diagnóstico claro;CMP-02;con diagnóstico
+F2;Recuperación;4736;2020-05-30 06:15:06;6;6937.78946050483;Diagnóstico claro;CMP-03;con diagnóstico
+F2;Normal sin ver (falsa alarma);4866;2020-06-01 12:36:14;7;3.8382514791310975;Varios candidatos;CMP-03, CMP-02;con diagnóstico
+F2;Normal sin ver (falsa alarma);4875;2020-06-01 16:01:07;7;124.16319958649294;Diagnóstico claro;CMP-03;con diagnóstico
+F2;Normal sin ver (falsa alarma);4877;2020-06-01 16:55:40;7;10.14126573194229;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);5183;2020-06-10 09:15:57;9;3.487482022554639;Diagnóstico claro;CMP-02;con diagnóstico
+F2;Normal sin ver (falsa alarma);6350;2020-07-01 17:53:24;10;4.156905529797687;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);6569;2020-07-04 20:15:13;11;4.579303041632226;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);6752;2020-07-08 19:28:21;12;419.9943777342768;Diagnóstico claro;CMP-03;con diagnóstico
+F2;Normal sin ver (falsa alarma);6759;2020-07-08 21:34:43;12;17.23486155634289;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);6762;2020-07-08 22:43:08;12;10.444248773228814;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);6904;2020-07-10 17:38:56;13;3.6505762988755075;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7205;2020-07-17 00:20:31;14;9.344479528561674;Diagnóstico claro;CMP-02;con diagnóstico
+F2;Normal sin ver (falsa alarma);7230;2020-07-17 13:08:00;15;4.037050936291346;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7231;2020-07-17 13:17:26;15;4.790125749901719;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7232;2020-07-17 13:47:20;15;3.9710733493832313;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7234;2020-07-17 14:11:57;15;5.4181951832532995;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7241;2020-07-17 16:31:49;15;8.594642170215067;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7242;2020-07-17 16:34:37;15;8.27635298602825;Diagnóstico claro;CMP-03;con diagnóstico
+F2;Normal sin ver (falsa alarma);7243;2020-07-17 16:41:04;15;5.021533361124086;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7255;2020-07-17 19:29:23;15;6.515421509227685;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7258;2020-07-17 19:51:31;15;12.873959421967474;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);7279;2020-07-18 01:37:37;15;6.048733653306296;Diagnóstico claro;MOT-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);8102;2020-08-01 01:45:52;16;4.534513166541534;Anomalía sin diagnóstico;—;sin diagnóstico
+F2;Normal sin ver (falsa alarma);8288;2020-08-05 13:49:38;17;7.275768537362753;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);8598;2020-08-10 06:52:17;18;5.5448406981654665;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9175;2020-08-19 06:09:58;19;5.4356651293550176;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9191;2020-08-19 11:10:09;19;6.230236925108451;Varios candidatos;CMP-01, CMP-03;con diagnóstico
+F2;Normal sin ver (falsa alarma);9199;2020-08-19 13:39:39;19;7.431728457569749;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F2;Normal sin ver (falsa alarma);9206;2020-08-19 16:08:10;19;9.537986196428983;Varios candidatos;CMP-01, CMP-03;con diagnóstico
+F2;Normal sin ver (falsa alarma);9367;2020-08-22 14:33:43;20;9.07910200842391;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9373;2020-08-22 16:49:10;20;3.513682437302268;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9386;2020-08-23 21:18:54;21;7.200337520489894;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9392;2020-08-23 22:59:30;21;6.3734649818535;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9393;2020-08-23 23:29:34;21;11.173193070954609;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9397;2020-08-24 00:44:54;21;9.988786913256632;Diagnóstico claro;CMP-01;con diagnóstico
+F2;Normal sin ver (falsa alarma);9895;2020-08-31 06:35:51;22;4.008545550270582;Diagnóstico claro;CMP-02;con diagnóstico
+F3;Previa (3 días antes);4950;2020-06-03 11:30:27;6;133.27580668718838;Varios candidatos;CMP-03, CMP-02;con diagnóstico
+F3;Normal sin ver (falsa alarma);5941;2020-06-21 11:14:09;7;2.2162286520180157;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);6351;2020-07-01 18:09:46;8;1.936059023806156;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);6569;2020-07-04 20:15:13;9;1.4463549113255734;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);6570;2020-07-04 20:32:14;9;2.68671911132659;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);6752;2020-07-08 19:28:21;10;317.78986916396985;Diagnóstico claro;CMP-03;con diagnóstico
+F3;Normal sin ver (falsa alarma);6762;2020-07-08 22:43:08;10;2.5868560615171563;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7230;2020-07-17 13:08:00;12;1.9049721233312644;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7231;2020-07-17 13:17:26;12;2.6449715211181855;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7234;2020-07-17 14:11:57;12;1.4843078583876095;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7235;2020-07-17 14:28:58;12;2.2810180180651534;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7241;2020-07-17 16:31:49;12;5.477229664004892;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7242;2020-07-17 16:34:37;12;2.559629661222855;Diagnóstico claro;CMP-03;con diagnóstico
+F3;Normal sin ver (falsa alarma);7243;2020-07-17 16:41:04;12;2.5809355988659295;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7255;2020-07-17 19:29:23;12;3.9240335969188953;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7256;2020-07-17 19:37:19;12;1.849611770133241;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7258;2020-07-17 19:51:31;12;9.352630026257707;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);7279;2020-07-18 01:37:37;12;6.00572408125268;Diagnóstico claro;MOT-01;con diagnóstico
+F3;Normal sin ver (falsa alarma);7368;2020-07-19 08:12:42;13;2.3279577210679716;Anomalía sin diagnóstico;—;sin diagnóstico
+F3;Normal sin ver (falsa alarma);8249;2020-08-03 23:01:27;14;1.4547333807749148;Diagnóstico claro;CMP-02;con diagnóstico
+F3;Normal sin ver (falsa alarma);8288;2020-08-05 13:49:38;15;8.11005464529488;Diagnóstico claro;CMP-01;con diagnóstico
+F3;Normal sin ver (falsa alarma);8528;2020-08-09 07:30:13;16;2.081837184958342;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F3;Normal sin ver (falsa alarma);8598;2020-08-10 06:52:17;17;6.384313625952976;Diagnóstico claro;CMP-01;con diagnóstico
+F3;Normal sin ver (falsa alarma);9369;2020-08-22 15:24:06;18;2.5849802934097643;Diagnóstico claro;CMP-01;con diagnóstico
+F3;Normal sin ver (falsa alarma);9893;2020-08-31 05:50:06;19;1.7458537375047474;Diagnóstico claro;CMP-02;con diagnóstico
+F4;Previa (3 días antes);7051;2020-07-13 08:19:21;4;0.9144864852894066;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Previa (3 días antes);7057;2020-07-13 09:50:06;4;1.619376507923616;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Previa (3 días antes);7090;2020-07-14 01:16:38;5;1.1329764257352635;Diagnóstico claro;MOT-01;con diagnóstico
+F4;Recuperación;7178;2020-07-16 14:10:11;6;2.868159896256566;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Recuperación;7190;2020-07-16 19:16:03;6;4.674060278604758;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Recuperación;7197;2020-07-16 21:19:06;6;0.8826598746625778;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Recuperación;7199;2020-07-16 22:03:53;6;3.0221323477624655;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Recuperación;7202;2020-07-16 23:14:26;6;5.409002247285658;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7205;2020-07-17 00:20:31;6;3.526212066358617;Diagnóstico claro;CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);7212;2020-07-17 07:25:35;6;4.207977205659358;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7229;2020-07-17 12:53:58;6;0.943700980524418;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7230;2020-07-17 13:08:00;6;31.745685794695614;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7231;2020-07-17 13:17:26;6;6.986908722543411;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7232;2020-07-17 13:47:20;6;1.846872871546437;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7234;2020-07-17 14:11:57;6;96.07309673719959;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7235;2020-07-17 14:28:58;6;3.0535384245413333;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7241;2020-07-17 16:31:49;6;46.73982587091727;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7242;2020-07-17 16:34:37;6;76.81558387878914;Diagnóstico claro;CMP-03;con diagnóstico
+F4;Normal sin ver (falsa alarma);7243;2020-07-17 16:41:04;6;7.412099242106663;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7255;2020-07-17 19:29:23;6;84.47995985718795;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7256;2020-07-17 19:37:19;6;3.2414897983899404;Diagnóstico claro;CMP-03;con diagnóstico
+F4;Normal sin ver (falsa alarma);7258;2020-07-17 19:51:31;6;47.974888898606494;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7267;2020-07-17 22:12:16;6;0.9530048862908439;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7279;2020-07-18 01:37:37;6;7.000538725929178;Diagnóstico claro;MOT-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);7368;2020-07-19 08:12:42;7;2.8286874939036304;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7369;2020-07-19 08:25:35;7;1.0468618908042326;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7383;2020-07-19 13:03:34;7;1.0661310339769858;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7395;2020-07-19 16:46:36;7;0.9248675879759956;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7433;2020-07-20 06:10:30;8;1.3181087397993494;Diagnóstico claro;CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);7563;2020-07-22 18:02:01;9;1.3870742967145961;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);7915;2020-07-29 00:01:09;10;2.6537206834928853;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);8003;2020-07-30 07:44:11;11;0.9056332797344542;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);8038;2020-07-30 18:11:24;11;1.0727183511848597;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);8197;2020-08-02 10:16:24;12;0.891127000381226;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);8249;2020-08-03 23:01:27;13;1.5468044584706564;Diagnóstico claro;CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);8288;2020-08-05 13:49:38;14;8.745545135128395;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);8528;2020-08-09 07:30:13;15;1.9774167994847107;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);8598;2020-08-10 06:52:17;16;7.52282652491181;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);8687;2020-08-11 13:19:21;17;15.673172303245357;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);8928;2020-08-15 04:05:10;18;1.3430504183723702;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);8933;2020-08-15 06:02:09;18;1.1034841869286913;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);8940;2020-08-15 08:05:25;18;1.3642719181683358;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);9175;2020-08-19 06:09:58;19;1.2037074466757611;Varios candidatos;CMP-01, CMP-03;con diagnóstico
+F4;Normal sin ver (falsa alarma);9199;2020-08-19 13:39:39;19;2.255521351814633;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);9201;2020-08-19 14:23:35;19;1.0596066358418557;Varios candidatos;CMP-01, CMP-03;con diagnóstico
+F4;Normal sin ver (falsa alarma);9206;2020-08-19 16:08:10;19;1.0577695058263388;Varios candidatos;CMP-01, CMP-03;con diagnóstico
+F4;Normal sin ver (falsa alarma);9250;2020-08-20 16:36:07;20;0.9669067432416613;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9358;2020-08-22 10:53:09;21;0.8833059166745767;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9359;2020-08-22 11:28:31;21;1.3859333761468005;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9363;2020-08-22 12:49:38;21;0.9475254694623023;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9367;2020-08-22 14:33:43;21;3.135092338059959;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9369;2020-08-22 15:24:06;21;1.8976314584366467;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9373;2020-08-22 16:49:10;21;1.371526191163782;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9378;2020-08-22 18:34:14;21;1.3667179360090609;Varios candidatos;CMP-01, CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);9386;2020-08-23 21:18:54;22;1.80578996269879;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9392;2020-08-23 22:59:30;22;1.4760111055378276;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9393;2020-08-23 23:29:34;22;2.4996416342745267;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9397;2020-08-24 00:44:54;22;2.917221918808183;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9687;2020-08-28 08:33:15;23;1.3320186817330715;Diagnóstico claro;CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);9709;2020-08-28 14:48:57;23;1.3189003289046104;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);9715;2020-08-28 16:27:25;23;0.959598840511942;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9738;2020-08-28 22:19:31;23;1.1775411268957032;Diagnóstico claro;CMP-01;con diagnóstico
+F4;Normal sin ver (falsa alarma);9745;2020-08-29 05:44:25;23;0.9777462472604341;Anomalía sin diagnóstico;—;sin diagnóstico
+F4;Normal sin ver (falsa alarma);9893;2020-08-31 05:50:06;24;1.841199657463946;Diagnóstico claro;CMP-02;con diagnóstico
+F4;Normal sin ver (falsa alarma);9895;2020-08-31 06:35:51;24;2.1108830694739975;Diagnóstico claro;CMP-02;con diagnóstico

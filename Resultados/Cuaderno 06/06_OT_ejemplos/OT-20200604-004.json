@@ -1,0 +1,80 @@
+{
+  "cabecera": {
+    "numero": "OT-20200604-004",
+    "fecha_alerta": "04/06/2020 08:00",
+    "equipo": "APU · Compresor de aire (MetroPT-3)",
+    "tipo": "Predictiva",
+    "estado": "Propuesta – pendiente de aprobación"
+  },
+  "prioridad": {
+    "prioridad": "P1",
+    "nombre": "Inmediata",
+    "plazo": "≤ 24 h",
+    "fecha_limite": "05/06/2020 08:00",
+    "banda": "< 24 h",
+    "G": 4,
+    "origen_G": "Datos congelados: hereda la gravedad más alta de los modos descartados (CIR-01)",
+    "accion_tipo": "Intervención inmediata o retirada controlada del tren del servicio"
+  },
+  "diagnostico": {
+    "tipo": "Diagnóstico claro",
+    "texto": "INS-01 · Registrador o sensor congelado. Datos no fiables: resto del diagnóstico en suspenso (descartados: CIR-01)",
+    "modos": [
+      {
+        "id": "INS-01",
+        "modo_fallo": "Registrador o sensor congelado",
+        "subsistema": "Instrumentación y registro",
+        "fallo_funcional": null,
+        "efecto": "Se pierde la vigilancia",
+        "evidencia": "A"
+      }
+    ],
+    "descartados": [
+      "CIR-01"
+    ]
+  },
+  "sintomas": [
+    "INS-01 · horas_congelado = 3 >= 1 (1.00)"
+  ],
+  "indicios_no_confirmados": [
+    "CIR-01 · duracion_parada_min = 5 < P5 (8.05)",
+    "CIR-01 · tiempo_carga_min = 14 > P95 (9.59)",
+    "CIR-01 · presion_max_bar = 8.9 < 10.0 (10.00)"
+  ],
+  "trabajo": [
+    {
+      "id": "INS-01",
+      "modo_fallo": "Registrador o sensor congelado",
+      "causas": "Bloqueo del registrador o de la comunicación; sensor sin alimentación",
+      "accion": "OT a Instrumentación o Sistemas: revisar registrador y comunicaciones; reiniciar y verificar que los valores vuelven a cambiar",
+      "repuestos": "Ninguno o módulo de comunicación",
+      "especialidad": "Instrumentación",
+      "tecnicos": 1,
+      "duracion_h": 1.0,
+      "horas_hombre": 1.0,
+      "tren_parado": false,
+      "herramientas": "Calibrador de presión, multímetro, portátil de configuración, portátil de diagnóstico del registrador"
+    }
+  ],
+  "resumen_recursos": {
+    "tecnicos": 1,
+    "duracion_h": 1.0,
+    "horas_hombre": 1.0,
+    "tren_parado": false
+  },
+  "seguridad": [
+    "Trabajo sobre el registrador o el transmisor: aplicar solo las medidas que correspondan (aislar la toma de presión antes de desconectar un transmisor)."
+  ],
+  "cierre": {
+    "causa_encontrada": "",
+    "modo_confirmado": "Sí / No / Otro: ____",
+    "trabajo_realizado": "",
+    "repuestos_usados": "",
+    "horas_reales": "",
+    "firma_y_fecha": ""
+  },
+  "trazabilidad": {
+    "amfe": "AMFE de la APU v1.0 (31/10/2026)",
+    "origen": "Generada automáticamente por el cuaderno 06 (Capa 2)"
+  }
+}

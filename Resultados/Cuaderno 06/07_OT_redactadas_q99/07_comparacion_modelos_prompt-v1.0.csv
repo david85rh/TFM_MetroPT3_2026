@@ -1,0 +1,3 @@
+﻿modelo;OT que superan los controles;controles fallados (total);chrF medio entre dos redacciones;tiempo medio por OT (s);tokens medios por OT;memoria máxima de GPU (GB)
+Qwen3-4B;2 de 3;3;100.0;67,0;960,0;8,5
+Qwen3-1,7B;0 de 3;39;no medida;8,0;139,0;3,8

@@ -1,0 +1,10 @@
+﻿id;indicador;comparacion;umbral;F1;F2;F3;F4;simulada
+CIR-01;duracion_parada_min;<;P5;3.13;4.63;3.97;3.47;8.05
+CIR-01;tiempo_carga_min;>;P95;4.0;3.67;3.67;3.33;9.59
+SEC-01;duracion_parada_min;<;P5;3.13;4.63;3.97;3.47;8.05
+SEC-01;caida_purga_bar;>;P95;0.03;0.03;0.03;0.02;0.28
+SEC-02;min_carga_sin_cambio_torre;>;P99;1.17;1.17;1.17;1.17;13.43
+CMP-02;tiempo_carga_min;>;P95;4.0;3.67;3.67;3.33;9.59
+CMP-02;duracion_parada_min;>=;P5;3.13;4.63;3.97;3.47;8.05
+CMP-03;temp_aceite_carga_C;>;P95;68.01;67.07;67.2;68.36;70.18
+MOT-01;corriente_carga_A;>;P99;4.85;4.79;4.79;4.76;6.16

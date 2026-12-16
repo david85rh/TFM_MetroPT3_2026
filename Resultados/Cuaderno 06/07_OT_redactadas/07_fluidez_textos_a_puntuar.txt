@@ -1,0 +1,535 @@
+======================================================================
+Texto 01
+======================================================================
+## 1. CABECERA  
+Número: OT-20200712-004  
+Fecha de alerta: 12/07/2020 17:06  
+Equipo: APU · Compresor de aire (MetroPT-3)  
+Tipo: Predictiva  
+Estado: Propuesta – pendiente de aprobación  
+
+## 2. PRIORIDAD  
+Prioridad: P2  
+Nombre: Urgente  
+Plazo: ≤ 72 h  
+Fecha límite: 15/07/2020 17:06  
+Banda: 1–7 días (por defecto, sin estimación de la Capa 1)  
+G: 3  
+Origen G: Anomalía sin diagnóstico (se trata como G3)  
+Accion tipo: OT en la próxima ventana disponible  
+
+## 3. DIAGNÓSTICO  
+Tipo: Anomalía sin diagnóstico  
+Texto: Ninguna regla se cumple por completo (la más próxima: CMP-02, al 33%). Inspección general y aviso al especialista.  
+Modos: No indicado  
+Descartados: No indicado  
+
+## 4. SÍNTOMAS  
+No indicado  
+
+## 5. CONDICIONES AISLADAS  
+No indicado  
+
+## 6. INDICIOS NO CONFIRMADOS  
+No indicado  
+
+## 7. TRABAJO A REALIZAR  
+- Inspección general de la APU (fugas, purgas, nivel y temperatura de aceite, corriente del motor, mando y presostato)  
+- Aviso al especialista  
+- Repuestos: Según hallazgos  
+- Especialidad: Mecánica + Eléctrica  
+- Técnicos: 2  
+- Duración: 2.0 h  
+- Horas hombre: 4.0 h  
+- Tren parado: Sí  
+- Herramientas: Juego de llaves, llave dinamométrica, manómetro de comprobación; Multímetro, pinza amperimétrica, megóhmetro, equipo de consignación  
+
+## 8. RESUMEN DE RECURSOS  
+Técnicos: 2  
+Duración: 2.0 h  
+Horas hombre: 4.0 h  
+Tren parado: Sí  
+
+## 9. SEGURIDAD  
+- Tren fuera de servicio y en vía de mantenimiento.  
+- Consignación eléctrica del motor del compresor (bloqueo y etiquetado).  
+- Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.  
+- Esperar a que se enfríen el aceite y el bloque compresor.  
+- EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.  
+
+## 10. CIERRE (A RELLENAR POR EL TÉCNICO)  
+- Causa encontrada: ______________________  
+- Modo confirmado: Sí / No / Otro: ____  
+- Trabajo realizado: ______________________  
+- Repuestos usados: ______________________  
+- Horas reales: ______________________  
+- Firma y fecha: ______________________  
+
+## 11. ALERTA DE LA CAPA 1  
+Modelo: Autoencoder  
+Estado: Alarma por anomalía (q99)  
+ID ciclo: 7008  
+Puntuación: 0.9159859435788658  
+Umbral: 0.9116760390601306  
+
+## 12. TRAZABILIDAD  
+AMFE: AMFE de la APU v1.0 (31/10/2026)  
+Reglas: v1.1 (propuesta: CMP-03 con subida de temperatura)  
+Umbral: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)  
+Origen: Generada automáticamente por el cuaderno 06 (Capa 2)
+
+======================================================================
+Texto 02
+======================================================================
+==========================================================================================
+ORDEN DE TRABAJO OT-20200712-004                       Propuesta – pendiente de aprobación
+Equipo: APU · Compresor de aire (MetroPT-3) · Tipo: Predictiva · Alerta: 12/07/2020 17:06
+Alerta de la Capa 1: Autoencoder · Alarma por anomalía (q99) · ciclo 7008 · puntuación
+   0.916 frente al umbral 0.912
+==========================================================================================
+1. PRIORIDAD: P2 · Urgente · plazo ≤ 72 h · fecha límite: 15/07/2020 17:06
+   Banda: 1–7 días (por defecto, sin estimación de la Capa 1) · Gravedad G3 (Anomalía sin
+      diagnóstico (se trata como G3))
+   Acción tipo: OT en la próxima ventana disponible
+2. DIAGNÓSTICO: Anomalía sin diagnóstico – Ninguna regla se cumple por completo (la más
+   próxima: CMP-02, al 33%). Inspección general y aviso al especialista.
+3. SÍNTOMAS OBSERVADOS (valor medido frente al umbral):
+   - Ninguna regla completa
+4. TRABAJO A REALIZAR
+   [—] Anomalía sin diagnóstico · Especialidad: Mecánica + Eléctrica
+   Causas probables: Desconocidas: ninguna regla del AMFE se cumple por completo
+   Tareas: Inspección general de la APU (fugas, purgas, nivel y temperatura de aceite,
+      corriente del motor, mando y presostato) y aviso al especialista
+   Recursos: 2 técnico(s) · 2 h · 4 HH · tren parado: Sí
+   TOTAL: 2 técnico(s) · 2 h · 4 HH · tren parado: Sí
+5. REPUESTOS Y HERRAMIENTAS
+   [—] Repuestos: Según hallazgos · Herramientas: Juego de llaves, llave dinamométrica,
+      manómetro de comprobación; Multímetro, pinza amperimétrica, megóhmetro, equipo de
+      consignación
+6. SEGURIDAD
+   - Tren fuera de servicio y en vía de mantenimiento.
+   - Consignación eléctrica del motor del compresor (bloqueo y etiquetado).
+   - Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.
+   - Esperar a que se enfríen el aceite y el bloque compresor.
+   - EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.
+7. CIERRE (a rellenar por el técnico)
+   Causa encontrada: ______________________________
+   ¿Se confirma el diagnóstico (ninguno)? Sí / No / Otro: ______
+   Trabajo realizado: ______________________________
+   Repuestos usados: _______________  Horas reales: ______  Firma y fecha: ______________
+------------------------------------------------------------------------------------------
+Generada automáticamente por el cuaderno 06 (Capa 2) · AMFE de la APU v1.0 (31/10/2026) ·
+   Reglas v1.1 (propuesta: CMP-03 con subida de temperatura)
+Umbrales: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)
+==========================================================================================
+
+======================================================================
+Texto 03
+======================================================================
+==========================================================================================
+ORDEN DE TRABAJO OT-20200528-002                       Propuesta – pendiente de aprobación
+Equipo: APU · Compresor de aire (MetroPT-3) · Tipo: Predictiva · Alerta: 28/05/2020 20:05
+Alerta de la Capa 1: Autoencoder · Alarma por anomalía (q99) · ciclo 4665 · puntuación
+   1.991 frente al umbral 1.029
+==========================================================================================
+1. PRIORIDAD: P3 · Programada · plazo ≤ 2 semanas · fecha límite: 11/06/2020 20:05
+   Banda: 1–7 días (por defecto, sin estimación de la Capa 1) · Gravedad G2 (Gravedad del
+      modo de fallo)
+   Acción tipo: Inspección de confirmación, preparación de repuestos y planificación
+2. DIAGNÓSTICO: Diagnóstico claro – CMP-02 · Desgaste del compresor
+   CMP-02 · Compresor · FF-2 Capacidad de producción reducida · Efecto: Comprime menos
+      aire por minuto · Evidencia: C
+3. SÍNTOMAS OBSERVADOS (valor medido frente al umbral):
+   - CMP-02 · tiempo_carga_min = 5.16667 > P95 (3.67)
+   - CMP-02 · duracion_parada_min = 7.4333 >= P5 (4.63)
+   - CMP-02 · presion_max_bar = 10.14 <= 10.2 (10.20)
+4. TRABAJO A REALIZAR
+   [CMP-02] Desgaste del compresor · Especialidad: Mecánica
+   Causas probables: Desgaste de aros, cilindros o válvulas de láminas; filtro de
+      aspiración colmatado
+   Tareas: Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de
+      llenado) y revisión de válvulas
+   Recursos: 2 técnico(s) · 8 h · 16 HH · tren parado: Sí
+   TOTAL: 2 técnico(s) · 8 h · 16 HH · tren parado: Sí
+5. REPUESTOS Y HERRAMIENTAS
+   [CMP-02] Repuestos: Filtro de aspiración, kit de válvulas, aros · Herramientas: Juego
+      de llaves, llave dinamométrica, manómetro de comprobación, útiles de desmontaje del
+      compresor
+6. SEGURIDAD
+   - Tren fuera de servicio y en vía de mantenimiento.
+   - Consignación eléctrica del motor del compresor (bloqueo y etiquetado).
+   - Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.
+   - Esperar a que se enfríen el aceite y el bloque compresor.
+   - EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.
+7. CIERRE (a rellenar por el técnico)
+   Causa encontrada: ______________________________
+   ¿Se confirma el diagnóstico (CMP-02)? Sí / No / Otro: ______
+   Trabajo realizado: ______________________________
+   Repuestos usados: _______________  Horas reales: ______  Firma y fecha: ______________
+------------------------------------------------------------------------------------------
+Generada automáticamente por el cuaderno 06 (Capa 2) · AMFE de la APU v1.0 (31/10/2026) ·
+   Reglas v1.1 (propuesta: CMP-03 con subida de temperatura)
+Umbrales: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)
+==========================================================================================
+
+======================================================================
+Texto 04
+======================================================================
+## 1. CABECERA  
+Número: OT-20200416-001  
+Fecha de alerta: 16/04/2020 11:01  
+Equipo: APU · Compresor de aire (MetroPT-3)  
+Tipo: Predictiva  
+Estado: Propuesta – pendiente de aprobación  
+
+## 2. PRIORIDAD  
+Prioridad: P2  
+Nombre: Urgente  
+Plazo: ≤ 72 h  
+Fecha límite: 19/04/2020 11:01  
+Banda: 1–7 días (por defecto, sin estimación de la Capa 1)  
+G: 3  
+Origen G: Gravedad más alta de los candidatos  
+Accion tipo: OT en la próxima ventana disponible  
+
+## 3. DIAGNÓSTICO  
+Tipo: Varios candidatos  
+Texto: Varios candidatos: CMP-03, CMP-02  
+Modos:  
+- CMP-03: Sobrecalentamiento  
+- CMP-02: Desgaste del compresor  
+
+## 4. SÍNTOMAS  
+- CMP-02 · tiempo_carga_min = 9.5 > P95 (4.00)  
+- CMP-02 · duracion_parada_min = 15.2167 >= P5 (3.13)  
+- CMP-02 · presion_max_bar = 10.13 <= 10.2 (10.20)  
+- CMP-03 · subida_temp_aceite_C = 8.00144 > P95 (6.77)  
+
+## 5. CONDICIONES AISLADAS  
+No indicado  
+
+## 6. INDICIOS NO CONFIRMADOS  
+No indicado  
+
+## 7. TRABAJO A REALIZAR  
+- CMP-03: Limpiar el refrigerador; comprobar el ventilador; cambiar el aceite; descartar antes una fuga que haga trabajar de más  
+- CMP-02: Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de llenado) y revisión de válvulas  
+
+## 8. RESUMEN DE RECURSOS  
+Técnicos: 2  
+Duración h: 11.0  
+Horas hombre: 19.0  
+Tren parado: Sí  
+
+## 9. SEGURIDAD  
+- Tren fuera de servicio y en vía de mantenimiento.  
+- Consignación eléctrica del motor del compresor (bloqueo y etiquetado).  
+- Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.  
+- Esperar a que se enfríen el aceite y el bloque compresor.  
+- EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.  
+
+## 10. CIERRE (A RELLENAR POR EL TÉCNICO)  
+causa_encontrada:  
+modo_confirmado: Sí / No / Otro: ____  
+trabajo_realizado:  
+repuestos_usados:  
+horas_reales:  
+firma_y_fecha:  
+
+## 11. ALERTA DE LA CAPA 1  
+Modelo: Autoencoder  
+Estado: Alarma por anomalía (q99)  
+ID ciclo: 3124  
+Puntuación: 3.715728601769465  
+Umbral: 3.2392902122987266  
+
+## 12. TRAZABILIDAD  
+AMFE: AMFE de la APU v1.0 (31/10/2026)  
+Reglas: v1.1 (propuesta: CMP-03 con subida de temperatura)  
+Umbral: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)  
+Origen: Generada automáticamente por el cuaderno 06 (Capa 2)
+
+======================================================================
+Texto 05
+======================================================================
+==========================================================================================
+ORDEN DE TRABAJO OT-20200603-003                       Propuesta – pendiente de aprobación
+Equipo: APU · Compresor de aire (MetroPT-3) · Tipo: Predictiva · Alerta: 03/06/2020 11:30
+Alerta de la Capa 1: Autoencoder · Alarma por anomalía (q99) · ciclo 4950 · puntuación
+   296.556 frente al umbral 0.651
+==========================================================================================
+1. PRIORIDAD: P2 · Urgente · plazo ≤ 72 h · fecha límite: 06/06/2020 11:30
+   Banda: 1–7 días (por defecto, sin estimación de la Capa 1) · Gravedad G3 (Gravedad más
+      alta de los candidatos)
+   Acción tipo: OT en la próxima ventana disponible
+2. DIAGNÓSTICO: Varios candidatos – Varios candidatos: CMP-03, CMP-02
+   CMP-03 · Compresor · Efecto: Degradación del aceite; parada por protección · Evidencia:
+      C
+   CMP-02 · Compresor · FF-2 Capacidad de producción reducida · Efecto: Comprime menos
+      aire por minuto · Evidencia: C
+3. SÍNTOMAS OBSERVADOS (valor medido frente al umbral):
+   - CMP-02 · tiempo_carga_min = 65 > P95 (3.67)
+   - CMP-02 · duracion_parada_min = 13.05 >= P5 (3.97)
+   - CMP-02 · presion_max_bar = 10.192 <= 10.2 (10.20)
+   - CMP-03 · subida_temp_aceite_C = 11.9219 > P95 (6.81)
+4. TRABAJO A REALIZAR
+   [CMP-03] Sobrecalentamiento · Especialidad: Mecánica
+   Causas probables: Refrigerador sucio u obstruido; aceite degradado o nivel bajo;
+      ventilador averiado; ciclo de trabajo excesivo (por fuga)
+   Tareas: Limpiar el refrigerador; comprobar el ventilador; cambiar el aceite; descartar
+      antes una fuga que haga trabajar de más
+   Recursos: 1 técnico(s) · 3 h · 3 HH · tren parado: Sí
+   [CMP-02] Desgaste del compresor · Especialidad: Mecánica
+   Causas probables: Desgaste de aros, cilindros o válvulas de láminas; filtro de
+      aspiración colmatado
+   Tareas: Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de
+      llenado) y revisión de válvulas
+   Recursos: 2 técnico(s) · 8 h · 16 HH · tren parado: Sí
+   TOTAL: 2 técnico(s) · 11 h · 19 HH · tren parado: Sí
+5. REPUESTOS Y HERRAMIENTAS
+   [CMP-03] Repuestos: Aceite, filtro de aceite · Herramientas: Juego de llaves, llave
+      dinamométrica, manómetro de comprobación, termómetro de contacto
+   [CMP-02] Repuestos: Filtro de aspiración, kit de válvulas, aros · Herramientas: Juego
+      de llaves, llave dinamométrica, manómetro de comprobación, útiles de desmontaje del
+      compresor
+6. SEGURIDAD
+   - Tren fuera de servicio y en vía de mantenimiento.
+   - Consignación eléctrica del motor del compresor (bloqueo y etiquetado).
+   - Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.
+   - Esperar a que se enfríen el aceite y el bloque compresor.
+   - EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.
+7. CIERRE (a rellenar por el técnico)
+   Causa encontrada: ______________________________
+   ¿Se confirma el diagnóstico (CMP-03, CMP-02)? Sí / No / Otro: ______
+   Trabajo realizado: ______________________________
+   Repuestos usados: _______________  Horas reales: ______  Firma y fecha: ______________
+------------------------------------------------------------------------------------------
+Generada automáticamente por el cuaderno 06 (Capa 2) · AMFE de la APU v1.0 (31/10/2026) ·
+   Reglas v1.1 (propuesta: CMP-03 con subida de temperatura)
+Umbrales: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)
+==========================================================================================
+
+======================================================================
+Texto 06
+======================================================================
+## 1. CABECERA  
+Número: OT-20200603-003  
+Fecha de alerta: 03/06/2020 11:30  
+Equipo: APU · Compresor de aire (MetroPT-3)  
+Tipo: Predictiva  
+Estado: Propuesta – pendiente de aprobación  
+
+## 2. PRIORIDAD  
+Prioridad: P2  
+Nombre: Urgente  
+Plazo: ≤ 72 h  
+Fecha límite: 06/06/2020 11:30  
+Banda: 1–7 días (por defecto, sin estimación de la Capa 1)  
+G: 3  
+Origen G: Gravedad más alta de los candidatos  
+Accion tipo: OT en la próxima ventana disponible  
+
+## 3. DIAGNÓSTICO  
+Tipo: Varios candidatos  
+Texto: Varios candidatos: CMP-03, CMP-02  
+Modos:  
+- CMP-03: Sobrecalentamiento  
+- CMP-02: Desgaste del compresor  
+
+## 4. SÍNTOMAS  
+- CMP-02 · tiempo_carga_min = 65 > P95 (3.67)  
+- CMP-02 · duracion_parada_min = 13.05 >= P5 (3.97)  
+- CMP-02 · presion_max_bar = 10.192 <= 10.2 (10.20)  
+- CMP-03 · subida_temp_aceite_C = 11.9219 > P95 (6.81)  
+
+## 5. CONDICIONES AISLADAS  
+No indicado  
+
+## 6. INDICIOS NO CONFIRMADOS  
+No indicado  
+
+## 7. TRABAJO A REALIZAR  
+- CMP-03: Limpiar el refrigerador; comprobar el ventilador; cambiar el aceite; descartar antes una fuga que haga trabajar de más  
+- CMP-02: Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de llenado) y revisión de válvulas  
+
+## 8. RESUMEN DE RECURSOS  
+Técnicos: 2  
+Duración h: 11.0  
+Horas hombre: 19.0  
+Tren parado: Sí  
+
+## 9. SEGURIDAD  
+- Tren fuera de servicio y en vía de mantenimiento.  
+- Consignación eléctrica del motor del compresor (bloqueo y etiquetado).  
+- Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.  
+- Esperar a que se enfríen el aceite y el bloque compresor.  
+- EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.  
+
+## 10. CIERRE (A RELLENAR POR EL TÉCNICO)  
+causa_encontrada:  
+modo_confirmado: Sí / No / Otro: ____  
+trabajo_realizado:  
+repuestos_usados:  
+horas_reales:  
+firma_y_fecha:  
+
+## 11. ALERTA DE LA CAPA 1  
+Modelo: Autoencoder  
+Estado: Alarma por anomalía (q99)  
+ID ciclo: 4950  
+Puntuación: 296.5561444099944  
+Umbral: 0.6514973027621074  
+
+## 12. TRAZABILIDAD  
+AMFE: AMFE de la APU v1.0 (31/10/2026)  
+Reglas: v1.1 (propuesta: CMP-03 con subida de temperatura)  
+Umbral: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)  
+Origen: Generada automáticamente por el cuaderno 06 (Capa 2)
+
+======================================================================
+Texto 07
+======================================================================
+## 1. CABECERA  
+Número: OT-20200528-002  
+Fecha de alerta: 28/05/2020 20:05  
+Equipo: APU · Compresor de aire (MetroPT-3)  
+Tipo: Predictiva  
+Estado: Propuesta – pendiente de aprobación  
+
+## 2. PRIORIDAD  
+Prioridad: P3  
+Nombre: Programada  
+Plazo: ≤ 2 semanas  
+Fecha límite: 11/06/2020 20:05  
+Banda: 1–7 días (por defecto, sin estimación de la Capa 1)  
+G: 2  
+Origen G: Gravedad del modo de fallo  
+Accion tipo: Inspección de confirmación, preparación de repuestos y planificación  
+
+## 3. DIAGNÓSTICO  
+Tipo: Diagnóstico claro  
+Texto: CMP-02 · Desgaste del compresor  
+Modos:  
+- CMP-02 · Desgaste del compresor  
+  - Subsistema: Compresor  
+  - Fallo funcional: FF-2  
+  - Efecto: Comprime menos aire por minuto  
+  - Evidencia: C  
+  - Nota evidencia: No indicado  
+
+## 4. SÍNTOMAS  
+- CMP-02 · tiempo_carga_min = 5.16667 > P95 (3.67)  
+- CMP-02 · duracion_parada_min = 7.4333 >= P5 (4.63)  
+- CMP-02 · presion_max_bar = 10.14 <= 10.2 (10.20)  
+
+## 5. CONDICIONES AISLADAS  
+No indicado  
+
+## 6. INDICIOS NO CONFIRMADOS  
+No indicado  
+
+## 7. TRABAJO A REALIZAR  
+- CMP-02 · Desgaste del compresor  
+  - Causas: Desgaste de aros, cilindros o válvulas de láminas; filtro de aspiración colmatado  
+  - Acción: Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de llenado) y revisión de válvulas  
+  - Repuestos: Filtro de aspiración, kit de válvulas, aros  
+  - Especialidad: Mecánica  
+  - Técnicos: 2  
+  - Duración h: 8.0  
+  - Horas hombre: 16.0  
+  - Tren parado: Sí  
+  - Herramientas: Juego de llaves, llave dinamométrica, manómetro de comprobación, útiles de desmontaje del compresor  
+
+## 8. RESUMEN DE RECURSOS  
+Técnicos: 2  
+Duración h: 8.0  
+Horas hombre: 16.0  
+Tren parado: Sí  
+
+## 9. SEGURIDAD  
+- Tren fuera de servicio y en vía de mantenimiento.  
+- Consignación eléctrica del motor del compresor (bloqueo y etiquetado).  
+- Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.  
+- Esperar a que se enfríen el aceite y el bloque compresor.  
+- EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.  
+
+## 10. CIERRE (A RELLENAR POR EL TÉCNICO)  
+- Causa encontrada: ______________________  
+- Modo confirmado: Sí / No / Otro: ____  
+- Trabajo realizado: ______________________  
+- Repuestos usados: ______________________  
+- Horas reales: ______________________  
+- Firma y fecha: ______________________  
+
+## 11. ALERTA DE LA CAPA 1  
+Modelo: Autoencoder  
+Estado: Alarma por anomalía (q99)  
+ID ciclo: 4665  
+Puntuación: 1.9907947440799307  
+Umbral: 1.0291774579041622  
+
+## 12. TRAZABILIDAD  
+AMFE: AMFE de la APU v1.0 (31/10/2026)  
+Reglas: v1.1 (propuesta: CMP-03 con subida de temperatura)  
+Umbral: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)  
+Origen: Generada automáticamente por el cuaderno 06 (Capa 2)
+
+======================================================================
+Texto 08
+======================================================================
+==========================================================================================
+ORDEN DE TRABAJO OT-20200416-001                       Propuesta – pendiente de aprobación
+Equipo: APU · Compresor de aire (MetroPT-3) · Tipo: Predictiva · Alerta: 16/04/2020 11:01
+Alerta de la Capa 1: Autoencoder · Alarma por anomalía (q99) · ciclo 3124 · puntuación
+   3.716 frente al umbral 3.239
+==========================================================================================
+1. PRIORIDAD: P2 · Urgente · plazo ≤ 72 h · fecha límite: 19/04/2020 11:01
+   Banda: 1–7 días (por defecto, sin estimación de la Capa 1) · Gravedad G3 (Gravedad más
+      alta de los candidatos)
+   Acción tipo: OT en la próxima ventana disponible
+2. DIAGNÓSTICO: Varios candidatos – Varios candidatos: CMP-03, CMP-02
+   CMP-03 · Compresor · Efecto: Degradación del aceite; parada por protección · Evidencia:
+      C
+   CMP-02 · Compresor · FF-2 Capacidad de producción reducida · Efecto: Comprime menos
+      aire por minuto · Evidencia: C
+3. SÍNTOMAS OBSERVADOS (valor medido frente al umbral):
+   - CMP-02 · tiempo_carga_min = 9.5 > P95 (4.00)
+   - CMP-02 · duracion_parada_min = 15.2167 >= P5 (3.13)
+   - CMP-02 · presion_max_bar = 10.13 <= 10.2 (10.20)
+   - CMP-03 · subida_temp_aceite_C = 8.00144 > P95 (6.77)
+4. TRABAJO A REALIZAR
+   [CMP-03] Sobrecalentamiento · Especialidad: Mecánica
+   Causas probables: Refrigerador sucio u obstruido; aceite degradado o nivel bajo;
+      ventilador averiado; ciclo de trabajo excesivo (por fuga)
+   Tareas: Limpiar el refrigerador; comprobar el ventilador; cambiar el aceite; descartar
+      antes una fuga que haga trabajar de más
+   Recursos: 1 técnico(s) · 3 h · 3 HH · tren parado: Sí
+   [CMP-02] Desgaste del compresor · Especialidad: Mecánica
+   Causas probables: Desgaste de aros, cilindros o válvulas de láminas; filtro de
+      aspiración colmatado
+   Tareas: Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de
+      llenado) y revisión de válvulas
+   Recursos: 2 técnico(s) · 8 h · 16 HH · tren parado: Sí
+   TOTAL: 2 técnico(s) · 11 h · 19 HH · tren parado: Sí
+5. REPUESTOS Y HERRAMIENTAS
+   [CMP-03] Repuestos: Aceite, filtro de aceite · Herramientas: Juego de llaves, llave
+      dinamométrica, manómetro de comprobación, termómetro de contacto
+   [CMP-02] Repuestos: Filtro de aspiración, kit de válvulas, aros · Herramientas: Juego
+      de llaves, llave dinamométrica, manómetro de comprobación, útiles de desmontaje del
+      compresor
+6. SEGURIDAD
+   - Tren fuera de servicio y en vía de mantenimiento.
+   - Consignación eléctrica del motor del compresor (bloqueo y etiquetado).
+   - Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.
+   - Esperar a que se enfríen el aceite y el bloque compresor.
+   - EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha.
+7. CIERRE (a rellenar por el técnico)
+   Causa encontrada: ______________________________
+   ¿Se confirma el diagnóstico (CMP-03, CMP-02)? Sí / No / Otro: ______
+   Trabajo realizado: ______________________________
+   Repuestos usados: _______________  Horas reales: ______  Firma y fecha: ______________
+------------------------------------------------------------------------------------------
+Generada automáticamente por el cuaderno 06 (Capa 2) · AMFE de la APU v1.0 (31/10/2026) ·
+   Reglas v1.1 (propuesta: CMP-03 con subida de temperatura)
+Umbrales: Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)
+==========================================================================================

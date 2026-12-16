@@ -1,0 +1,5 @@
+﻿fallo;episodios de detección;OT;alarma;antelación (h);diagnóstico;prioridad;plazo (h);¿el plazo acaba antes del fallo?
+F1;2;OT-20200415-001;15/04 09:53;62.1;sin diagnóstico;P2;72.0;no
+F2;0;no se genera: ningún episodio q99 empieza en la Previa;;;;;;
+F3;1;OT-20200603-003;03/06 11:30;46.5;CMP-03, CMP-02;P2;72.0;no
+F4;2;OT-20200713-004;13/07 08:19;54.2;sin diagnóstico;P2;72.0;no

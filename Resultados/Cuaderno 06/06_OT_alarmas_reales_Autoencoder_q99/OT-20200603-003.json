@@ -1,0 +1,114 @@
+{
+  "cabecera": {
+    "numero": "OT-20200603-003",
+    "fecha_alerta": "03/06/2020 11:30",
+    "equipo": "APU · Compresor de aire (MetroPT-3)",
+    "tipo": "Predictiva",
+    "estado": "Propuesta – pendiente de aprobación"
+  },
+  "prioridad": {
+    "prioridad": "P2",
+    "nombre": "Urgente",
+    "plazo": "≤ 72 h",
+    "fecha_limite": "06/06/2020 11:30",
+    "banda": "1–7 días (por defecto, sin estimación de la Capa 1)",
+    "G": 3,
+    "origen_G": "Gravedad más alta de los candidatos",
+    "accion_tipo": "OT en la próxima ventana disponible"
+  },
+  "diagnostico": {
+    "tipo": "Varios candidatos",
+    "texto": "Varios candidatos: CMP-03, CMP-02",
+    "modos": [
+      {
+        "id": "CMP-03",
+        "modo_fallo": "Sobrecalentamiento",
+        "subsistema": "Compresor",
+        "fallo_funcional": null,
+        "efecto": "Degradación del aceite; parada por protección",
+        "evidencia": "C",
+        "nota_evidencia": null
+      },
+      {
+        "id": "CMP-02",
+        "modo_fallo": "Desgaste del compresor",
+        "subsistema": "Compresor",
+        "fallo_funcional": "FF-2",
+        "efecto": "Comprime menos aire por minuto",
+        "evidencia": "C",
+        "nota_evidencia": null
+      }
+    ],
+    "descartados": []
+  },
+  "sintomas": [
+    "CMP-02 · tiempo_carga_min = 65 > P95 (3.67)",
+    "CMP-02 · duracion_parada_min = 13.05 >= P5 (3.97)",
+    "CMP-02 · presion_max_bar = 10.192 <= 10.2 (10.20)",
+    "CMP-03 · subida_temp_aceite_C = 11.9219 > P95 (6.81)"
+  ],
+  "condiciones_aisladas": [],
+  "indicios_no_confirmados": [],
+  "trabajo": [
+    {
+      "id": "CMP-03",
+      "modo_fallo": "Sobrecalentamiento",
+      "causas": "Refrigerador sucio u obstruido; aceite degradado o nivel bajo; ventilador averiado; ciclo de trabajo excesivo (por fuga)",
+      "accion": "Limpiar el refrigerador; comprobar el ventilador; cambiar el aceite; descartar antes una fuga que haga trabajar de más",
+      "repuestos": "Aceite, filtro de aceite",
+      "especialidad": "Mecánica",
+      "tecnicos": 1,
+      "duracion_h": 3.0,
+      "horas_hombre": 3.0,
+      "tren_parado": true,
+      "herramientas": "Juego de llaves, llave dinamométrica, manómetro de comprobación, termómetro de contacto"
+    },
+    {
+      "id": "CMP-02",
+      "modo_fallo": "Desgaste del compresor",
+      "causas": "Desgaste de aros, cilindros o válvulas de láminas; filtro de aspiración colmatado",
+      "accion": "Primero, el filtro de aspiración; después, prueba de rendimiento (tiempo de llenado) y revisión de válvulas",
+      "repuestos": "Filtro de aspiración, kit de válvulas, aros",
+      "especialidad": "Mecánica",
+      "tecnicos": 2,
+      "duracion_h": 8.0,
+      "horas_hombre": 16.0,
+      "tren_parado": true,
+      "herramientas": "Juego de llaves, llave dinamométrica, manómetro de comprobación, útiles de desmontaje del compresor"
+    }
+  ],
+  "resumen_recursos": {
+    "tecnicos": 2,
+    "duracion_h": 11.0,
+    "horas_hombre": 19.0,
+    "tren_parado": true
+  },
+  "seguridad": [
+    "Tren fuera de servicio y en vía de mantenimiento.",
+    "Consignación eléctrica del motor del compresor (bloqueo y etiquetado).",
+    "Despresurizar los depósitos y comprobar que la presión es 0 antes de abrir nada.",
+    "Esperar a que se enfríen el aceite y el bloque compresor.",
+    "EPI básico: guantes, gafas y protección auditiva para las pruebas en marcha."
+  ],
+  "cierre": {
+    "causa_encontrada": "",
+    "modo_confirmado": "Sí / No / Otro: ____",
+    "trabajo_realizado": "",
+    "repuestos_usados": "",
+    "horas_reales": "",
+    "firma_y_fecha": ""
+  },
+  "alerta": {
+    "modelo": "Autoencoder",
+    "estado": "Alarma por anomalía (q99)",
+    "id_ciclo": 4950,
+    "puntuacion": 143.11808957755008,
+    "umbral": 3.501004014201605
+  },
+  "trazabilidad": {
+    "amfe": "AMFE de la APU v1.0 (31/10/2026)",
+    "reglas": "v1.1 (propuesta: CMP-03 con subida de temperatura)",
+    "umbrales": "Percentiles de los ciclos Normales anteriores a la Previa (cola de 14 días)",
+    "origen": "Generada automáticamente por el cuaderno 06 (Capa 2)"
+  }
+}
