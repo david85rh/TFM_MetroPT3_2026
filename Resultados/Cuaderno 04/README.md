@@ -3,6 +3,8 @@
 ## Resultados principales
 
 Configuración: **W3, cola de 14 días de calendario y fusión de 12 h**.
+![W3_Fallo_01](Figuras/04_evolucion_temporal_F1.png)
+<sub>🤖 *Imagen generada automáticamente con ejecución del `Cuaderno 04`(Evolución Temporal Fallo 1.*</sub>
 
 | Modelo | Política | Fallos detectados | Antelación mediana (h) | Falsas alarmas/semana: mediana [mín.–máx.] | Máximo tiempo Normal en alarma (%) |
 |---|---|---:|---:|---|---:|
