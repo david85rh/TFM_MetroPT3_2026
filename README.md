@@ -159,17 +159,17 @@ La carpeta `Resultados` del repositorio contiene los resultados y conclusiones d
 El prototipo modelo de mantenimiento prescriptivo de dos capas sobre el dataset público “MetroPT-3” diseñado demuestra la viabilidad técnica de encadenar tareas de aprendizaje automático como la detección de anomalías no supervisada, generación de indicador de salud y tiempo restante de vida útil, reglas AMFE y generación automática de órdenes de trabajo con revisión humana. Sin embargo, el sistema no está listo para operar de forma autónoma, ya que q99 detecta 3 de los 4 fallos a costa de generar 98 falsas alarmas. Mientras que el estimador RUL no llega a alcanzar coberturas P10-P90 adecuadas (49,3 % -->62,08 %).
 La Capa 2 generó propuestas de OT con diagnóstico por reglas, prioridad y revisión humana; Qwen3-4B superó los controles en dos de las tres y el respaldo determinista cubrió la otra.
 
-### Limitaciones:
-*	Datos sin etiquetas supervisadas de una unidad de producción de aire comprimido (APU) con solo cuatro fallos.
-*	Los huecos de datos y tramos congelados representan el 20,3 % del dataset.
-*	CIR-01 fue la única regla de evidencia A evaluable con los ciclos disponibles.
-*	Evaluación parcial del LLM (Qwen3-4B) y latencias de laboratorio (≈ 67 s/OT en GPU T4).
-*	Las tres OT recibieron prioridad P2, cuyo plazo de 72 h vencía después del inicio registrado de los fallos, con la banda por defecto de 1–7 días al no haber una estimación validada.
+* Limitaciones:
+  *	Datos sin etiquetas supervisadas de una unidad de producción de aire comprimido (APU) con solo cuatro fallos.
+  *	Los huecos de datos y tramos congelados representan el 20,3 % del dataset.
+  *	CIR-01 fue la única regla de evidencia A evaluable con los ciclos disponibles.
+  *	Evaluación parcial del LLM (Qwen3-4B) y latencias de laboratorio (≈ 67 s/OT en GPU T4).
+  *	Las tres OT recibieron prioridad P2, cuyo plazo de 72 h vencía después del inicio registrado de los fallos, con la banda por defecto de 1–7 días al no haber una estimación validada.
 
-### Líneas de trabajo futuras:
+* Líneas de trabajo futuras:
 
-*	Validar los modelos y las reglas de diagnóstico con varias APU, fallos de distintas causas y los diagnósticos confirmados al cerrar las OT; recalibrar con ellos los plazos de la matriz de prioridad e integrar la estimación temporal de la Capa 1 cuando sea fiable.
-*	Desplegar arquitectura de ingesta en tiempo real y servidor GPU local, validación humana en GMAO.
+  *	Validar los modelos y las reglas de diagnóstico con varias APU, fallos de distintas causas y los diagnósticos confirmados al cerrar las OT; recalibrar con ellos los plazos de la matriz de prioridad e integrar la estimación temporal de la Capa 1 cuando sea fiable.
+  *	Desplegar arquitectura de ingesta en tiempo real y servidor GPU local, validación humana en GMAO.
 
 
 ---
