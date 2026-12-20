@@ -48,7 +48,7 @@ src/
     |   └── fallos.csv                                          # Listado de fallos y parámetros comunes
     |   └── metropt+3+dataset.zip                               # DataSet (Telemetría Febrero-->Agosto 2020)
 ```
-06. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v02.ipynb` en `Google Colab`.  
+06. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v03.ipynb` en `Google Colab`.  
    [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/Notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v03.ipynb)
 07. Seleccionar tipo de entorno de ejecución `GPU` necesario para el Cuaderno_07.![Entorno](../Imagenes/Entorno_GPU.PNG)    
 * Selección de entorno de ejecución:  
