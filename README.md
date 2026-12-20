@@ -103,7 +103,7 @@ TFM_MetroPT3_2026/
 * **Lenguaje:** Python 3.x
 * **Entorno de desarrollo:** Google Colab & Google Drive (`TFM_MetroPT3`)
 * **Análisis y Machine Learning:** `pandas`, `numpy`, `scikit-learn`, `scipy`
-* **Deep Learning / PLN:** `PyTorch` / `TensorFlow`, `Qwen3` (Autoencoders), modelos de lenguaje para redacción estructurada de órdenes de trabajo
+* **Deep Learning / PLN:** `PyTorch` / `TensorFlow`, `Qwen3` (modelos de lenguaje para redacción estructurada de órdenes de trabajo)
 * **Visualización:** `matplotlib`, `seaborn`
 * **Reproducilidad:** `IPython`, `nbformat`
 
@@ -133,7 +133,7 @@ TFM_MetroPT3_2026/
     |   └── fallos.csv                                          # Listado de fallos y parámetros comunes
     |   └── metropt+3+dataset.zip                               # DataSet (Telemetría Febrero-->Agosto 2020)
 ```
-06. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v02.ipynb` en `Google Colab`.  
+06. Abrir el cuaderno orquestador `Cuaderno_00_Orquestador_TFM_MetroPT3_v03.ipynb` en `Google Colab`.  
    [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/david85rh/TFM_MetroPT3_2026/blob/main/src/Notebooks/Cuaderno_00_Orquestador_TFM_MetroPT3_v03.ipynb)
 07. Seleccionar tipo de entorno de ejecución `GPU` necesario para el Cuaderno_07.![Entorno](Imagenes/Entorno_GPU.PNG)    
 * Selección de entorno de ejecución:  
